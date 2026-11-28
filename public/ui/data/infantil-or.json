@@ -2,7 +2,7 @@
  "league": "Infantil Or · Grup 8",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4786",
- "updatedAt": "2026-11-22T16:36:42.549Z",
+ "updatedAt": "2026-11-28T17:29:02.549Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "SHUM Frit Ravich",
@@ -2321,12 +2321,16 @@
    "time": "12:30",
    "home": "CP Voltregà C",
    "away": "PHC Sant Cugat B",
-   "score": null,
+   "score": [
+    2,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "10-5-0",
@@ -2335,12 +2339,16 @@
    "time": "16:30",
    "home": "HC Sant Just A",
    "away": "SHUM Frit Ravich",
-   "score": null,
+   "score": [
+    3,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "10-1-6",
@@ -2373,8 +2381,8 @@
   {
    "id": "11-0-1",
    "round": 11,
-   "date": "2026-12-05",
-   "time": "20:00",
+   "date": "2026-12-04",
+   "time": "20:15",
    "home": "SHUM Frit Ravich",
    "away": "Cerdanyola CCH B",
    "score": null,

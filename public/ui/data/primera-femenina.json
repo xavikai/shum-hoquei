@@ -2,7 +2,7 @@
  "league": "Primera Catalana Femenina · Grup A",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4778",
- "updatedAt": "2026-11-23T01:36:04.839Z",
+ "updatedAt": "2026-11-28T17:29:02.549Z",
  "team": "SHUM Selvafil",
  "teams": [
   "CP Blanes",
@@ -3669,12 +3669,16 @@
    "time": "21:40",
    "home": "Mollet HC",
    "away": "Club Patí Vila-Sana",
-   "score": null,
+   "score": [
+    2,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "primera-femenina-7-6-12",
@@ -4055,8 +4059,8 @@
   {
    "id": "primera-femenina-11-0-12",
    "round": 11,
-   "date": "2026-12-20",
-   "time": "12:30",
+   "date": "2026-12-19",
+   "time": "18:45",
    "home": "CP Blanes",
    "away": "Pons Lleida Bell-Lloc",
    "score": null,
@@ -4181,8 +4185,8 @@
   {
    "id": "primera-femenina-12-1-5",
    "round": 12,
-   "date": "2027-01-10",
-   "time": "19:30",
+   "date": "2027-01-09",
+   "time": "20:00",
    "home": "SHUM Selvafil",
    "away": "Mollet HC",
    "score": null,
@@ -4951,16 +4955,20 @@
   {
    "id": "primera-femenina-22-11-3",
    "round": 22,
-   "date": "2026-11-29",
-   "time": "20:00",
+   "date": "2026-11-28",
+   "time": "15:00",
    "home": "Farners",
    "away": "CGM Igualada Femení HCP",
-   "score": null,
+   "score": [
+    3,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "primera-femenina-22-12-5",

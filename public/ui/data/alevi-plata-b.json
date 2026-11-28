@@ -2,7 +2,7 @@
  "league": "Aleví Plata · Frit Ravich B · Grup 1",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4790",
- "updatedAt": "2026-11-22T19:29:39.657Z",
+ "updatedAt": "2026-11-28T17:29:02.549Z",
  "team": "SHUM Frit Ravich B",
  "teams": [
   "CP Montesquiu",
@@ -3951,12 +3951,16 @@
    "time": "16:45",
    "home": "Hoquei Patins Tona",
    "away": "Auto Vigatana Patí Vic C",
-   "score": null,
+   "score": [
+    2,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "alevi-plata-b-10-8-1",
@@ -4116,7 +4120,7 @@
    "id": "alevi-plata-b-12-6-11",
    "round": 12,
    "date": "2026-12-19",
-   "time": "15:00",
+   "time": "15:15",
    "home": "CH Olot B",
    "away": "Hoquei Club Ripoll B",
    "score": null,
@@ -4157,8 +4161,8 @@
   {
    "id": "alevi-plata-b-12-4-7",
    "round": 12,
-   "date": "2026-12-20",
-   "time": "16:15",
+   "date": "2026-12-19",
+   "time": "14:45",
    "home": "CP Folgueroles B",
    "away": "Auto Vigatana Patí Vic C",
    "score": null,

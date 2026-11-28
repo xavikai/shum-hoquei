@@ -2,7 +2,7 @@
  "league": "Júnior Or · Grup 3",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4782",
- "updatedAt": "2026-11-22T19:29:39.657Z",
+ "updatedAt": "2026-11-28T17:29:02.549Z",
  "team": "SHUM Alea",
  "teams": [
   "Vicio PHC Sant Cugat B",
@@ -2393,16 +2393,20 @@
   {
    "id": "junior-or-10-3-4",
    "round": 10,
-   "date": "2026-11-29",
-   "time": "12:00",
+   "date": "2026-11-28",
+   "time": "15:00",
    "home": "CPI Espanyol",
    "away": "Reus Deportiu A A",
-   "score": null,
+   "score": [
+    3,
+    7
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "junior-or-10-6-1",
@@ -2453,8 +2457,8 @@
   {
    "id": "junior-or-11-1-2",
    "round": 11,
-   "date": "2026-12-06",
-   "time": "18:30",
+   "date": "2026-12-11",
+   "time": "20:30",
    "home": "SHUM Alea",
    "away": "Club Patí Monjos",
    "score": null,
@@ -2565,8 +2569,8 @@
   {
    "id": "junior-or-14-1-5",
    "round": 14,
-   "date": "2027-01-10",
-   "time": "18:30",
+   "date": "2027-01-09",
+   "time": "16:00",
    "home": "SHUM Alea",
    "away": "Generali HC Palau",
    "score": null,
