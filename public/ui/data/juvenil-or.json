@@ -2,7 +2,7 @@
  "league": "Juvenil Or · Grup 1",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4784",
- "updatedAt": "2026-11-28T17:29:02.549Z",
+ "updatedAt": "2026-11-28T22:55:38.488Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "Igualada HC B",
@@ -2793,12 +2793,16 @@
    "time": "18:45",
    "home": "Club Hoquei Prat A",
    "away": "Barça",
-   "score": null,
+   "score": [
+    1,
+    13
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "juvenil-or-10-7-4",

@@ -2,7 +2,7 @@
  "league": "Segona Catalana Femenina · Grup A",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4780",
- "updatedAt": "2026-11-22T22:01:27.220Z",
+ "updatedAt": "2026-11-28T22:55:38.488Z",
  "team": "SHUM Selvafil",
  "teams": [
   "Innoaesthetics HC Sant Just",
@@ -3747,12 +3747,16 @@
    "time": "18:30",
    "home": "Club Hoquei Santa Perpètua",
    "away": "SHUM Selvafil",
-   "score": null,
+   "score": [
+    3,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-femenina-9-2-8",

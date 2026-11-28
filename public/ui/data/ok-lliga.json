@@ -2,7 +2,7 @@
  "league": "OK Lliga · Lliga regular",
  "season": "2026/27",
  "source": "https://www.hockeypatines.fep.es/league/3568",
- "updatedAt": "2026-11-22T19:29:39.657Z",
+ "updatedAt": "2026-11-28T22:55:38.488Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "Reus Deportiu Brasilia",
@@ -510,12 +510,16 @@
    "time": "17:00",
    "home": "Adiss Hockey Rivas",
    "away": "Ametller Origen CP Vilafranca",
-   "score": null,
+   "score": [
+    7,
+    6
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-5-2-9",
@@ -524,12 +528,16 @@
    "time": "20:00",
    "home": "SHUM Frit Ravich",
    "away": "Aitex Pas Alcoi",
-   "score": null,
+   "score": [
+    1,
+    8
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-5-10-4",
@@ -538,12 +546,16 @@
    "time": "16:10",
    "home": "Pons Lleida",
    "away": "CE Noia Freixenet",
-   "score": null,
+   "score": [
+    5,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-5-0-8",
@@ -552,12 +564,16 @@
    "time": "21:00",
    "home": "Reus Deportiu Brasilia",
    "away": "CP Voltrega Movento Stern",
-   "score": null,
+   "score": [
+    2,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-5-12-5",
@@ -898,8 +914,8 @@
   {
    "id": "ok-lliga-9-12-10",
    "round": 9,
-   "date": "2026-12-19",
-   "time": "18:00",
+   "date": "2026-12-20",
+   "time": "19:00",
    "home": "Barça",
    "away": "Pons Lleida",
    "score": null,
@@ -927,7 +943,7 @@
    "id": "ok-lliga-9-3-4",
    "round": 9,
    "date": "2026-12-19",
-   "time": "19:00",
+   "time": "16:30",
    "home": "Adiss Hockey Rivas",
    "away": "CE Noia Freixenet",
    "score": null,
@@ -2201,7 +2217,7 @@
    "id": "ok-lliga-22-4-3",
    "round": 22,
    "date": "2027-04-03",
-   "time": "19:30",
+   "time": "16:30",
    "home": "CE Noia Freixenet",
    "away": "Adiss Hockey Rivas",
    "score": null,

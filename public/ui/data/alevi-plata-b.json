@@ -2,7 +2,7 @@
  "league": "Aleví Plata · Frit Ravich B · Grup 1",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4790",
- "updatedAt": "2026-11-28T17:29:02.549Z",
+ "updatedAt": "2026-11-28T22:55:38.488Z",
  "team": "SHUM Frit Ravich B",
  "teams": [
   "CP Montesquiu",
@@ -3937,12 +3937,16 @@
    "time": "18:00",
    "home": "AHC Andorra B",
    "away": "Martinelia Manlleu C",
-   "score": null,
+   "score": [
+    2,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "alevi-plata-b-10-5-7",
@@ -3969,12 +3973,16 @@
    "time": "18:45",
    "home": "Club Hoquei Cadí",
    "away": "CP Taradell",
-   "score": null,
+   "score": [
+    4,
+    10
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "alevi-plata-b-10-6-0",
@@ -3997,12 +4005,16 @@
    "time": "18:30",
    "home": "CP Folgueroles B",
    "away": "Hoquei Club Ripoll B",
-   "score": null,
+   "score": [
+    5,
+    5
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "alevi-plata-b-11-0-2",

@@ -2,7 +2,7 @@
  "league": "Primera Catalana Femenina · Grup A",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4778",
- "updatedAt": "2026-11-28T17:29:02.549Z",
+ "updatedAt": "2026-11-28T22:55:38.488Z",
  "team": "SHUM Selvafil",
  "teams": [
   "CP Blanes",
@@ -3867,12 +3867,16 @@
    "time": "17:00",
    "home": "Club Hoquei Arenys de Mar",
    "away": "SHUM Selvafil",
-   "score": null,
+   "score": [
+    4,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "primera-femenina-9-5-12",
@@ -3881,12 +3885,16 @@
    "time": "19:45",
    "home": "Mollet HC",
    "away": "Pons Lleida Bell-Lloc",
-   "score": null,
+   "score": [
+    2,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "primera-femenina-9-6-8",
@@ -3895,12 +3903,16 @@
    "time": "20:00",
    "home": "CE Arenys de Munt Muntbikes",
    "away": "Reus Deportiu",
-   "score": null,
+   "score": [
+    2,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "primera-femenina-9-0-9",

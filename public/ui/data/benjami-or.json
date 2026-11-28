@@ -2,7 +2,7 @@
  "league": "Benjamí Or · Megoca A · Grup únic",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4822",
- "updatedAt": "2026-11-22T22:01:27.220Z",
+ "updatedAt": "2026-11-28T22:55:38.488Z",
  "team": "SHUM Megoca A",
  "teams": [
   "CH Olot A",
@@ -2601,12 +2601,16 @@
    "time": "17:30",
    "home": "CH Palafrugell A",
    "away": "CH Olot A",
-   "score": null,
+   "score": [
+    7,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-or-10-3-2",
@@ -2615,12 +2619,16 @@
    "time": "09:45",
    "home": "Hoquei Club Ripoll",
    "away": "CH Olot B",
-   "score": null,
+   "score": [
+    1,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-or-10-5-4",

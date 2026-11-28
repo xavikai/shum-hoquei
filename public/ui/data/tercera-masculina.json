@@ -2,7 +2,7 @@
  "league": "Tercera Catalana Masculina · Grup D",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4781",
- "updatedAt": "2026-11-28T17:29:02.549Z",
+ "updatedAt": "2026-11-28T22:55:38.488Z",
  "team": "SHUM Alea",
  "teams": [
   "CP Caldes C",
@@ -2277,12 +2277,16 @@
    "time": "19:00",
    "home": "CP Caldes C",
    "away": "Oxford HC Salt",
-   "score": null,
+   "score": [
+    1,
+    6
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "tercera-masculina-9-3-5",
@@ -2305,12 +2309,16 @@
    "time": "18:15",
    "home": "CE Arenys de Munt",
    "away": "SHUM Alea",
-   "score": null,
+   "score": [
+    6,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "tercera-masculina-10-4-1",

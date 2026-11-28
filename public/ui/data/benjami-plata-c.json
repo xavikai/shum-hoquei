@@ -2,7 +2,7 @@
  "league": "Benjamí Plata · Metall·lògic C · Grup A",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4823",
- "updatedAt": "2026-11-22T22:01:27.220Z",
+ "updatedAt": "2026-11-28T22:55:38.488Z",
  "team": "SHUM Metall·lògic C",
  "teams": [
   "GEIEG",
@@ -2269,12 +2269,16 @@
    "time": "10:00",
    "home": "GEIEG",
    "away": "CH Lloret Cafès Cornellà B",
-   "score": null,
+   "score": [
+    7,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-plata-c-9-4-7",
