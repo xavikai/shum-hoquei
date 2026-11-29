@@ -2,7 +2,7 @@
  "league": "Benjamí Or · Megoca A · Grup únic",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4822",
- "updatedAt": "2026-11-28T22:55:38.488Z",
+ "updatedAt": "2026-11-29T17:08:53.972Z",
  "team": "SHUM Megoca A",
  "teams": [
   "CH Olot A",
@@ -2637,12 +2637,16 @@
    "time": "12:00",
    "home": "FD Cassanenc A",
    "away": "CH Figueres",
-   "score": null,
+   "score": [
+    9,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-or-10-7-6",
@@ -2651,12 +2655,16 @@
    "time": "14:00",
    "home": "SHUM Megoca A",
    "away": "Farners",
-   "score": null,
+   "score": [
+    5,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-or-11-3-1",

@@ -2,7 +2,7 @@
  "league": "Primera Catalana Femenina · Grup A",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4778",
- "updatedAt": "2026-11-28T22:55:38.488Z",
+ "updatedAt": "2026-11-29T17:08:53.972Z",
  "team": "SHUM Selvafil",
  "teams": [
   "CP Blanes",
@@ -3921,12 +3921,16 @@
    "time": "12:30",
    "home": "CP Blanes",
    "away": "Club Patí Vila-Sana",
-   "score": null,
+   "score": [
+    1,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "primera-femenina-9-3-11",
