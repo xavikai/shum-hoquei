@@ -2,7 +2,7 @@
  "league": "Segona Catalana Femenina · Grup A",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4780",
- "updatedAt": "2026-11-28T22:55:38.488Z",
+ "updatedAt": "2026-11-29T17:44:00.351Z",
  "team": "SHUM Selvafil",
  "teams": [
   "Innoaesthetics HC Sant Just",
@@ -3765,12 +3765,16 @@
    "time": "12:30",
    "home": "Rototank Bigues i Riells",
    "away": "CHP Sant Feliu",
-   "score": null,
+   "score": [
+    6,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-femenina-9-3-10",
@@ -3793,12 +3797,16 @@
    "time": "12:30",
    "home": "Fenie Energia Cerdanyola CCH",
    "away": "Club Pati Torrelles",
-   "score": null,
+   "score": [
+    4,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-femenina-9-1-11",

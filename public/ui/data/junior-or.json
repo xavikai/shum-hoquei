@@ -2,7 +2,7 @@
  "league": "Júnior Or · Grup 3",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4782",
- "updatedAt": "2026-11-28T17:29:02.549Z",
+ "updatedAt": "2026-11-29T17:44:00.351Z",
  "team": "SHUM Alea",
  "teams": [
   "Vicio PHC Sant Cugat B",
@@ -2415,12 +2415,16 @@
    "time": "15:15",
    "home": "Igualada HC B",
    "away": "SHUM Alea",
-   "score": null,
+   "score": [
+    8,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "junior-or-11-4-6",
