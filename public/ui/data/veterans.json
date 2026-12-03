@@ -2,7 +2,7 @@
  "league": "Veterans Girona · Grup únic",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/5062",
- "updatedAt": "2026-11-29T07:13:10.684Z",
+ "updatedAt": "2026-12-03T17:14:36.553Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "Metall-Lògic Fdcassanenc",
@@ -207,12 +207,16 @@
    "time": "22:00",
    "home": "SHUM Frit Ravich",
    "away": "Club Patí Malgrat Grup Escobar B",
-   "score": null,
+   "score": [
+    3,
+    5
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "veterans-5-3-4",
