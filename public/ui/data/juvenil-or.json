@@ -2,7 +2,7 @@
  "league": "Juvenil Or · Grup 1",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4784",
- "updatedAt": "2026-12-02T15:03:08.697Z",
+ "updatedAt": "2026-12-04T20:42:58.142Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "Igualada HC B",
@@ -2879,12 +2879,16 @@
    "time": "20:45",
    "home": "CE Noia Freixenet C",
    "away": "Club Hoquei Prat A",
-   "score": null,
+   "score": [
+    6,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "juvenil-or-11-6-5",
