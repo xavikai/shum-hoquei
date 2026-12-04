@@ -2,7 +2,7 @@
  "league": "Tercera Catalana Masculina · Grup D",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4781",
- "updatedAt": "2026-11-29T17:44:00.351Z",
+ "updatedAt": "2026-12-04T09:37:14.857Z",
  "team": "SHUM Alea",
  "teams": [
   "CP Caldes C",
@@ -2341,8 +2341,8 @@
   {
    "id": "tercera-masculina-10-8-6",
    "round": 10,
-   "date": "2026-12-17",
-   "time": "20:00",
+   "date": "2026-12-13",
+   "time": "12:30",
    "home": "CP Blanes",
    "away": "GEIEG",
    "score": null,
@@ -2509,8 +2509,8 @@
   {
    "id": "tercera-masculina-12-8-1",
    "round": 12,
-   "date": "2027-01-10",
-   "time": "12:30",
+   "date": "2027-01-09",
+   "time": "12:00",
    "home": "CP Blanes",
    "away": "Girona Club Hoquei B",
    "score": null,
@@ -2523,8 +2523,8 @@
   {
    "id": "tercera-masculina-12-10-3",
    "round": 12,
-   "date": "2027-01-10",
-   "time": "18:15",
+   "date": "2027-01-09",
+   "time": "19:30",
    "home": "CH Figueres",
    "away": "Club Patí Malgrat Grup Escobar",
    "score": null,

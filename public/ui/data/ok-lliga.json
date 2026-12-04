@@ -2,7 +2,7 @@
  "league": "OK Lliga · Lliga regular",
  "season": "2026/27",
  "source": "https://www.hockeypatines.fep.es/league/3568",
- "updatedAt": "2026-12-03T17:14:36.553Z",
+ "updatedAt": "2026-12-04T09:37:14.857Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "Reus Deportiu Brasilia",
@@ -654,12 +654,16 @@
    "time": "20:00",
    "home": "Calafell la Menorquina",
    "away": "Barça",
-   "score": null,
+   "score": [
+    3,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-6-7-0",
@@ -668,12 +672,16 @@
    "time": "20:30",
    "home": "Hockey Club Liceo",
    "away": "Reus Deportiu Brasilia",
-   "score": null,
+   "score": [
+    3,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-6-11-13",
@@ -682,12 +690,16 @@
    "time": "21:00",
    "home": "Ametller Origen CP Vilafranca",
    "away": "Igualada Rigat HC",
-   "score": null,
+   "score": [
+    1,
+    5
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-6-9-3",
@@ -696,12 +708,16 @@
    "time": "21:00",
    "home": "Aitex Pas Alcoi",
    "away": "Adiss Hockey Rivas",
-   "score": null,
+   "score": [
+    2,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-6-5-2",
@@ -710,12 +726,16 @@
    "time": "21:00",
    "home": "CH Lloret Vila Esportiva",
    "away": "SHUM Frit Ravich",
-   "score": null,
+   "score": [
+    1,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-6-4-6",
@@ -724,12 +744,16 @@
    "time": "21:00",
    "home": "CE Noia Freixenet",
    "away": "CH Caldes Recam Làser",
-   "score": null,
+   "score": [
+    5,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-7-12-4",
