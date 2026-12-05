@@ -2,7 +2,7 @@
  "league": "Segona Catalana Femenina · Grup A",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4780",
- "updatedAt": "2026-12-04T20:42:58.142Z",
+ "updatedAt": "2026-12-05T02:52:28.013Z",
  "team": "SHUM Selvafil",
  "teams": [
   "Innoaesthetics HC Sant Just",
@@ -4901,12 +4901,16 @@
    "time": "21:00",
    "home": "Oxford HC Salt",
    "away": "Club Patí Malgrat Grup Escobar",
-   "score": null,
+   "score": [
+    8,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-femenina-22-9-4",
