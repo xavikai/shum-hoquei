@@ -2,7 +2,7 @@
  "league": "Tercera Catalana Masculina · Grup D",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4781",
- "updatedAt": "2026-12-05T02:52:28.013Z",
+ "updatedAt": "2026-12-05T20:21:55.657Z",
  "team": "SHUM Alea",
  "teams": [
   "CP Caldes C",
@@ -2331,8 +2331,8 @@
   {
    "id": "tercera-masculina-10-4-1",
    "round": 10,
-   "date": "2026-12-12",
-   "time": "18:45",
+   "date": "2026-12-18",
+   "time": "21:15",
    "home": "Oxford HC Salt",
    "away": "Girona Club Hoquei B",
    "score": null,
