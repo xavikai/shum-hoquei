@@ -2,7 +2,7 @@
  "league": "OK Lliga · Lliga regular",
  "season": "2026/27",
  "source": "https://www.hockeypatines.fep.es/league/3568",
- "updatedAt": "2026-12-06T02:17:35.859Z",
+ "updatedAt": "2026-12-06T17:26:26.060Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "Reus Deportiu Brasilia",
@@ -762,12 +762,16 @@
    "time": "16:10",
    "home": "Barça",
    "away": "CE Noia Freixenet",
-   "score": null,
+   "score": [
+    4,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-7-7-11",
@@ -848,12 +852,16 @@
    "time": "18:00",
    "home": "Igualada Rigat HC",
    "away": "Aitex Pas Alcoi",
-   "score": null,
+   "score": [
+    0,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-7-6-8",
