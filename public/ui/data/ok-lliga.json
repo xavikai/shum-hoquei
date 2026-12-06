@@ -2,7 +2,7 @@
  "league": "OK Lliga · Lliga regular",
  "season": "2026/27",
  "source": "https://www.hockeypatines.fep.es/league/3568",
- "updatedAt": "2026-12-05T23:26:48.613Z",
+ "updatedAt": "2026-12-06T02:17:35.859Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "Reus Deportiu Brasilia",
@@ -776,12 +776,16 @@
    "time": "19:00",
    "home": "Hockey Club Liceo",
    "away": "Ametller Origen CP Vilafranca",
-   "score": null,
+   "score": [
+    6,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-7-3-5",
@@ -790,12 +794,16 @@
    "time": "19:00",
    "home": "Adiss Hockey Rivas",
    "away": "CH Lloret Vila Esportiva",
-   "score": null,
+   "score": [
+    2,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-7-2-1",
@@ -804,12 +812,16 @@
    "time": "20:00",
    "home": "SHUM Frit Ravich",
    "away": "Calafell la Menorquina",
-   "score": null,
+   "score": [
+    0,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-7-0-10",
