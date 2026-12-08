@@ -2,7 +2,7 @@
  "league": "Infantil Or · Grup 8",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4786",
- "updatedAt": "2026-12-08T18:20:01.486Z",
+ "updatedAt": "2026-12-08T18:34:35.532Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "SHUM Frit Ravich",
@@ -3005,7 +3005,12 @@
      }
     ]
    },
-   "reportSource": "https://jok.cat/acta/152269/CLUB+PAT%C3%8D+VOLTREG%C3%80+C-INNOAESTHETICS+HC+SANT+JUST+A"
+   "reportSource": "https://jok.cat/acta/152269/CLUB+PAT%C3%8D+VOLTREG%C3%80+C-INNOAESTHETICS+HC+SANT+JUST+A",
+   "keeperRoleSources": {
+    "home": {
+     "GUIU CARRUANA RISQUEZ": "https://jok.cat/acta/149757/CE%2BARENYS%2BDE%2BMUNT%2BB-CLUB%2BPAT%C3%8D%2BVOLTREG%C3%80%2BD"
+    }
+   }
   },
   {
    "id": "6-4-6",
