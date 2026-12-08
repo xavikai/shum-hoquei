@@ -95,6 +95,57 @@ nav button[hidden]{display:none}
 
 .team-with-crest .team-crest { --crest-size: 23px; }
 
+.team-overview-hero h2 { overflow-wrap: anywhere; }
+.team-overview-grid { align-items: start; }
+.team-results { margin-top: 30px; }
+.team-scorer > p { line-height: 1.5; margin: 0; }
+.team-scorer .help { margin-top: 12px; }
+
+.team-scoring-leader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.team-scorer-names {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  font-size: 17px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.team-scorer-tally {
+  flex: 0 0 auto;
+  min-width: 66px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #fcebed;
+  color: #a71c28;
+  text-align: center;
+}
+
+.team-scorer-tally strong {
+  display: block;
+  font-size: 25px;
+}
+
+.date-block .team-outcome {
+  display: inline-block;
+  border-radius: 5px;
+  padding: 3px 6px;
+  font-weight: 700;
+}
+
+.date-block .team-outcome--win { background: #eef4ec; color: #33572c; }
+.date-block .team-outcome--draw { background: #f1f0eb; color: #4f4b39; }
+.date-block .team-outcome--loss { background: #fcebed; color: #a71c28; }
+
 .next-team .team-crest {
   --crest-size: 49px;
   margin-bottom: 8px;
