@@ -1,5 +1,5 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';
-import {playerStats,validateRoster} from '../public/ui/player-stats.js';
+import {playerStats,teamScoring,validateRoster} from '../public/ui/player-stats.js';
 import {validateBackup} from '../public/ui/core.js';
 import {analysisFile,parseAnalysis} from '../public/ui/analysis-file.js';
 const player=(name,fields={})=>({number:1,name,goals:0,...fields});
@@ -8,3 +8,24 @@ test('stats sum played records, keep teams separate and leave unknown minutes an
 test('goalkeeper conceded comes from the rival score only when one keeper is listed, and manual values win',()=>{const single=match('1','2026-10-01',[player('P',{keeper:true})],[]);const one=playerStats([single]);assert.equal(one.keepers.length,1);assert.equal(one.keepers[0].conceded,1);assert.equal(one.keepers[0].rate,null);const two=match('2','2026-10-08',[player('P',{keeper:true}),{...player('Q',{keeper:true}),number:2}],[]);assert.equal(playerStats([two]).keepers.length,0);const manual=match('3','2026-10-15',[player('P',{keeper:true,minutes:20,conceded:0})],[]);const both=playerStats([single,manual]).keepers[0];assert.equal(both.conceded,1);assert.equal(both.appearances,2);assert.equal(both.average,0.5);assert.equal(both.rate,null);assert.equal(playerStats([manual]).keepers[0].rate,0);});
 test('rich rosters preserve goalkeeper flags, unknowns, cards and ages through both backup formats',()=>{const roster=[player('P',{keeper:true,minutes:12.5,conceded:0,age:13,cards:{blue:0,red:1,yellow:null}})];const game=match('1','2026-10-01',roster,[]);const backup=validateBackup({version:1,overrides:{'1':{rosters:game.rosters}}},['1']);assert.equal(backup.overrides['1'].rosters.home[0].keeper,true);assert.equal(backup.overrides['1'].rosters.home[0].cards.yellow,null);const file=analysisFile(game,[]);assert.equal(parseAnalysis(JSON.parse(JSON.stringify(file)),'1').rosters.home[0].minutes,12.5);for(const fields of [{minutes:-1},{age:12.5},{cards:{red:-1}},{conceded:200}])assert.throws(()=>validateRoster([player('P',fields)]));assert.throws(()=>validateRoster([player('A'),player('B')]));});
 test('goalkeepers never appear in the scorers ranking',()=>{const stats=playerStats([match('1','2026-10-01',[player('P',{keeper:true,goals:0}),{...player('J',{goals:2}),number:7}],[])]);assert.deepEqual(stats.scorers.map(p=>p.name),['J']);assert.equal(stats.keepers.length,1);});
+
+test('team scoring keeps tied leaders and counts complete reports for the selected side', () => {
+  const first = match('1', '2026-10-01', [player('A', {goals: 2})], []);
+  const second = {
+    ...match('2', '2026-10-08', [player('Rival', {goals: 5})], [player('B', {goals: 2})]),
+    home: 'Rival',
+    away: 'SHUM',
+    score: [5, 3],
+  };
+  const unplayed = {...first, date: null, score: null};
+  const otherTeams = {...first, home: 'Altre rival'};
+  const stats = teamScoring([first, second, unplayed, otherTeams], 'SHUM');
+  assert.deepEqual(stats.leaders.map(({name, goals}) => [name, goals]), [['A', 2], ['B', 2]]);
+  assert.equal(stats.played, 2);
+  assert.equal(stats.complete, 1);
+});
+
+test('a team with complete goalless reports has no leading scorer', () => {
+  const game = {...match('1', '2026-10-01', [player('A')], []), score: [0, 1]};
+  assert.deepEqual(teamScoring([game], 'SHUM'), {leaders: [], complete: 1, played: 1});
+});
