@@ -2,7 +2,7 @@
  "league": "OK Lliga · Lliga regular",
  "season": "2026/27",
  "source": "https://www.hockeypatines.fep.es/league/3568",
- "updatedAt": "2026-12-06T23:37:34.674Z",
+ "updatedAt": "2026-12-08T18:08:30.308Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "Reus Deportiu Brasilia",
@@ -870,12 +870,16 @@
    "time": "20:30",
    "home": "CH Caldes Recam Làser",
    "away": "CP Voltrega Movento Stern",
-   "score": null,
+   "score": [
+    2,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-8-5-13",
