@@ -2,7 +2,7 @@
  "league": "Infantil Or · Grup 8",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4786",
- "updatedAt": "2026-12-08T18:34:35.532Z",
+ "updatedAt": "2026-12-08T18:50:14.412Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "SHUM Frit Ravich",
@@ -196,7 +196,8 @@
       }
      }
     ]
-   }
+   },
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-09-26%7C12131%7C12166"
   },
   {
    "id": "1-2-1",
@@ -380,7 +381,8 @@
       }
      }
     ]
-   }
+   },
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-09-27%7C11875%7C11948"
   },
   {
    "id": "1-6-0",
@@ -553,7 +555,8 @@
       }
      }
     ]
-   }
+   },
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-09-27%7C11138%7C12282"
   },
   {
    "id": "2-3-2",
@@ -739,7 +742,8 @@
      }
     ]
    },
-   "reportSource": "https://jok.cat/acta/152255/CLUB+PAT%C3%8D+VOLTREG%C3%80+C-CH+MATAR%C3%93+A"
+   "reportSource": "https://jok.cat/acta/152255/CLUB+PAT%C3%8D+VOLTREG%C3%80+C-CH+MATAR%C3%93+A",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-10-03%7C12504%7C11875"
   },
   {
    "id": "2-5-6",
@@ -912,7 +916,8 @@
       }
      }
     ]
-   }
+   },
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-10-03%7C12166%7C11138"
   },
   {
    "id": "2-1-4",
@@ -1096,7 +1101,8 @@
       }
      }
     ]
-   }
+   },
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-10-03%7C11948%7C12131"
   },
   {
    "id": "3-4-3",
@@ -1291,7 +1297,8 @@
       }
      }
     ]
-   }
+   },
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-10-10%7C12131%7C12504"
   },
   {
    "id": "3-0-5",
@@ -1476,7 +1483,8 @@
      }
     ]
    },
-   "venue": "Pavelló SHUM"
+   "venue": "Pavelló SHUM",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-10-10%7C12282%7C12166"
   },
   {
    "id": "3-6-1",
@@ -1660,7 +1668,8 @@
       }
      }
     ]
-   }
+   },
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-10-11%7C11138%7C11948"
   },
   {
    "id": "4-3-6",
@@ -1844,7 +1853,8 @@
       }
      }
     ]
-   }
+   },
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-10-17%7C12504%7C11138"
   },
   {
    "id": "4-1-0",
@@ -2039,7 +2049,8 @@
       }
      }
     ]
-   }
+   },
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-10-17%7C11948%7C12282"
   },
   {
    "id": "4-2-4",
@@ -2069,7 +2080,7 @@
       "number": 9,
       "name": "BONFILL MARTINEZ ARNAU",
       "keeper": false,
-      "goals": null,
+      "goals": 0,
       "cards": {
        "blue": 0,
        "red": 0
@@ -2079,7 +2090,7 @@
       "number": 66,
       "name": "PEDREIRA BAREA DANIEL",
       "keeper": false,
-      "goals": null,
+      "goals": 0,
       "cards": {
        "blue": 0,
        "red": 0
@@ -2108,11 +2119,22 @@
      {
       "number": 29,
       "name": "GALLARDO CRESPILLO MARTÍ",
-      "keeper": false,
-      "goals": null,
+      "keeper": true,
+      "goals": 0,
       "cards": {
        "blue": 0,
        "red": 0
+      }
+     },
+     {
+      "number": 13,
+      "name": "FORNELLS RIQUE ERIC",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0,
+       "yellow": 0
       }
      }
     ],
@@ -2170,7 +2192,7 @@
      {
       "number": 10,
       "name": "LLOPIS CLIMENT NIL",
-      "keeper": false,
+      "keeper": true,
       "goals": 0,
       "cards": {
        "blue": 0,
@@ -2199,7 +2221,8 @@
      }
     ]
    },
-   "reportSource": "https://jok.cat/acta/152263/CH+MATAR%C3%93+A-VICIO+PHC+SANT+CUGAT++B"
+   "reportSource": "https://jok.cat/acta/152263/CH+MATAR%C3%93+A-VICIO+PHC+SANT+CUGAT++B",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-10-18%7C11875%7C12131"
   },
   {
    "id": "5-5-1",
@@ -2248,7 +2271,7 @@
      {
       "number": 20,
       "name": "OCHOA RODERO GERARD",
-      "keeper": false,
+      "keeper": true,
       "goals": 0,
       "cards": {
        "blue": 0,
@@ -2360,7 +2383,7 @@
      {
       "number": 39,
       "name": "RUIZ SANCHEZ VICTOR",
-      "keeper": false,
+      "keeper": true,
       "goals": 0,
       "cards": {
        "blue": 0,
@@ -2369,7 +2392,8 @@
      }
     ]
    },
-   "reportSource": "https://jok.cat/acta/152264/INNOAESTHETICS+HC+SANT+JUST+A-FENIE+ENERGIA+CERDANYOLA+CCH+B"
+   "reportSource": "https://jok.cat/acta/152264/INNOAESTHETICS+HC+SANT+JUST+A-FENIE+ENERGIA+CERDANYOLA+CCH+B",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-10-24%7C12166%7C11948"
   },
   {
    "id": "5-0-3",
@@ -2458,7 +2482,7 @@
      {
       "number": 90,
       "name": "CAIMEL GERONÈS OT",
-      "keeper": false,
+      "keeper": true,
       "goals": 0,
       "cards": {
        "blue": 0,
@@ -2470,7 +2494,7 @@
      {
       "number": 41,
       "name": "VERDAGUER SITJES GENÍS",
-      "keeper": false,
+      "keeper": true,
       "goals": 0,
       "cards": {
        "blue": 0,
@@ -2542,7 +2566,8 @@
    "reportSource": "https://jok.cat/acta/152265/SHUM+FRIT+RAVICH-CLUB+PAT%C3%8D+VOLTREG%C3%80+C",
    "fullMatchKeepers": {
     "home": "CAIMEL GERONÈS OT"
-   }
+   },
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-10-24%7C12282%7C12504"
   },
   {
    "id": "5-6-2",
@@ -2601,7 +2626,7 @@
      {
       "number": 1,
       "name": "ESPLUGAS TEIXIDÓ NIL",
-      "keeper": false,
+      "keeper": true,
       "goals": 0,
       "cards": {
        "blue": 0,
@@ -2634,7 +2659,7 @@
       "number": 31,
       "name": "MASSAGUER ALCALÀ ANIOL",
       "keeper": false,
-      "goals": null,
+      "goals": 0,
       "cards": {
        "blue": 0,
        "red": 0
@@ -2644,7 +2669,7 @@
       "number": 9,
       "name": "BONFILL MARTINEZ ARNAU",
       "keeper": false,
-      "goals": null,
+      "goals": 0,
       "cards": {
        "blue": 0,
        "red": 0
@@ -2654,7 +2679,7 @@
       "number": 66,
       "name": "PEDREIRA BAREA DANIEL",
       "keeper": false,
-      "goals": null,
+      "goals": 0,
       "cards": {
        "blue": 0,
        "red": 0
@@ -2664,7 +2689,7 @@
       "number": 4,
       "name": "LARREA RODRÍGUEZ GAIZKA",
       "keeper": false,
-      "goals": null,
+      "goals": 0,
       "cards": {
        "blue": 0,
        "red": 0
@@ -2674,7 +2699,7 @@
       "number": 8,
       "name": "BARRUFET GARRIGA GUIM",
       "keeper": false,
-      "goals": null,
+      "goals": 0,
       "cards": {
        "blue": 0,
        "red": 0
@@ -2683,16 +2708,28 @@
      {
       "number": 29,
       "name": "GALLARDO CRESPILLO MARTÍ",
-      "keeper": false,
-      "goals": null,
+      "keeper": true,
+      "goals": 0,
       "cards": {
        "blue": 0,
        "red": 0
       }
+     },
+     {
+      "number": 13,
+      "name": "FORNELLS RIQUE ERIC",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0,
+       "yellow": 0
+      }
      }
     ]
    },
-   "reportSource": "https://jok.cat/acta/152266/CLUB+PATI+CUBELLES++A-CH+MATAR%C3%93+A"
+   "reportSource": "https://jok.cat/acta/152266/CLUB+PATI+CUBELLES++A-CH+MATAR%C3%93+A",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-10-25%7C11138%7C11875"
   },
   {
    "id": "6-2-0",
@@ -2722,7 +2759,7 @@
       "number": 9,
       "name": "BONFILL MARTINEZ ARNAU",
       "keeper": false,
-      "goals": null,
+      "goals": 0,
       "cards": {
        "blue": 0,
        "red": 0
@@ -2742,7 +2779,7 @@
       "number": 4,
       "name": "LARREA RODRÍGUEZ GAIZKA",
       "keeper": false,
-      "goals": null,
+      "goals": 0,
       "cards": {
        "blue": 0,
        "red": 0
@@ -2752,7 +2789,7 @@
       "number": 8,
       "name": "BARRUFET GARRIGA GUIM",
       "keeper": false,
-      "goals": null,
+      "goals": 0,
       "cards": {
        "blue": 0,
        "red": 0
@@ -2761,11 +2798,22 @@
      {
       "number": 29,
       "name": "GALLARDO CRESPILLO MARTÍ",
-      "keeper": false,
-      "goals": null,
+      "keeper": true,
+      "goals": 0,
       "cards": {
        "blue": 0,
        "red": 0
+      }
+     },
+     {
+      "number": 13,
+      "name": "FORNELLS RIQUE ERIC",
+      "keeper": false,
+      "goals": 3,
+      "cards": {
+       "blue": 0,
+       "red": 0,
+       "yellow": 0
       }
      }
     ],
@@ -2833,7 +2881,7 @@
      {
       "number": 90,
       "name": "CAIMEL GERONÈS OT",
-      "keeper": false,
+      "keeper": true,
       "goals": 0,
       "cards": {
        "blue": 0,
@@ -2845,7 +2893,8 @@
    "reportSource": "https://jok.cat/acta/152270/CH+MATAR%C3%93+A-SHUM+FRIT+RAVICH",
    "fullMatchKeepers": {
     "away": "CAIMEL GERONÈS OT"
-   }
+   },
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-01%7C11875%7C12282"
   },
   {
    "id": "6-3-5",
@@ -2966,7 +3015,7 @@
      {
       "number": 20,
       "name": "OCHOA RODERO GERARD",
-      "keeper": false,
+      "keeper": true,
       "goals": 0,
       "cards": {
        "blue": 0,
@@ -3010,7 +3059,8 @@
     "home": {
      "GUIU CARRUANA RISQUEZ": "https://jok.cat/acta/149757/CE%2BARENYS%2BDE%2BMUNT%2BB-CLUB%2BPAT%C3%8D%2BVOLTREG%C3%80%2BD"
     }
-   }
+   },
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-01%7C12504%7C12166"
   },
   {
    "id": "6-4-6",
@@ -3079,7 +3129,7 @@
      {
       "number": 10,
       "name": "LLOPIS CLIMENT NIL",
-      "keeper": false,
+      "keeper": true,
       "goals": 0,
       "cards": {
        "blue": 0,
@@ -3151,7 +3201,7 @@
      {
       "number": 1,
       "name": "ESPLUGAS TEIXIDÓ NIL",
-      "keeper": false,
+      "keeper": true,
       "goals": 0,
       "cards": {
        "blue": 0,
@@ -3180,7 +3230,8 @@
      }
     ]
    },
-   "reportSource": "https://jok.cat/acta/152271/VICIO+PHC+SANT+CUGAT++B-CLUB+PATI+CUBELLES++A"
+   "reportSource": "https://jok.cat/acta/152271/VICIO+PHC+SANT+CUGAT++B-CLUB+PATI+CUBELLES++A",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-01%7C12131%7C11138"
   },
   {
    "id": "7-1-3",
@@ -3350,7 +3401,8 @@
      }
     ]
    },
-   "reportSource": "https://jok.cat/acta/152272/FENIE+ENERGIA+CERDANYOLA+CCH+B-CLUB+PAT%C3%8D+VOLTREG%C3%80+C"
+   "reportSource": "https://jok.cat/acta/152272/FENIE+ENERGIA+CERDANYOLA+CCH+B-CLUB+PAT%C3%8D+VOLTREG%C3%80+C",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-07%7C11948%7C12504"
   },
   {
    "id": "7-0-4",
@@ -3532,7 +3584,8 @@
      }
     ]
    },
-   "reportSource": "https://jok.cat/acta/152274/SHUM+FRIT+RAVICH-VICIO+PHC+SANT+CUGAT++B"
+   "reportSource": "https://jok.cat/acta/152274/SHUM+FRIT+RAVICH-VICIO+PHC+SANT+CUGAT++B",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-07%7C12282%7C12131"
   },
   {
    "id": "7-2-5",
@@ -3684,7 +3737,8 @@
      }
     ]
    },
-   "reportSource": "https://jok.cat/acta/152301/CH+MATAR%C3%93+A-INNOAESTHETICS+HC+SANT+JUST+A"
+   "reportSource": "https://jok.cat/acta/152301/CH+MATAR%C3%93+A-INNOAESTHETICS+HC+SANT+JUST+A",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-08%7C11875%7C12166"
   },
   {
    "id": "8-1-2",
@@ -3855,7 +3909,8 @@
      }
     ]
    },
-   "reportSource": "https://jok.cat/acta/152278/FENIE+ENERGIA+CERDANYOLA+CCH+B-CH+MATAR%C3%93+A"
+   "reportSource": "https://jok.cat/acta/152278/FENIE+ENERGIA+CERDANYOLA+CCH+B-CH+MATAR%C3%93+A",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-14%7C11948%7C11875"
   },
   {
    "id": "8-5-4",
@@ -4015,7 +4070,8 @@
      }
     ]
    },
-   "reportSource": "https://jok.cat/acta/152277/INNOAESTHETICS+HC+SANT+JUST+A-VICIO+PHC+SANT+CUGAT++B"
+   "reportSource": "https://jok.cat/acta/152277/INNOAESTHETICS+HC+SANT+JUST+A-VICIO+PHC+SANT+CUGAT++B",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-14%7C12166%7C12131"
   },
   {
    "id": "8-0-6",
@@ -4177,7 +4233,8 @@
      }
     ]
    },
-   "reportSource": "https://jok.cat/acta/152276/SHUM+FRIT+RAVICH-CLUB+PATI+CUBELLES++A"
+   "reportSource": "https://jok.cat/acta/152276/SHUM+FRIT+RAVICH-CLUB+PATI+CUBELLES++A",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-14%7C12282%7C11138"
   },
   {
    "id": "9-2-3",
@@ -4340,7 +4397,8 @@
     ]
    },
    "scoreSource": "HoqueiHub",
-   "reportSource": "https://jok.cat/acta/152283/CH+MATAR%C3%93+A-CLUB+PAT%C3%8D+VOLTREG%C3%80+C"
+   "reportSource": "https://jok.cat/acta/152283/CH+MATAR%C3%93+A-CLUB+PAT%C3%8D+VOLTREG%C3%80+C",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-22%7C11875%7C12504"
   },
   {
    "id": "9-6-5",
@@ -4491,7 +4549,8 @@
     ]
    },
    "scoreSource": "HoqueiHub",
-   "reportSource": "https://jok.cat/acta/152281/CLUB+PATI+CUBELLES++A-INNOAESTHETICS+HC+SANT+JUST+A"
+   "reportSource": "https://jok.cat/acta/152281/CLUB+PATI+CUBELLES++A-INNOAESTHETICS+HC+SANT+JUST+A",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-22%7C11138%7C12166"
   },
   {
    "id": "9-4-1",
@@ -4672,7 +4731,8 @@
     ]
    },
    "scoreSource": "HoqueiHub",
-   "reportSource": "https://jok.cat/acta/152282/VICIO+PHC+SANT+CUGAT++B-FENIE+ENERGIA+CERDANYOLA+CCH+B"
+   "reportSource": "https://jok.cat/acta/152282/VICIO+PHC+SANT+CUGAT++B-FENIE+ENERGIA+CERDANYOLA+CCH+B",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-22%7C12131%7C11948"
   },
   {
    "id": "10-3-4",
@@ -4843,7 +4903,8 @@
     ]
    },
    "scoreSource": "HoqueiHub",
-   "reportSource": "https://jok.cat/acta/152286/CLUB+PAT%C3%8D+VOLTREG%C3%80+C-VICIO+PHC+SANT+CUGAT++B"
+   "reportSource": "https://jok.cat/acta/152286/CLUB+PAT%C3%8D+VOLTREG%C3%80+C-VICIO+PHC+SANT+CUGAT++B",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-28%7C12504%7C12131"
   },
   {
    "id": "10-5-0",
@@ -5026,7 +5087,8 @@
     ]
    },
    "scoreSource": "HoqueiHub",
-   "reportSource": "https://jok.cat/acta/152284/INNOAESTHETICS+HC+SANT+JUST+A-SHUM+FRIT+RAVICH"
+   "reportSource": "https://jok.cat/acta/152284/INNOAESTHETICS+HC+SANT+JUST+A-SHUM+FRIT+RAVICH",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-28%7C12166%7C12282"
   },
   {
    "id": "10-1-6",
@@ -5187,7 +5249,8 @@
     ]
    },
    "scoreSource": "HoqueiHub",
-   "reportSource": "https://jok.cat/acta/152285/FENIE+ENERGIA+CERDANYOLA+CCH+B-CLUB+PATI+CUBELLES++A"
+   "reportSource": "https://jok.cat/acta/152285/FENIE+ENERGIA+CERDANYOLA+CCH+B-CLUB+PATI+CUBELLES++A",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-11-28%7C11948%7C11138"
   },
   {
    "id": "11-4-2",
@@ -5360,7 +5423,8 @@
     ]
    },
    "scoreSource": "HoqueiHub",
-   "reportSource": "https://jok.cat/acta/152291/VICIO+PHC+SANT+CUGAT++B-CH+MATAR%C3%93+A"
+   "reportSource": "https://jok.cat/acta/152291/VICIO+PHC+SANT+CUGAT++B-CH+MATAR%C3%93+A",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-12-02%7C12131%7C11875"
   },
   {
    "id": "11-0-1",
@@ -5533,7 +5597,8 @@
     ]
    },
    "scoreSource": "HoqueiHub",
-   "reportSource": "https://jok.cat/acta/152289/SHUM+FRIT+RAVICH-FENIE+ENERGIA+CERDANYOLA+CCH+B"
+   "reportSource": "https://jok.cat/acta/152289/SHUM+FRIT+RAVICH-FENIE+ENERGIA+CERDANYOLA+CCH+B",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-12-04%7C12282%7C11948"
   },
   {
    "id": "11-6-3",
@@ -5684,7 +5749,8 @@
     ]
    },
    "scoreSource": "HoqueiHub",
-   "reportSource": "https://jok.cat/acta/152290/CLUB+PATI+CUBELLES++A-CLUB+PAT%C3%8D+VOLTREG%C3%80+C"
+   "reportSource": "https://jok.cat/acta/152290/CLUB+PATI+CUBELLES++A-CLUB+PAT%C3%8D+VOLTREG%C3%80+C",
+   "okmobReportSource": "https://okmob.app/c/4786/p/4786%7C2026-12-05%7C11138%7C12504"
   },
   {
    "id": "12-3-0",
