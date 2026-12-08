@@ -55,3 +55,19 @@ test('keeper cards show proven goals and explain each missing match', () => {
   assert.match(second, /Gols encaixats atribuïts<\/dt><dd>—<\/dd>/);
   assert.doesNotMatch(markup, /Dades pendents de completar/);
 });
+
+test('a manually confirmed full-match keeper counts when the roster has no keeper mark', () => {
+  const confirmed = player('A');
+  const home = {...match('one', '2026-10-24', [confirmed], []), fullMatchKeepers: {home: 'A'}};
+  const away = {
+    ...match('two', '2026-11-01', [], [confirmed]),
+    home: 'Rival',
+    away: 'SHUM',
+    score: [5, 0],
+    fullMatchKeepers: {away: 'A'},
+  };
+  const [keeper] = playerStats([home, away]).keepers;
+  assert.equal(keeper.name, 'A');
+  assert.equal(keeper.appearances, 2);
+  assert.equal(keeper.conceded, 6);
+});
