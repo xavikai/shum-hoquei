@@ -30,15 +30,18 @@ function selectedRival() {
 }
 
 function retainPublishedReports(cached, published) {
-  const sources = new Map(published.matches.filter(match => match.reportSource || match.fullMatchKeepers).map(match => [match.id, match]));
+  const sources = new Map(published.matches.filter(match =>
+    match.reportSource || match.fullMatchKeepers || match.keeperRoleSources).map(match => [match.id, match]));
   return cached.map(match => {
     const source = sources.get(match.id);
     if (!source || source.home !== match.home || source.away !== match.away) return match;
-    const fullMatchKeepers = source.fullMatchKeepers ?
-      {fullMatchKeepers: {...match.fullMatchKeepers, ...source.fullMatchKeepers}} : {};
-    if (!source.reportSource || String(source.score) !== String(match.score)) return {...match, ...fullMatchKeepers};
+    const keeperDetails = {
+      ...(source.fullMatchKeepers && {fullMatchKeepers: {...match.fullMatchKeepers, ...source.fullMatchKeepers}}),
+      ...(source.keeperRoleSources && {keeperRoleSources: {...match.keeperRoleSources, ...source.keeperRoleSources}}),
+    };
+    if (!source.reportSource || String(source.score) !== String(match.score)) return {...match, ...keeperDetails};
     const rosters = retainBetterGoalBreakdown(match.rosters, source.rosters, match.score);
-    return {...match, officialId: match.officialId || source.officialId, reportSource: source.reportSource, rosters, ...fullMatchKeepers};
+    return {...match, officialId: match.officialId || source.officialId, reportSource: source.reportSource, rosters, ...keeperDetails};
   });
 }
 const tell=s=>{$('#notice').textContent=s;};

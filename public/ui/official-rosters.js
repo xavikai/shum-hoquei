@@ -22,15 +22,17 @@ export function fillConceded(match) {
   for (const [index, side] of ['home', 'away'].entries()) {
     const players = match.rosters[side] ?? [];
     const confirmedName = match.fullMatchKeepers?.[side];
-    const confirmed = confirmedName && players.find(player =>
-      player.name.localeCompare(confirmedName, 'ca', {sensitivity: 'base'}) === 0);
+    const sameName = (player, name) => player.name.localeCompare(name, 'ca', {sensitivity: 'base'}) === 0;
+    const confirmed = confirmedName && players.find(player => sameName(player, confirmedName));
     const marked = players.filter(player => player.keeper);
     const keeper = confirmed || (marked.length === 1 ? marked[0] : null);
-    rosters[side] = keeper ? players.map(player => player === keeper ? {
-      ...player,
-      keeper: true,
-      conceded: player.conceded ?? match.score[1 - index],
-    } : player) : players;
+    const roleSources = Object.entries(match.keeperRoleSources?.[side] ?? {});
+    rosters[side] = keeper || roleSources.length ? players.map(player => {
+      if (player === keeper) return {...player, keeper: true, conceded: player.conceded ?? match.score[1 - index]};
+      const source = roleSources.find(([name]) => sameName(player, name))?.[1];
+      return typeof source === 'string' && source.startsWith('https://jok.cat/acta/') ?
+        {...player, keeperRoleSource: source} : player;
+    }) : players;
   }
   return {...match, rosters};
 }

@@ -64,7 +64,9 @@ function keeperGapsMarkup(player, matches, ownGroup) {
     const date = match.date ? ` · ${matchDate.format(new Date(match.date + 'T12:00:00Z'))}` : '';
     const detail = (match.group || ownGroup) === ownGroup ?
       ` <button type="button" class="quiet" data-match="${esc(match.id)}">Fitxa del partit</button>` : '';
-    missing.push(`<li><strong>Jornada ${esc(match.round)} · ${esc(opponent)}${date}</strong><br>${reason}${detail}</li>`);
+    const roleSource = row.keeperRoleSource?.startsWith('https://jok.cat/acta/') ?
+      ` <a class="quiet" href="${esc(row.keeperRoleSource)}" target="_blank" rel="noopener">Posició en una altra acta</a>` : '';
+    missing.push(`<li><strong>Jornada ${esc(match.round)} · ${esc(opponent)}${date}</strong><br>${reason}${detail}${roleSource}</li>`);
   }
   if (!missing.length) return '';
   return `<details class="rank-gaps">
