@@ -81,6 +81,20 @@ nav button[hidden]{display:none}
 
 .team-crest img + .crest-initials { display: none; }
 
+.week-teams {
+  display: grid;
+  gap: 5px;
+}
+
+.team-with-crest {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  overflow-wrap: anywhere;
+}
+
+.team-with-crest .team-crest { --crest-size: 23px; }
+
 .next-team .team-crest {
   --crest-size: 49px;
   margin-bottom: 8px;

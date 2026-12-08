@@ -2,6 +2,7 @@ import {defaultWeek,madridDay,shiftDay,weekRange,weeklySchedule} from './weekly-
 import {refreshTeam} from './fecapa-browser.js';
 import {readFavorites} from './favorites.js';
 import {markTry,readLastTry,shouldRefresh} from './live-refresh.js';
+import {teamCrest} from './crests.js';
 const cacheKey=team=>team.id==='infantil-or'?'shum-league':'shum-league:'+team.id;
 function cached(team,data){try{const c=JSON.parse(localStorage.getItem(cacheKey(team)));if(c?.matches?.length&&c.team===data.team&&c.updatedAt>data.updatedAt)return {...c,teamCoaches:{...data.teamCoaches,...c.teamCoaches}};}catch{}return data;}
 // Equips amb partits jugats sense resultat: es consulten a FECAPA (3 alhora) i es desen com a còpia local.
@@ -22,8 +23,13 @@ const readHL=()=>{try{return localStorage.getItem(HL_KEY)!=='0';}catch{return tr
 const saveHL=v=>{try{localStorage.setItem(HL_KEY,v?'1':'0');}catch{}};
 const WEEK_CELLS=['week-day','week-time','week-where','week-match','week-score'];
 // El partit es mostra tal com es juga: local – visitant. El nostre equip, en vermell; CASA/FORA ben visible.
-function htmlCells(r){const ours=`<strong class="week-shum">${esc(r.labels.join(' / '))}</strong>`,rival=esc(r.opponent);
- return [esc(day(r.date)),esc(r.time?r.time+' h':'Pendent'),`<span class="week-badge ${r.home?'is-home':'is-away'}">${r.home?'CASA':'FORA'}</span>`,r.home?`${ours} – ${rival}`:`${rival} – ${ours}`,esc(r.score?r.score.join(' – '):'—')];}
+function htmlCells(r){
+ const ownName = r.home ? r.host : r.away;
+ const ours = `<span class="team-with-crest">${teamCrest(ownName)}<strong class="week-shum">${esc(r.labels.join(' / '))}</strong></span>`;
+ const rival = `<span class="team-with-crest">${teamCrest(r.opponent)}<span>${esc(r.opponent)}</span></span>`;
+ const match = r.home ? `${ours}${rival}` : `${rival}${ours}`;
+ return [esc(day(r.date)),esc(r.time?r.time+' h':'Pendent'),`<span class="week-badge ${r.home?'is-home':'is-away'}">${r.home?'CASA':'FORA'}</span>`,`<span class="week-teams">${match}</span>`,esc(r.score?r.score.join(' - '):'-')];
+}
 function cells(row){return [day(row.date),row.time?row.time+' h':'Pendent',row.labels.join(' / '),row.opponent,row.place+' · '+row.host,row.score?row.score.join(' – '):'—'];}
 async function poster(model,range,season){
  const canvas=document.createElement('canvas'),ctx=canvas.getContext('2d'),widths=[122,100,260,260,290,108];
