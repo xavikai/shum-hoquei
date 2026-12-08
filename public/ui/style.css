@@ -196,6 +196,12 @@ nav button[hidden]{display:none}
 .standings-table .standings-stat:nth-last-child(2) { width: clamp(27px, 7cqi, 65px); }
 .standings-table .standings-points { width: clamp(31px, 9cqi, 74px); }
 .standings-table .standings-team { text-align: left; }
+.standings-instruction { margin: 0 0 10px; }
+.standings-team-link { text-decoration: none; }
+.standings-team-link > span:last-child { text-decoration: underline; text-underline-offset: 2px; }
+.standings-team-link:focus-visible { outline-offset: 0; }
+.league-profile-crest { flex: 0 0 auto; margin: 0 12px 0 18px; z-index: 1; }
+.league-profile-crest .team-crest { --crest-size: clamp(42px, 12vw, 105px); }
 .standings-table tbody .standings-team {
   color: inherit;
   font-size: 14px;
