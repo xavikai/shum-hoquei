@@ -2,7 +2,7 @@
  "league": "Infantil Or · Grup 8",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4786",
- "updatedAt": "2026-12-05T20:21:55.657Z",
+ "updatedAt": "2026-12-08T13:32:54.225Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "SHUM Frit Ravich",
@@ -2086,9 +2086,162 @@
    ],
    "officialId": "152265",
    "rosters": {
-    "home": [],
-    "away": []
-   }
+    "home": [
+     {
+      "number": 47,
+      "name": "FELIU DIAZ ADAN",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 38,
+      "name": "FAIG MOLINA ARAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "FUGAROLAS MARTINEZ GENIS",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 37,
+      "name": "SOUSA VIURE GRAU",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 26,
+      "name": "BANCELLS TOMÀS JOEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 35,
+      "name": "OLLER ARTIGAS LLUC",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 32,
+      "name": "SILLERO VRAY MARTIN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 90,
+      "name": "CAIMEL GERONÈS OT",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 41,
+      "name": "VERDAGUER SITJES GENÍS",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 42,
+      "name": "MASOLIVER RUSIÑOL GERARD",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "TORRENTS MOTOS IVET",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 61,
+      "name": "BLANCAFORT CASELLAS MARIA",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 55,
+      "name": "ESPINAL SERRA POL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "ARES ROCABRUNA RICARD",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 57,
+      "name": "FERRER MORA ROC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
+   },
+   "reportSource": "https://jok.cat/acta/152265/SHUM+FRIT+RAVICH-CLUB+PAT%C3%8D+VOLTREG%C3%80+C"
   },
   {
    "id": "5-6-2",
@@ -2120,9 +2273,142 @@
    ],
    "officialId": "152270",
    "rosters": {
-    "home": [],
-    "away": []
-   }
+    "home": [
+     {
+      "number": 31,
+      "name": "MASSAGUER ALCALÀ ANIOL",
+      "keeper": false,
+      "goals": null,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 9,
+      "name": "BONFILL MARTINEZ ARNAU",
+      "keeper": false,
+      "goals": null,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 66,
+      "name": "PEDREIRA BAREA DANIEL",
+      "keeper": false,
+      "goals": null,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 4,
+      "name": "LARREA RODRÍGUEZ GAIZKA",
+      "keeper": false,
+      "goals": null,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 8,
+      "name": "BARRUFET GARRIGA GUIM",
+      "keeper": false,
+      "goals": null,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 29,
+      "name": "GALLARDO CRESPILLO MARTÍ",
+      "keeper": false,
+      "goals": null,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 38,
+      "name": "FAIG MOLINA ARAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "FUGAROLAS MARTINEZ GENIS",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 37,
+      "name": "SOUSA VIURE GRAU",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 26,
+      "name": "BANCELLS TOMÀS JOEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 35,
+      "name": "OLLER ARTIGAS LLUC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 32,
+      "name": "SILLERO VRAY MARTIN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 90,
+      "name": "CAIMEL GERONÈS OT",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
+   },
+   "reportSource": "https://jok.cat/acta/152270/CH+MATAR%C3%93+A-SHUM+FRIT+RAVICH"
   },
   {
    "id": "6-3-5",
@@ -2188,9 +2474,174 @@
    ],
    "officialId": "152274",
    "rosters": {
-    "home": [],
-    "away": []
-   }
+    "home": [
+     {
+      "number": 47,
+      "name": "FELIU DIAZ ADAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 38,
+      "name": "FAIG MOLINA ARAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "FUGAROLAS MARTINEZ GENIS",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 37,
+      "name": "SOUSA VIURE GRAU",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 26,
+      "name": "BANCELLS TOMÀS JOEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 35,
+      "name": "OLLER ARTIGAS LLUC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 32,
+      "name": "SILLERO VRAY MARTIN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 90,
+      "name": "CAIMEL GERONÈS OT",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      },
+      "conceded": 3
+     }
+    ],
+    "away": [
+     {
+      "number": 36,
+      "name": "MERCADAL IBARZABAL ANE",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 72,
+      "name": "TOME ROIG JOAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 58,
+      "name": "MAURI CRIADO MARTI",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 47,
+      "name": "FERNÁNDEZ RODRÍGUEZ MIQUEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "SITJÀ SALAS NEL",
+      "keeper": false,
+      "goals": 3,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 10,
+      "name": "LLOPIS CLIMENT NIL",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      },
+      "conceded": 0
+     },
+     {
+      "number": 42,
+      "name": "EGGENS VILELLA OLIVER",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "MAURI CRIADO POL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
+   },
+   "reportSource": "https://jok.cat/acta/152274/SHUM+FRIT+RAVICH-VICIO+PHC+SANT+CUGAT++B"
   },
   {
    "id": "7-2-5",
@@ -2256,9 +2707,154 @@
    ],
    "officialId": "152276",
    "rosters": {
-    "home": [],
-    "away": []
-   }
+    "home": [
+     {
+      "number": 38,
+      "name": "FAIG MOLINA ARAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "FUGAROLAS MARTINEZ GENIS",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 37,
+      "name": "SOUSA VIURE GRAU",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 26,
+      "name": "BANCELLS TOMÀS JOEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      }
+     },
+     {
+      "number": 35,
+      "name": "OLLER ARTIGAS LLUC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 32,
+      "name": "SILLERO VRAY MARTIN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 90,
+      "name": "CAIMEL GERONÈS OT",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      },
+      "conceded": 6
+     }
+    ],
+    "away": [
+     {
+      "number": 40,
+      "name": "MORENO LOPEZ ERIC",
+      "keeper": false,
+      "goals": 3,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 4,
+      "name": "COBACHO GALLEGO IAN",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "DASILVA MARTÍ JAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 60,
+      "name": "JIMENEZ BAGES MARC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 1,
+      "name": "ESPLUGAS TEIXIDÓ NIL",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      },
+      "conceded": 0
+     },
+     {
+      "number": 17,
+      "name": "PEINADO BECHIRO POL",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 79,
+      "name": "ROMERO LUQUE ROC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
+   },
+   "reportSource": "https://jok.cat/acta/152276/SHUM+FRIT+RAVICH-CLUB+PATI+CUBELLES++A"
   },
   {
    "id": "9-2-3",
@@ -2343,12 +2939,177 @@
     3,
     1
    ],
-   "officialId": null,
+   "officialId": "152284",
    "rosters": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "number": 7,
+      "name": "TRILLO ADMETLLA ALVARO",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 23,
+      "name": "OCHOA RODERO ASIER",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 19,
+      "name": "Dídac Pou Bonjoch",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 18,
+      "name": "RAMIREZ SPANOS EKAITZ",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      }
+     },
+     {
+      "number": 20,
+      "name": "OCHOA RODERO GERARD",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      },
+      "conceded": 1
+     },
+     {
+      "number": 79,
+      "name": "Jan Tena Bescós",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 30,
+      "name": "VILLAR ENRIQUEZ MAX",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "TENA BESCÓS PAU",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 47,
+      "name": "FELIU DIAZ ADAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 38,
+      "name": "FAIG MOLINA ARAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "FUGAROLAS MARTINEZ GENIS",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 37,
+      "name": "SOUSA VIURE GRAU",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 26,
+      "name": "BANCELLS TOMÀS JOEL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 35,
+      "name": "OLLER ARTIGAS LLUC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 32,
+      "name": "SILLERO VRAY MARTIN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 90,
+      "name": "CAIMEL GERONÈS OT",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      },
+      "conceded": 3
+     }
+    ]
    },
-   "scoreSource": "HoqueiHub"
+   "scoreSource": "HoqueiHub",
+   "reportSource": "https://jok.cat/acta/152284/INNOAESTHETICS+HC+SANT+JUST+A-SHUM+FRIT+RAVICH"
   },
   {
    "id": "10-1-6",
@@ -2397,12 +3158,167 @@
     1,
     1
    ],
-   "officialId": null,
+   "officialId": "152289",
    "rosters": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "number": 47,
+      "name": "FELIU DIAZ ADAN",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "FUGAROLAS MARTINEZ GENIS",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 37,
+      "name": "SOUSA VIURE GRAU",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 26,
+      "name": "BANCELLS TOMÀS JOEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 35,
+      "name": "OLLER ARTIGAS LLUC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 32,
+      "name": "SILLERO VRAY MARTIN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 90,
+      "name": "CAIMEL GERONÈS OT",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      },
+      "conceded": 1
+     }
+    ],
+    "away": [
+     {
+      "number": 77,
+      "name": "VIVANCOS CHAVES ADRIÀ",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 7,
+      "name": "Bruna Casas Rincón",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 19,
+      "name": "MIRANDA MOISES GAEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 80,
+      "name": "PEIG VAYREDA JAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 16,
+      "name": "LONGUEIRA GARCIA JOEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 63,
+      "name": "ONIEVA CASTAN NIL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 23,
+      "name": "RIBAS GARCÍA ROGER",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "RUIZ SANCHEZ VICTOR",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      },
+      "conceded": 1
+     }
+    ]
    },
-   "scoreSource": "HoqueiHub"
+   "scoreSource": "HoqueiHub",
+   "reportSource": "https://jok.cat/acta/152289/SHUM+FRIT+RAVICH-FENIE+ENERGIA+CERDANYOLA+CCH+B"
   },
   {
    "id": "11-6-3",
