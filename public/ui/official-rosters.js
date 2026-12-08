@@ -15,5 +15,22 @@ export function retainBetterGoalBreakdown(current, verified, score) {
   }));
 }
 
-// Gols encaixats: a l'acta de FECAPA només hi ha un porter marcat (P) per equip quan ha jugat tot el partit; aleshores els gols encaixats són els gols del rival. Amb dos porters no es pot repartir i queda pendent. Mai sobreescriu un valor introduït manualment.
-export function fillConceded(m){if(!Array.isArray(m?.score)||!m.rosters)return m;const rosters={};for(const [i,side] of ['home','away'].entries()){const list=m.rosters[side]||[],keepers=list.filter(p=>p.keeper);rosters[side]=keepers.length===1?list.map(p=>p.keeper&&p.conceded==null?{...p,conceded:m.score[1-i]}:p):list;}return {...m,rosters};}
+export function fillConceded(match) {
+  if (!Array.isArray(match?.score) || !match.rosters) return match;
+
+  const rosters = {};
+  for (const [index, side] of ['home', 'away'].entries()) {
+    const players = match.rosters[side] ?? [];
+    const confirmedName = match.fullMatchKeepers?.[side];
+    const confirmed = confirmedName && players.find(player =>
+      player.name.localeCompare(confirmedName, 'ca', {sensitivity: 'base'}) === 0);
+    const marked = players.filter(player => player.keeper);
+    const keeper = confirmed || (marked.length === 1 ? marked[0] : null);
+    rosters[side] = keeper ? players.map(player => player === keeper ? {
+      ...player,
+      keeper: true,
+      conceded: player.conceded ?? match.score[1 - index],
+    } : player) : players;
+  }
+  return {...match, rosters};
+}

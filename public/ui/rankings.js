@@ -139,7 +139,7 @@ export function rankingsMarkup(matches, kind, {
 
   if (kind === 'porters') {
     return `${controls}
-      <p class="muted">La mitjana es calcula amb els partits en què l’acta permet atribuir els gols encaixats. Les posicions del rànquing requereixen dades de totes les actes en què consta el porter.</p>
+      <p class="muted">La mitjana es calcula amb els partits amb gols encaixats atribuïts. Les posicions del rànquing requereixen dades de tots els partits en què consta el porter.</p>
       ${coverage}${keepersMarkup(matches, stats, choose, renderCard, keeperOrder, ownGroup)}`;
   }
   if (kind === 'targetes') {
