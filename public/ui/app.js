@@ -22,15 +22,68 @@ const matches=()=>league.matches.map(matchData),played=()=>matches().filter(m=>m
 const short=t=>t===own()&&league.teams.filter(x=>x.startsWith('SHUM')).length===1?'SHUM':t;
 function initials(t){if(t.startsWith('SHUM'))return 'SHUM';const words=t.split(' ').filter(w=>!/^(de|del|la|el|i|les|els|d’)$/i.test(w)),acr=words.findIndex(w=>/^[A-Z]{2,4}$/.test(w));if(acr>=0)return (words[acr]+(words[acr+1]?.[0]||'')).toUpperCase().slice(0,4);return words.slice(0,3).map(w=>w[0]).join('').toUpperCase();}
 const score=m=>m.score?m.score.join(' – '):'vs';
-function teamBadge(t){return `<div><div class="team-circle ${isOwnTeam(t)?'shum':''}">${initials(t)}</div><div class="team-name">${esc(short(t))}</div></div>`;}
+// Escuts dels clubs de l’Infantil Or publicats a FECAPA.
+const clubCrests = [
+  [/^shum\b/, 'badge.png'],
+  [/\bcerdanyola (?:cch|ch)\b/, 'crest-cerdanyola.webp'],
+  [/\b(?:ch|club hoquei) mataro\b/, 'crest-mataro.webp'],
+  [/\bvoltrega\b/, 'crest-voltrega.webp'],
+  [/\bsant cugat\b/, 'crest-sant-cugat.webp'],
+  [/\bsant just\b/, 'crest-sant-just.webp'],
+  [/\bcubelles\b/, 'crest-cubelles.webp'],
+];
+function teamCrest(name) {
+  const club = name.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  const match = clubCrests.find(([pattern]) => pattern.test(club));
+  const image = match ? `<img src="${asset(match[1]).href}" width="150" height="150" alt="">` : "";
+  return `<span class="team-crest" aria-hidden="true">${image}<span class="crest-initials">${esc(initials(name))}</span></span>`;
+}
+$('#content').addEventListener('error', event => {
+  if (event.target.matches('.team-crest img')) event.target.remove();
+}, true);
+function teamBadge(t) {
+  return `<div class="next-team">${teamCrest(t)}<div class="team-name">${esc(short(t))}</div></div>`;
+}
 function detailButton(m,label='Fitxa del partit →'){return `<button class="secondary" data-match="${esc(m.id)}">${label}</button>`;}
 function matchActions(m){return `<div class="match-actions">${detailButton(m)}${m.video?`<a class="secondary video-link" href="${esc(safeURL(m.video))}" target="_blank" rel="noopener" aria-label="Vídeo del partit ${esc(short(m.home))} – ${esc(short(m.away))}">▷ Vídeo ↗</a>`:m.score&&team.videos?'<span class="video-pending">Vídeo pendent</span>':''}</div>`;}
 function download(name,content,type){const u=URL.createObjectURL(new Blob([content],{type}));const a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),30000);}
 function home(){const all=matches(),stats=standings(all,league.teams),s=stats.find(t=>isOwnTeam(t.team))||{pj:0,pts:0,gf:0,gc:0},next=all.filter(m=>isSHUM(m)&&!m.score&&m.date).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time))[0],recent=played().filter(isSHUM).sort((a,b)=>(b.date||'').localeCompare(a.date||'')).slice(0,3);
 return `<section class="hero"><div><span class="red-tag">SOM EQUIP. SOM SHUM.</span><h2>El partit continua<br>fora de la pista.</h2><p>Calendari, resultats${team.videos?' i vídeos':''} de ${esc(team.label)}. La nostra temporada, en un mateix lloc.</p><button class="primary" data-view="calendari">Veure els partits <span>↗</span></button></div><img class="hero-badge" src="${new URL('./badge.png',import.meta.url).href}" alt="SHUM"></section><div class="stats">${[['Partits jugats',s.pj,'▦'],['Punts',s.pts,'↗'],['Gols a favor',s.gf,'◎'],team.videos?['Vídeos desats',all.filter(m=>m.video&&isSHUM(m)).length,'▷']:['Gols en contra',s.gc??0,'◈']].map(([label,value,icon])=>`<div class="stat"><div><span>${label}</span><strong>${value}</strong></div><em>${icon}</em></div>`).join('')}</div><div class="grid-two"><section><div class="section-title"><h2>El proper partit</h2><span class="tiny">${next?'JORNADA '+next.round:''}</span></div>${next?`<div class="panel next"><div class="next-date"><strong>${date(next.date)}</strong><span class="tiny">${next.time} h · ${isOwnTeam(next.home)?'A CASA':'A FORA'}</span></div><div class="teams-vs">${teamBadge(next.home)}<span class="vs">VS</span>${teamBadge(next.away)}</div><div class="next-bottom"><span class="tiny">Horari del calendari</span>${detailButton(next)}</div></div>`:'<div class="empty">No hi ha partits pendents al calendari.</div>'}</section><section><div class="section-title"><h2>Últims resultats</h2><button data-view="calendari">Tots els resultats ↗</button></div><div class="panel">${recent.map(m=>{const mine=isOwnTeam(m.home)?m.score[0]:m.score[1],other=isOwnTeam(m.home)?m.score[1]:m.score[0];return `<div class="result-line"><div class="result-square ${mine<other?'loss':''}">${mine>other?'V':mine<other?'D':'E'}</div><div class="result-info"><strong>${esc(short(m.home))} – ${esc(short(m.away))}</strong><span>${date(m.date)} · Jornada ${m.round}</span></div><strong class="score-big">${score(m)}</strong>${matchActions(m)}</div>`;}).join('')||'<p class="muted">Encara no hi ha resultats.</p>'}</div></section></div>`;
 }
-function calendar(){let list=matches().filter(m=>(!onlySHUM||isSHUM(m))&&(!round||m.round===Number(round))&&(filter==='all'||filter==='played'&&m.score||filter==='next'&&!m.score)&&(!search||(m.home+' '+m.away).toLowerCase().includes(search.toLowerCase())));list.sort((a,b)=>((a.date||'9999')+a.time).localeCompare((b.date||'9999')+b.time));return `<p class="muted">Tots els partits de ${esc(league.league)}, amb hora local de Catalunya.</p><div class="controls"><label><input id="only-shum" type="checkbox" ${onlySHUM?'checked':''}> Només el nostre equip</label><select id="round" aria-label="Jornada"><option value="">Totes les jornades</option>${Array.from({length:Math.max(0,...league.matches.map(m=>m.round))},(_,i)=>`<option value="${i+1}" ${round===String(i+1)?'selected':''}>Jornada ${i+1}</option>`).join('')}</select><select id="filter" aria-label="Estat del partit">${[['all','Tots els partits'],['played','Finalitzats'],['next','Pendents']].map(([v,l])=>`<option value="${v}" ${v===filter?'selected':''}>${l}</option>`).join('')}</select><input id="search" type="search" aria-label="Cerca equip" placeholder="Cerca un equip…" value="${esc(search)}"></div><div class="match-list">${list.map(m=>`<article class="match-card ${isSHUM(m)?'shum-match':''}"><div class="date-block"><span>JORNADA ${m.round}</span><strong>${date(m.date)}</strong><span>${m.time||'Hora pendent'}${m.time?' h':''}</span></div><div class="team-name">${esc(m.home)}</div><div class="score">${score(m)}</div><div class="team-name away">${esc(m.away)}</div>${matchActions(m)}</article>`).join('')||'<div class="empty">Cap partit coincideix amb aquests filtres.</div>'}</div>`;}
-function classification(){const rows=standings(matches(),league.teams);return `<p class="muted">Punts calculats amb els resultats importats: victòria 3, empat 1. En empats a punts s’ordena per diferència de gols; consulta FECAPA per als desempats oficials.</p><div class="panel table-wrap"><table><thead><tr>${['#','Equip','PJ','PG','PE','PP','GF','GC','DG','Punts'].map(t=>`<th>${t}</th>`).join('')}</tr></thead><tbody>${rows.map((r,i)=>`<tr class="${isOwnTeam(r.team)?'shum-row':''}"><td>${i+1}</td><td>${esc(r.team)}</td>${[r.pj,r.pg,r.pe,r.pp,r.gf,r.gc,r.gf-r.gc].map(x=>`<td>${x}</td>`).join('')}<td><strong>${r.pts}</strong></td></tr>`).join('')}</tbody></table></div>`;}
+function calendar(){let list=matches().filter(m=>(!onlySHUM||isSHUM(m))&&(!round||m.round===Number(round))&&(filter==='all'||filter==='played'&&m.score||filter==='next'&&!m.score)&&(!search||(m.home+' '+m.away).toLowerCase().includes(search.toLowerCase())));list.sort((a,b)=>((a.date||'9999')+a.time).localeCompare((b.date||'9999')+b.time));return `<p class="muted">Tots els partits de ${esc(league.league)}, amb hora local de Catalunya.</p><div class="controls"><label><input id="only-shum" type="checkbox" ${onlySHUM?'checked':''}> Només el nostre equip</label><select id="round" aria-label="Jornada"><option value="">Totes les jornades</option>${Array.from({length:Math.max(0,...league.matches.map(m=>m.round))},(_,i)=>`<option value="${i+1}" ${round===String(i+1)?'selected':''}>Jornada ${i+1}</option>`).join('')}</select><select id="filter" aria-label="Estat del partit">${[['all','Tots els partits'],['played','Finalitzats'],['next','Pendents']].map(([v,l])=>`<option value="${v}" ${v===filter?'selected':''}>${l}</option>`).join('')}</select><input id="search" type="search" aria-label="Cerca equip" placeholder="Cerca un equip…" value="${esc(search)}"></div><div class="match-list">${list.map(m=>`<article class="match-card ${isSHUM(m)?'shum-match':''}"><div class="date-block"><span>JORNADA ${m.round}</span><strong>${date(m.date)}</strong><span>${m.time||'Hora pendent'}${m.time?' h':''}</span></div><div class="team-name match-team">${teamCrest(m.home)}<span>${esc(m.home)}</span></div><div class="score">${score(m)}</div><div class="team-name match-team away">${teamCrest(m.away)}<span>${esc(m.away)}</span></div>${matchActions(m)}</article>`).join('')||'<div class="empty">Cap partit coincideix amb aquests filtres.</div>'}</div>`;}
+function classification() {
+  const rows = standings(matches(), league.teams);
+  const statistics = [
+    ['PJ', 'Partits jugats', row => row.pj],
+    ['PG', 'Partits guanyats', row => row.pg],
+    ['PE', 'Partits empatats', row => row.pe],
+    ['PP', 'Partits perduts', row => row.pp],
+    ['GF', 'Gols a favor', row => row.gf],
+    ['GC', 'Gols en contra', row => row.gc],
+    ['DG', 'Diferència de gols', row => row.gf - row.gc],
+  ];
+  return `<div class="panel standings-panel">
+    <table class="standings-table" aria-labelledby="page-title" aria-describedby="standings-note">
+      <thead><tr>
+        <th scope="col" class="standings-rank" aria-label="Posició">#</th>
+        <th scope="col" class="standings-team">Equip</th>
+        ${statistics.map(([label, title]) => `<th scope="col" class="standings-stat" aria-label="${title}"><abbr title="${title}">${label}</abbr></th>`).join('')}
+        <th scope="col" class="standings-points" aria-label="Punts"><abbr title="Punts">Pts</abbr></th>
+      </tr></thead>
+      <tbody>
+        ${rows.map((row, index) => `<tr class="${isOwnTeam(row.team) ? 'shum-row' : ''}">
+          <td class="standings-rank">${index + 1}</td>
+          <th scope="row" class="standings-team">
+            <span class="standings-team-label">${teamCrest(row.team)}<span>${esc(row.team)}</span></span>
+          </th>
+          ${statistics.map(([, , value]) => `<td>${value(row)}</td>`).join('')}
+          <td class="standings-points">${row.pts}</td>
+        </tr>`).join('')}
+      </tbody>
+    </table>
+  </div>
+  <p class="help standings-note" id="standings-note">Cada victòria val 3 punts i cada empat, 1. L’ordre en cas d’empat a punts és provisional i es basa en la diferència de gols.</p>`;
+}
 let rankingScope='group',rankingGroup='all',cardColor='all',keeperOrder='total',orData={matches:[]},orBusy=false,orStatus='';
 async function loadOr(force=false){if(team.provider==='rfep'){orData={matches:[],ownGroup:1,phases:[{group:1,name:team.group}]};orStatus='La categoria correspon a una única lliga regular de la RFEP.';render();return;}if(orBusy)return;if(!force&&orData.updatedAt&&Date.now()-Date.parse(orData.updatedAt)<3600000){orStatus='Dades desades de la categoria · '+new Date(orData.updatedAt).toLocaleString('ca-ES');render();return;}orBusy=true;orStatus='Carregant tots els grups de la categoria…';render();try{orData=await fetchCompetition(team,orData,progress=>{orData={...orData,matches:progress.matches};orStatus=`Actes d’altres grups: ${progress.done} de ${progress.total} consultades.`;if(rankingScope==='or')render();});orStatus=`${orData.phases.length} grups disponibles.`+(orData.failed?` ${orData.failed} actes no s’han pogut consultar; es conserven les dades disponibles.`:'');}catch(e){orStatus='No s’ha pogut actualitzar la categoria: '+e.message;}finally{orBusy=false;render();}}
 function ranking(kind){const ownGroup=orData.ownGroup||1,groups=orData.phases?.length?orData.phases.map(p=>({group:p.group,name:shortGroup(p.name)})):[{group:ownGroup,name:team.group||'Grup'}];return rankingsMarkup(rankingMatches(matches().map(m=>({...m,group:ownGroup})),orData.matches,rankingScope,rankingGroup,own(),ownGroup),kind,{onlySHUM:rankingScope==='shum',own:own(),team,groups,ownGroup,source:league.source,scope:rankingScope,group:rankingGroup,status:rankingScope==='or'?orStatus:'',color:cardColor,keeperOrder});}
