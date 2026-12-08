@@ -2,6 +2,7 @@ import {test} from 'node:test';import assert from 'node:assert/strict';
 import {playerStats,teamScoring,validateRoster} from '../public/ui/player-stats.js';
 import {validateBackup} from '../public/ui/core.js';
 import {analysisFile,parseAnalysis} from '../public/ui/analysis-file.js';
+import {retainBetterGoalBreakdown} from '../public/ui/official-rosters.js';
 const player=(name,fields={})=>({number:1,name,goals:0,...fields});
 const match=(id,date,home,away)=>({id,date,home:'SHUM',away:'Rival',score:[2,1],rosters:{home,away}});
 test('stats sum played records, keep teams separate and leave unknown minutes and cards unknown',()=>{const games=[match('1','2026-10-01',[player('A',{goals:2,minutes:10,age:12,cards:{blue:1,red:0,yellow:0}})],[player('A',{goals:1})]),match('2','2026-10-08',[player('A',{goals:3,age:13})],[])];const stats=playerStats(games);const a=stats.scorers.find(p=>p.team==='SHUM');assert.equal(a.goals,5);assert.equal(a.minutes,10);assert.equal(a.minutesKnown,1);assert.equal(a.appearances,2);assert.equal(a.age,13);assert.equal(a.cards.blue,1);assert.equal(a.cardsKnown.blue,1);assert.equal(stats.players.length,2);assert.equal(stats.sidesCovered,3);assert.equal(stats.sidesTotal,4);});
@@ -23,9 +24,17 @@ test('team scoring keeps tied leaders and counts complete reports for the select
   assert.deepEqual(stats.leaders.map(({name, goals}) => [name, goals]), [['A', 2], ['B', 2]]);
   assert.equal(stats.played, 2);
   assert.equal(stats.complete, 1);
+  assert.equal(stats.creditedGoals, 4);
+  assert.equal(stats.totalGoals, 5);
 });
 
 test('a team with complete goalless reports has no leading scorer', () => {
   const game = {...match('1', '2026-10-01', [player('A')], []), score: [0, 1]};
-  assert.deepEqual(teamScoring([game], 'SHUM'), {leaders: [], complete: 1, played: 1});
+  assert.deepEqual(teamScoring([game], 'SHUM'), {leaders: [], scorers: [], creditedGoals: 0, totalGoals: 0, complete: 1, played: 1});
+});
+
+test('refreshes preserve the better goal breakdown for each side of an unchanged score', () => {
+  const verified = {home: [player('A', {goals: 1})], away: [player('B', {goals: null})]};
+  const fresh = {home: [player('A', {goals: null})], away: [player('B', {goals: 2})]};
+  assert.deepEqual(retainBetterGoalBreakdown(fresh, verified, [3, 2]), {home: verified.home, away: fresh.away});
 });
