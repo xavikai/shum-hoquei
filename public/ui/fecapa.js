@@ -111,7 +111,7 @@ export async function updateTeam(team,data,fetchDoc,{calendar,now=Date.now(),log
     const score=r.score||(before?.scoreSource==='HoqueiHub'?before.score:null);
     const m={...(before||{}),id,round:r.round,date:r.date,time:r.time,home,away,score,officialId:r.officialId||before?.officialId||null};
     if(r.score)delete m.scoreSource;
-    if (m.reportSource && String(before.score) !== String(score)) {
+    if ((m.reportSource || m.okmobReportSource) && String(before.score) !== String(score)) {
       delete m.reportSource;
       m.rosters = {home: [], away: []};
     }
@@ -123,8 +123,8 @@ export async function updateTeam(team,data,fetchDoc,{calendar,now=Date.now(),log
   await Promise.all(Array.from({length:3},async()=>{while(pending.length){
     const m=pending.shift();
     try {
-      const rosters=reconcileGoals(parseAct(await fetchDoc(...actRequest(team.idc,m.officialId))),m.score);
-      m.rosters=m.reportSource?retainBetterGoalBreakdown(rosters,m.rosters,m.score):rosters;
+      const rosters=reconcileGoals(parseAct(await fetchDoc(...actRequest(team.idc,m.officialId))),m.score,{fromReport:true});
+      m.rosters=m.reportSource||m.okmobReportSource?retainBetterGoalBreakdown(rosters,m.rosters,m.score):rosters;
       read++;
     }catch(e){failed++;log(`Acta ${m.officialId}: ${e.message}`);}
     done++;
@@ -163,6 +163,6 @@ export async function updateCompetition(team,previous,fetchDoc,onProgress){
   const own=phases.findIndex(p=>p.phase===String(team.phase));
   const pending=matches.filter(m=>m.score&&m.officialId&&!(m.rosters.home.length&&m.rosters.away.length));
   let done=0,failed=0,cursor=0;onProgress?.({matches,done,total:pending.length,failed});
-  await Promise.all(Array.from({length:3},async()=>{while(cursor<pending.length){const m=pending[cursor++];try{m.rosters=reconcileGoals(parseAct(await fetchDoc(...actRequest(team.idc,m.officialId))),m.score);}catch{failed++;}done++;onProgress?.({matches,done,total:pending.length,failed});}}));
+  await Promise.all(Array.from({length:3},async()=>{while(cursor<pending.length){const m=pending[cursor++];try{m.rosters=reconcileGoals(parseAct(await fetchDoc(...actRequest(team.idc,m.officialId))),m.score,{fromReport:true});}catch{failed++;}done++;onProgress?.({matches,done,total:pending.length,failed});}}));
   return {version:3,team:team.id,updatedAt:new Date().toISOString(),phases:phases.map((p,i)=>({...p,group:i+1})),ownGroup:own+1,matches,failed};
 }

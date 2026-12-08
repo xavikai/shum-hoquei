@@ -1,5 +1,23 @@
 export function playerName(name){return name.replace(/\s*\(C\)\s*\.?\s*$/,'').replace(/\s+\.\s*$/,'').trim();}
-export function reconcileGoals(rosters,score){const result={};for(const [i,side] of ['home','away'].entries()){const list=rosters[side]||[],sum=list.reduce((n,p)=>n+(p.goals??0),0),complete=list.length>0&&list.every(p=>p.goals!=null)&&sum===score?.[i];result[side]=list.map(p=>({...p,name:playerName(p.name),goals:complete?p.goals:null}));}return result;}
+export function reconcileGoals(rosters, score, {fromReport = false} = {}) {
+  const result = {};
+  for (const [index, side] of ['home', 'away'].entries()) {
+    const players = rosters[side] ?? [];
+    const teamGoals = score?.[index];
+    const sum = players.reduce((total, player) => total + (player.goals ?? 0), 0);
+    const complete = sum === teamGoals && players.every(player => player.goals != null);
+    // Els gols que l'acta atribueix segueixen sent útils si falta el detall de la resta.
+    const partial = fromReport && sum <= teamGoals;
+    result[side] = players.map(player => ({
+      ...player,
+      name: playerName(player.name),
+      goals: complete || (partial && player.goals > 0) ? player.goals : null,
+    }));
+  }
+  return result;
+}
+
+const sameName = (player, name) => player.name.localeCompare(name, 'ca', {sensitivity: 'base'}) === 0;
 
 export function retainBetterGoalBreakdown(current, verified, score) {
   const attributed = (players, limit) => {
@@ -11,7 +29,17 @@ export function retainBetterGoalBreakdown(current, verified, score) {
     const roster = current?.[side] ?? [];
     const fallback = verified?.[side] ?? [];
     const useFallback = !roster.length || attributed(fallback, score[index]) > attributed(roster, score[index]);
-    return [side, useFallback ? fallback : roster];
+    const players = useFallback ? fallback : roster;
+    const sourceWithKeepers = roster.some(player => player.keeper) ? roster : fallback;
+    if (players === sourceWithKeepers) return [side, players];
+    const keepers = sourceWithKeepers.filter(player => player.keeper);
+    const matched = new Set(players.filter(player => keepers.some(keeper =>
+      player.number === keeper.number && sameName(player, keeper.name))));
+    if (!matched.size) return [side, players];
+    return [side, players.map(player => {
+      const keeper = matched.has(player);
+      return keeper === Boolean(player.keeper) ? player : {...player, keeper};
+    })];
   }));
 }
 
@@ -22,7 +50,6 @@ export function fillConceded(match) {
   for (const [index, side] of ['home', 'away'].entries()) {
     const players = match.rosters[side] ?? [];
     const confirmedName = match.fullMatchKeepers?.[side];
-    const sameName = (player, name) => player.name.localeCompare(name, 'ca', {sensitivity: 'base'}) === 0;
     const confirmed = confirmedName && players.find(player => sameName(player, confirmedName));
     const marked = players.filter(player => player.keeper);
     const keeper = confirmed || (marked.length === 1 ? marked[0] : null);
