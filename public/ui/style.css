@@ -198,6 +198,25 @@ nav button[hidden]{display:none}
 .rank-metric--red { --metric-accent: #c6202e; --metric-ink: #901923; --metric-background: #fcebed; }
 .rank-metric--yellow { --metric-accent: #d3a300; --metric-ink: #604602; --metric-background: #fff6d3; }
 
+.rank-gaps {
+  margin-top: 8px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.rank-gaps summary {
+  padding: 8px 0 0;
+  color: #854416;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.rank-gaps ul { margin: 8px 0 0; padding-left: 18px; }
+.rank-gaps li + li { margin-top: 5px; }
+.rank-gaps .quiet { color: #854416; padding: 3px 4px; text-decoration: underline; }
+
 .team-scoring-leader {
   display: flex;
   justify-content: space-between;

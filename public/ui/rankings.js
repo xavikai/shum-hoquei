@@ -1,12 +1,14 @@
 import {scopesFor} from './ranking-scope.js';
 import {playerStats} from './player-stats.js';
 import {teamCrest} from './crests.js';
+import {fillConceded} from './official-rosters.js';
 
 const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({
   '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;',
 })[char]);
 const colors = [['blue', 'Blaves'], ['red', 'Vermelles'], ['yellow', 'Grogues']];
 const number = value => value.toLocaleString('ca-ES', {maximumFractionDigits: 2});
+const matchDate = new Intl.DateTimeFormat('ca-ES', {dateStyle: 'short', timeZone: 'Europe/Madrid'});
 const known = (value, count, played) => count ? `${value}${count < played ? ' · parcial' : ''}` : '—';
 const playerKey = p => JSON.stringify([p.team, p.group, p.name]);
 const cardTotal = p => Object.values(p.cards).reduce((sum, value) => sum + value, 0);
@@ -16,7 +18,7 @@ const options = (values, active) => values.map(([value, name]) =>
   `<option value="${esc(value)}"${String(value) === active ? ' selected' : ''}>${esc(name)}</option>`).join('');
 export const minutesText = p => p.minutesKnown ? `${number(p.minutes)} min${p.minutesKnown < p.appearances ? ' · parcial' : ''}` : '—';
 
-function playerCard(player, groupName, metrics, {position, highlight, status = ''} = {}) {
+function playerCard(player, groupName, metrics, {position, highlight, status = '', details = ''} = {}) {
   return `<li class="rank-player${highlight ? ' rank-player--own' : ''}">
     <div class="rank-player-header">
       ${teamCrest(player.team)}
@@ -33,6 +35,7 @@ function playerCard(player, groupName, metrics, {position, highlight, status = '
         <dt>${label}</dt><dd>${value}</dd>
       </div>`).join('')}
     </dl>
+    ${details}
   </li>`;
 }
 
@@ -41,7 +44,36 @@ function playerCards(rows, card, emptyText) {
     `<div class="empty"><p>${emptyText}</p></div>`;
 }
 
-function keepersMarkup(stats, choose, renderCard, order) {
+const comparableName = name => name.trim().toLocaleUpperCase('ca').replace(/\s+/g, ' ');
+
+function keeperGapsMarkup(player, matches, ownGroup) {
+  if (player.concededKnown === player.appearances) return '';
+  const missing = [];
+  const name = comparableName(player.name);
+  for (const match of matches) {
+    if ((match.group || 8) !== player.group) continue;
+    const side = match.home === player.team ? 'home' : match.away === player.team ? 'away' : null;
+    if (!side) continue;
+    const roster = match.rosters?.[side] ?? [];
+    const row = roster.find(entry => comparableName(entry.name) === name);
+    if (!row || row.conceded != null) continue;
+    const keepers = roster.filter(entry => entry.keeper).length;
+    const reason = !keepers ? 'Cap porter identificat a l’acta.' :
+      row.keeper ? 'L’acta indica diversos porters i no detalla el repartiment.' : 'L’acta no l’identifica com a porter.';
+    const opponent = side === 'home' ? match.away : match.home;
+    const date = match.date ? ` · ${matchDate.format(new Date(match.date + 'T12:00:00Z'))}` : '';
+    const detail = (match.group || ownGroup) === ownGroup ?
+      ` <button type="button" class="quiet" data-match="${esc(match.id)}">Fitxa del partit</button>` : '';
+    missing.push(`<li><strong>Jornada ${esc(match.round)} · ${esc(opponent)}${date}</strong><br>${reason}${detail}</li>`);
+  }
+  if (!missing.length) return '';
+  return `<details class="rank-gaps">
+    <summary>${missing.length} ${missing.length === 1 ? 'acta sense atribució de gols' : 'actes sense atribució de gols'}</summary>
+    <ul>${missing.join('')}</ul>
+  </details>`;
+}
+
+function keepersMarkup(matches, stats, choose, renderCard, order, ownGroup) {
   let sorted = choose(stats.keepers);
   if (order === 'average') {
     sorted.sort((a, b) => a.average - b.average || b.appearances - a.appearances || byName(a, b));
@@ -58,15 +90,16 @@ function keepersMarkup(stats, choose, renderCard, order) {
     return withData || difference || byName(a, b);
   });
   const rows = [...sorted, ...pending];
+  const reports = matches.filter(match => Array.isArray(match.score)).map(fillConceded);
   return playerCards(rows, (p, index) => {
     const position = index < sorted.length ? index + 1 : undefined;
     const metrics = [
-      ['Gols encaixats', known(p.conceded, p.concededKnown, p.appearances)],
+      ['Gols encaixats atribuïts', p.concededKnown ? number(p.conceded) : '—'],
       ['Mitjana registrada', p.concededKnown ? number(measuredAverage(p)) : '—'],
       ['Actes amb dades', `${p.concededKnown} de ${p.appearances}`],
     ];
     if (order === 'rate') metrics.push(['Gols per 60 min', position ? number(p.rate) : '—']);
-    return renderCard(p, metrics, {position, status: position ? '' : 'Dades pendents de completar'});
+    return renderCard(p, metrics, {position, details: keeperGapsMarkup(p, reports, ownGroup)});
   }, 'Encara no consta cap porter a les alineacions d’aquest àmbit.');
 }
 
@@ -106,8 +139,8 @@ export function rankingsMarkup(matches, kind, {
 
   if (kind === 'porters') {
     return `${controls}
-      <p class="muted">Tots els porters identificats a les actes. Els que tenen dades pendents apareixen al final, sense posició al rànquing.</p>
-      ${coverage}${keepersMarkup(stats, choose, renderCard, keeperOrder)}`;
+      <p class="muted">La mitjana es calcula amb els partits en què l’acta permet atribuir els gols encaixats. Les posicions del rànquing requereixen dades de totes les actes en què consta el porter.</p>
+      ${coverage}${keepersMarkup(matches, stats, choose, renderCard, keeperOrder, ownGroup)}`;
   }
   if (kind === 'targetes') {
     return `${controls}

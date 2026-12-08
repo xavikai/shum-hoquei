@@ -14,10 +14,10 @@ import {safeURL,standings} from './core.js';
 import {teamCrest} from './crests.js';
 import {teamScoring} from './player-stats.js';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let favorites,config,team,league,sharedVideos=Object.create(null),overrides=Object.create(null),view='inici',onlySHUM=true,round='',search='',filter='all';
+let favorites,config,team,league,sharedVideos=Object.create(null),overrides=Object.create(null),view='inici',onlySHUM=false,round='',search='',filter='all';
 const storageKey=base=>team.id==='infantil-or'?base:`${base}:${team.id}`;
 const own=()=>league.team,isSHUM=m=>m.home===own()||m.away===own(),isOwnTeam=t=>t===own();
-const titles={setmana:'Partits de la setmana',inici:'El nostre equip',calendari:'Calendari i resultats',classificacio:'Classificació',rival:'Equip de la lliga',golejadors:'Rànquing de golejadors',porters:'Porters menys golejats',targetes:'Rànquing de targetes'};
+const titles={setmana:'Partits de la setmana',inici:'El nostre equip',calendari:'Calendari i resultats',classificacio:'Classificació',rival:'Equip de la lliga',golejadors:'Rànquing de golejadors',porters:'Estadístiques dels porters',targetes:'Rànquing de targetes'};
 function leaguePage(page, opponent) {
   const params = new URLSearchParams({equip: team.id});
   if (opponent) params.set('rival', opponent);
@@ -154,7 +154,40 @@ function teamOverview(selectedTeam) {
     ${played.length ? `<div class="match-list">${played.map(match => matchCard(match, selectedTeam)).join('')}</div>` : '<div class="empty">Encara no hi ha resultats d’aquest equip.</div>'}
   </section>`;
 }
-function calendar(){let list=matches().filter(m=>(!onlySHUM||isSHUM(m))&&(!round||m.round===Number(round))&&(filter==='all'||filter==='played'&&m.score||filter==='next'&&!m.score)&&(!search||(m.home+' '+m.away).toLowerCase().includes(search.toLowerCase())));list.sort((a,b)=>((a.date||'9999')+a.time).localeCompare((b.date||'9999')+b.time));return `<p class="muted">Tots els partits de ${esc(league.league)}, amb hora local de Catalunya.</p><div class="controls"><label><input id="only-shum" type="checkbox" ${onlySHUM?'checked':''}> Només el nostre equip</label><select id="round" aria-label="Jornada"><option value="">Totes les jornades</option>${Array.from({length:Math.max(0,...league.matches.map(m=>m.round))},(_,i)=>`<option value="${i+1}" ${round===String(i+1)?'selected':''}>Jornada ${i+1}</option>`).join('')}</select><select id="filter" aria-label="Estat del partit">${[['all','Tots els partits'],['played','Finalitzats'],['next','Pendents']].map(([v,l])=>`<option value="${v}" ${v===filter?'selected':''}>${l}</option>`).join('')}</select><input id="search" type="search" aria-label="Cerca equip" placeholder="Cerca un equip…" value="${esc(search)}"></div><div class="match-list">${list.map(match => matchCard(match)).join('')||'<div class="empty">Cap partit coincideix amb aquests filtres.</div>'}</div>`;}
+function calendar() {
+  const allMatches = matches();
+  const rounds = [...new Set(allMatches.map(match => match.round))].sort((a, b) => a - b);
+  const roundMatches = round ? allMatches.filter(match => match.round === Number(round)) : allMatches;
+  const roundTeams = new Set(roundMatches.flatMap(match => [match.home, match.away]));
+  const ownBye = round && roundMatches.length > 0 && !roundTeams.has(own()) &&
+    roundMatches.length * 2 === roundTeams.size &&
+    league.teams.every(name => name === own() || roundTeams.has(name));
+  const query = search.trim().toLowerCase();
+  const scopeMatches = roundMatches.filter(match => (!onlySHUM || isSHUM(match)) &&
+    (!query || `${match.home} ${match.away}`.toLowerCase().includes(query)));
+  const played = scopeMatches.filter(match => match.score).length;
+  const pending = scopeMatches.length - played;
+  const list = scopeMatches.filter(match => filter === 'all' || Boolean(match.score) === (filter === 'played'));
+  const order = match => `${match.date || '9999'}${match.time || ''}`;
+  list.sort((a, b) => order(a).localeCompare(order(b)));
+
+  const summary = `${played} ${played === 1 ? 'partit finalitzat' : 'partits finalitzats'} · ${pending} ${pending === 1 ? 'pendent' : 'pendents'}`;
+  const empty = ownBye && onlySHUM ? '' : '<div class="empty">Cap partit coincideix amb aquests filtres.</div>';
+  return `<div class="controls">
+    <label><input id="only-shum" type="checkbox"${onlySHUM ? ' checked' : ''}> Només el nostre equip</label>
+    <select id="round" aria-label="Jornada"><option value="">Totes les jornades</option>
+      ${rounds.map(value => `<option value="${value}"${round === String(value) ? ' selected' : ''}>Jornada ${value}</option>`).join('')}
+    </select>
+    <select id="filter" aria-label="Estat del partit">
+      ${[['all', 'Tots els partits'], ['played', 'Finalitzats'], ['next', 'Pendents']].map(([value, label]) =>
+        `<option value="${value}"${value === filter ? ' selected' : ''}>${label}</option>`).join('')}
+    </select>
+    <input id="search" type="search" aria-label="Cerca equip" placeholder="Cerca un equip" value="${esc(search)}">
+  </div>
+  <p class="help"><strong>${onlySHUM ? esc(own()) : 'Tot el grup'}</strong> · ${summary}</p>
+  ${ownBye ? `<p class="muted">${esc(own())} descansa a la jornada ${Number(round)}.</p>` : ''}
+  <div class="match-list">${list.length ? list.map(match => matchCard(match)).join('') : empty}</div>`;
+}
 function classification() {
   const rows = standings(matches(), league.teams);
   const statistics = [
