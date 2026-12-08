@@ -2,7 +2,7 @@
  "league": "Infantil Or · Grup 8",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4786",
- "updatedAt": "2026-12-08T13:59:48.959Z",
+ "updatedAt": "2026-12-08T18:20:01.486Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "SHUM Frit Ravich",
@@ -2539,7 +2539,10 @@
      }
     ]
    },
-   "reportSource": "https://jok.cat/acta/152265/SHUM+FRIT+RAVICH-CLUB+PAT%C3%8D+VOLTREG%C3%80+C"
+   "reportSource": "https://jok.cat/acta/152265/SHUM+FRIT+RAVICH-CLUB+PAT%C3%8D+VOLTREG%C3%80+C",
+   "fullMatchKeepers": {
+    "home": "CAIMEL GERONÈS OT"
+   }
   },
   {
    "id": "5-6-2",
@@ -2839,7 +2842,10 @@
      }
     ]
    },
-   "reportSource": "https://jok.cat/acta/152270/CH+MATAR%C3%93+A-SHUM+FRIT+RAVICH"
+   "reportSource": "https://jok.cat/acta/152270/CH+MATAR%C3%93+A-SHUM+FRIT+RAVICH",
+   "fullMatchKeepers": {
+    "away": "CAIMEL GERONÈS OT"
+   }
   },
   {
    "id": "6-3-5",
