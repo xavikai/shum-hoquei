@@ -2,7 +2,7 @@
  "league": "Infantil Or · Grup 8",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4786",
- "updatedAt": "2026-12-08T13:32:54.225Z",
+ "updatedAt": "2026-12-08T13:59:48.959Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "SHUM Frit Ravich",
@@ -572,73 +572,7 @@
      {
       "number": 17,
       "name": "ADAM RODRIGUEZ ADRIANA",
-      "goals": null,
-      "keeper": false,
-      "cards": {
-       "yellow": 0,
-       "blue": 0,
-       "red": 0
-      }
-     },
-     {
-      "number": 42,
-      "name": "MASOLIVER RUSIÑOL GERARD",
-      "goals": null,
-      "keeper": false,
-      "cards": {
-       "yellow": 0,
-       "blue": 0,
-       "red": 0
-      }
-     },
-     {
-      "number": 44,
-      "name": "TORRENTS MOTOS IVET",
-      "goals": null,
-      "keeper": false,
-      "cards": {
-       "yellow": 0,
-       "blue": 0,
-       "red": 0
-      }
-     },
-     {
-      "number": 55,
-      "name": "ESPINAL SERRA POL",
-      "goals": null,
-      "keeper": false,
-      "cards": {
-       "yellow": 0,
-       "blue": 0,
-       "red": 0
-      }
-     },
-     {
-      "number": 57,
-      "name": "FERRER MORA ROC",
-      "goals": null,
-      "keeper": false,
-      "cards": {
-       "yellow": 0,
-       "blue": 0,
-       "red": 0
-      }
-     },
-     {
-      "number": 59,
-      "name": "ARES ROCABRUNA RICARD",
-      "goals": null,
-      "keeper": false,
-      "cards": {
-       "yellow": 0,
-       "blue": 0,
-       "red": 0
-      }
-     },
-     {
-      "number": 82,
-      "name": "BLANCAFORT CASELLAS MARIA",
-      "goals": null,
+      "goals": 0,
       "keeper": false,
       "cards": {
        "yellow": 0,
@@ -649,8 +583,74 @@
      {
       "number": 41,
       "name": "VERDAGUER SITJES GENÍS",
-      "goals": null,
+      "goals": 0,
       "keeper": true,
+      "cards": {
+       "yellow": 0,
+       "blue": 0,
+       "red": 0
+      },
+      "conceded": 11
+     },
+     {
+      "number": 42,
+      "name": "MASOLIVER RUSIÑOL GERARD",
+      "goals": 1,
+      "keeper": false,
+      "cards": {
+       "yellow": 0,
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "TORRENTS MOTOS IVET",
+      "goals": 0,
+      "keeper": false,
+      "cards": {
+       "yellow": 0,
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 61,
+      "name": "BLANCAFORT CASELLAS MARIA",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 55,
+      "name": "ESPINAL SERRA POL",
+      "goals": 1,
+      "keeper": false,
+      "cards": {
+       "yellow": 0,
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "ARES ROCABRUNA RICARD",
+      "goals": 0,
+      "keeper": false,
+      "cards": {
+       "yellow": 0,
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 57,
+      "name": "FERRER MORA ROC",
+      "goals": 0,
+      "keeper": false,
       "cards": {
        "yellow": 0,
        "blue": 0,
@@ -660,20 +660,9 @@
     ],
     "away": [
      {
-      "number": 4,
-      "name": "LARREA RODRÍGUEZ GAIZKA",
-      "goals": null,
-      "keeper": false,
-      "cards": {
-       "yellow": 0,
-       "blue": 0,
-       "red": 0
-      }
-     },
-     {
-      "number": 8,
-      "name": "BARRUFET GARRIGA GUIM",
-      "goals": null,
+      "number": 31,
+      "name": "MASSAGUER ALCALÀ ANIOL",
+      "goals": 2,
       "keeper": false,
       "cards": {
        "yellow": 0,
@@ -693,31 +682,31 @@
       }
      },
      {
-      "number": 13,
-      "name": "FORNELLS RIQUE ERIC",
-      "goals": null,
-      "keeper": false,
-      "cards": {
-       "yellow": 0,
-       "blue": 0,
-       "red": 0
-      }
-     },
-     {
-      "number": 31,
-      "name": "MASSAGUER ALCALÀ ANIOL",
-      "goals": null,
-      "keeper": false,
-      "cards": {
-       "yellow": 0,
-       "blue": 0,
-       "red": 0
-      }
-     },
-     {
       "number": 66,
       "name": "PEDREIRA BAREA DANIEL",
-      "goals": null,
+      "goals": 3,
+      "keeper": false,
+      "cards": {
+       "yellow": 0,
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 4,
+      "name": "LARREA RODRÍGUEZ GAIZKA",
+      "goals": 2,
+      "keeper": false,
+      "cards": {
+       "yellow": 0,
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 8,
+      "name": "BARRUFET GARRIGA GUIM",
+      "goals": 2,
       "keeper": false,
       "cards": {
        "yellow": 0,
@@ -734,10 +723,23 @@
        "yellow": 0,
        "blue": 0,
        "red": 0
+      },
+      "conceded": 2
+     },
+     {
+      "number": 13,
+      "name": "FORNELLS RIQUE ERIC",
+      "goals": null,
+      "keeper": false,
+      "cards": {
+       "yellow": 0,
+       "blue": 0,
+       "red": 0
       }
      }
     ]
-   }
+   },
+   "reportSource": "https://jok.cat/acta/152255/CLUB+PAT%C3%8D+VOLTREG%C3%80+C-CH+MATAR%C3%93+A"
   },
   {
    "id": "2-5-6",
@@ -2052,9 +2054,152 @@
    ],
    "officialId": "152263",
    "rosters": {
-    "home": [],
-    "away": []
-   }
+    "home": [
+     {
+      "number": 31,
+      "name": "MASSAGUER ALCALÀ ANIOL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 9,
+      "name": "BONFILL MARTINEZ ARNAU",
+      "keeper": false,
+      "goals": null,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 66,
+      "name": "PEDREIRA BAREA DANIEL",
+      "keeper": false,
+      "goals": null,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 4,
+      "name": "LARREA RODRÍGUEZ GAIZKA",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 8,
+      "name": "BARRUFET GARRIGA GUIM",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 29,
+      "name": "GALLARDO CRESPILLO MARTÍ",
+      "keeper": false,
+      "goals": null,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 36,
+      "name": "MERCADAL IBARZABAL ANE",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 72,
+      "name": "TOME ROIG JOAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 58,
+      "name": "MAURI CRIADO MARTI",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 47,
+      "name": "FERNÁNDEZ RODRÍGUEZ MIQUEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "SITJÀ SALAS NEL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 10,
+      "name": "LLOPIS CLIMENT NIL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 42,
+      "name": "EGGENS VILELLA OLIVER",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "MAURI CRIADO POL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
+   },
+   "reportSource": "https://jok.cat/acta/152263/CH+MATAR%C3%93+A-VICIO+PHC+SANT+CUGAT++B"
   },
   {
    "id": "5-5-1",
@@ -2069,9 +2214,162 @@
    ],
    "officialId": "152264",
    "rosters": {
-    "home": [],
-    "away": []
-   }
+    "home": [
+     {
+      "number": 7,
+      "name": "TRILLO ADMETLLA ALVARO",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 23,
+      "name": "OCHOA RODERO ASIER",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 18,
+      "name": "RAMIREZ SPANOS EKAITZ",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      }
+     },
+     {
+      "number": 20,
+      "name": "OCHOA RODERO GERARD",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 79,
+      "name": "Jan Tena Bescós",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 30,
+      "name": "VILLAR ENRIQUEZ MAX",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "TENA BESCÓS PAU",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 77,
+      "name": "VIVANCOS CHAVES ADRIÀ",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 50,
+      "name": "CASQUERO SOTOMAYOR ALEX",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 19,
+      "name": "MIRANDA MOISES GAEL",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 80,
+      "name": "PEIG VAYREDA JAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      }
+     },
+     {
+      "number": 16,
+      "name": "LONGUEIRA GARCIA JOEL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 63,
+      "name": "ONIEVA CASTAN NIL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 23,
+      "name": "RIBAS GARCÍA ROGER",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "RUIZ SANCHEZ VICTOR",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
+   },
+   "reportSource": "https://jok.cat/acta/152264/INNOAESTHETICS+HC+SANT+JUST+A-FENIE+ENERGIA+CERDANYOLA+CCH+B"
   },
   {
    "id": "5-0-3",
@@ -2256,24 +2554,79 @@
    ],
    "officialId": "152266",
    "rosters": {
-    "home": [],
-    "away": []
-   }
-  },
-  {
-   "id": "6-2-0",
-   "round": 6,
-   "date": "2026-11-01",
-   "time": "10:00",
-   "home": "CH Mataró A",
-   "away": "SHUM Frit Ravich",
-   "score": [
-    5,
-    0
-   ],
-   "officialId": "152270",
-   "rosters": {
     "home": [
+     {
+      "number": 40,
+      "name": "MORENO LOPEZ ERIC",
+      "keeper": false,
+      "goals": 4,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 4,
+      "name": "COBACHO GALLEGO IAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "DASILVA MARTÍ JAN",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 60,
+      "name": "JIMENEZ BAGES MARC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 1,
+      "name": "ESPLUGAS TEIXIDÓ NIL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 17,
+      "name": "PEINADO BECHIRO POL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 79,
+      "name": "ROMERO LUQUE ROC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
      {
       "number": 31,
       "name": "MASSAGUER ALCALÀ ANIOL",
@@ -2299,6 +2652,84 @@
       "name": "PEDREIRA BAREA DANIEL",
       "keeper": false,
       "goals": null,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 4,
+      "name": "LARREA RODRÍGUEZ GAIZKA",
+      "keeper": false,
+      "goals": null,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 8,
+      "name": "BARRUFET GARRIGA GUIM",
+      "keeper": false,
+      "goals": null,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 29,
+      "name": "GALLARDO CRESPILLO MARTÍ",
+      "keeper": false,
+      "goals": null,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
+   },
+   "reportSource": "https://jok.cat/acta/152266/CLUB+PATI+CUBELLES++A-CH+MATAR%C3%93+A"
+  },
+  {
+   "id": "6-2-0",
+   "round": 6,
+   "date": "2026-11-01",
+   "time": "10:00",
+   "home": "CH Mataró A",
+   "away": "SHUM Frit Ravich",
+   "score": [
+    5,
+    0
+   ],
+   "officialId": "152270",
+   "rosters": {
+    "home": [
+     {
+      "number": 31,
+      "name": "MASSAGUER ALCALÀ ANIOL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 9,
+      "name": "BONFILL MARTINEZ ARNAU",
+      "keeper": false,
+      "goals": null,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 66,
+      "name": "PEDREIRA BAREA DANIEL",
+      "keeper": false,
+      "goals": 1,
       "cards": {
        "blue": 0,
        "red": 0
@@ -2423,9 +2854,152 @@
    ],
    "officialId": "152269",
    "rosters": {
-    "home": [],
-    "away": []
-   }
+    "home": [
+     {
+      "number": 17,
+      "name": "ADAM RODRIGUEZ ADRIANA",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 10,
+      "name": "GUIU CARRUANA RISQUEZ",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "TORRENTS MOTOS IVET",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 61,
+      "name": "BLANCAFORT CASELLAS MARIA",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 55,
+      "name": "ESPINAL SERRA POL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "ARES ROCABRUNA RICARD",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 57,
+      "name": "FERRER MORA ROC",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 7,
+      "name": "TRILLO ADMETLLA ALVARO",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 23,
+      "name": "OCHOA RODERO ASIER",
+      "keeper": false,
+      "goals": 3,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 18,
+      "name": "RAMIREZ SPANOS EKAITZ",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 20,
+      "name": "OCHOA RODERO GERARD",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 79,
+      "name": "Jan Tena Bescós",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 30,
+      "name": "VILLAR ENRIQUEZ MAX",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "TENA BESCÓS PAU",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
+   },
+   "reportSource": "https://jok.cat/acta/152269/CLUB+PAT%C3%8D+VOLTREG%C3%80+C-INNOAESTHETICS+HC+SANT+JUST+A"
   },
   {
    "id": "6-4-6",
@@ -2440,9 +3014,162 @@
    ],
    "officialId": "152271",
    "rosters": {
-    "home": [],
-    "away": []
-   }
+    "home": [
+     {
+      "number": 36,
+      "name": "MERCADAL IBARZABAL ANE",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 72,
+      "name": "TOME ROIG JOAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 58,
+      "name": "MAURI CRIADO MARTI",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 47,
+      "name": "FERNÁNDEZ RODRÍGUEZ MIQUEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "SITJÀ SALAS NEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 10,
+      "name": "LLOPIS CLIMENT NIL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 42,
+      "name": "EGGENS VILELLA OLIVER",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "MAURI CRIADO POL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 40,
+      "name": "MORENO LOPEZ ERIC",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      }
+     },
+     {
+      "number": 4,
+      "name": "COBACHO GALLEGO IAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "DASILVA MARTÍ JAN",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 60,
+      "name": "JIMENEZ BAGES MARC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 1,
+      "name": "ESPLUGAS TEIXIDÓ NIL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 17,
+      "name": "PEINADO BECHIRO POL",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      }
+     },
+     {
+      "number": 79,
+      "name": "ROMERO LUQUE ROC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
+   },
+   "reportSource": "https://jok.cat/acta/152271/VICIO+PHC+SANT+CUGAT++B-CLUB+PATI+CUBELLES++A"
   },
   {
    "id": "7-1-3",
@@ -2457,9 +3184,162 @@
    ],
    "officialId": "152272",
    "rosters": {
-    "home": [],
-    "away": []
-   }
+    "home": [
+     {
+      "number": 77,
+      "name": "VIVANCOS CHAVES ADRIÀ",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 50,
+      "name": "CASQUERO SOTOMAYOR ALEX",
+      "keeper": false,
+      "goals": 3,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 99,
+      "name": "Carla Rosello Castellvell",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 19,
+      "name": "MIRANDA MOISES GAEL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 80,
+      "name": "PEIG VAYREDA JAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 16,
+      "name": "LONGUEIRA GARCIA JOEL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 63,
+      "name": "ONIEVA CASTAN NIL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 23,
+      "name": "RIBAS GARCÍA ROGER",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "RUIZ SANCHEZ VICTOR",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 17,
+      "name": "ADAM RODRIGUEZ ADRIANA",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      }
+     },
+     {
+      "number": 41,
+      "name": "VERDAGUER SITJES GENÍS",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 61,
+      "name": "BLANCAFORT CASELLAS MARIA",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 55,
+      "name": "ESPINAL SERRA POL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "ARES ROCABRUNA RICARD",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 57,
+      "name": "FERRER MORA ROC",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
+   },
+   "reportSource": "https://jok.cat/acta/152272/FENIE+ENERGIA+CERDANYOLA+CCH+B-CLUB+PAT%C3%8D+VOLTREG%C3%80+C"
   },
   {
    "id": "7-0-4",
@@ -2656,9 +3536,144 @@
    ],
    "officialId": "152301",
    "rosters": {
-    "home": [],
-    "away": []
-   }
+    "home": [
+     {
+      "number": 31,
+      "name": "MASSAGUER ALCALÀ ANIOL",
+      "keeper": false,
+      "goals": 4,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 9,
+      "name": "BONFILL MARTINEZ ARNAU",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 66,
+      "name": "PEDREIRA BAREA DANIEL",
+      "keeper": false,
+      "goals": 3,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 13,
+      "name": "FORNELLS RIQUE ERIC",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 8,
+      "name": "BARRUFET GARRIGA GUIM",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 29,
+      "name": "GALLARDO CRESPILLO MARTÍ",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      },
+      "conceded": 2
+     }
+    ],
+    "away": [
+     {
+      "number": 7,
+      "name": "TRILLO ADMETLLA ALVARO",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 23,
+      "name": "OCHOA RODERO ASIER",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 19,
+      "name": "Dídac Pou Bonjoch",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 18,
+      "name": "RAMIREZ SPANOS EKAITZ",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      }
+     },
+     {
+      "number": 20,
+      "name": "OCHOA RODERO GERARD",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      },
+      "conceded": 9
+     },
+     {
+      "number": 30,
+      "name": "VILLAR ENRIQUEZ MAX",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "TENA BESCÓS PAU",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
+   },
+   "reportSource": "https://jok.cat/acta/152301/CH+MATAR%C3%93+A-INNOAESTHETICS+HC+SANT+JUST+A"
   },
   {
    "id": "8-1-2",
@@ -2673,9 +3688,163 @@
    ],
    "officialId": "152278",
    "rosters": {
-    "home": [],
-    "away": []
-   }
+    "home": [
+     {
+      "number": 77,
+      "name": "VIVANCOS CHAVES ADRIÀ",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 50,
+      "name": "CASQUERO SOTOMAYOR ALEX",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 99,
+      "name": "Carla Rosello Castellvell",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 19,
+      "name": "MIRANDA MOISES GAEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 80,
+      "name": "PEIG VAYREDA JAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 16,
+      "name": "LONGUEIRA GARCIA JOEL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 63,
+      "name": "ONIEVA CASTAN NIL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 23,
+      "name": "RIBAS GARCÍA ROGER",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "RUIZ SANCHEZ VICTOR",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 31,
+      "name": "MASSAGUER ALCALÀ ANIOL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 9,
+      "name": "BONFILL MARTINEZ ARNAU",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 66,
+      "name": "PEDREIRA BAREA DANIEL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 13,
+      "name": "FORNELLS RIQUE ERIC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 8,
+      "name": "BARRUFET GARRIGA GUIM",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 29,
+      "name": "GALLARDO CRESPILLO MARTÍ",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      },
+      "conceded": 1
+     }
+    ]
+   },
+   "reportSource": "https://jok.cat/acta/152278/FENIE+ENERGIA+CERDANYOLA+CCH+B-CH+MATAR%C3%93+A"
   },
   {
    "id": "8-5-4",
@@ -2690,9 +3859,152 @@
    ],
    "officialId": "152277",
    "rosters": {
-    "home": [],
-    "away": []
-   }
+    "home": [
+     {
+      "number": 7,
+      "name": "TRILLO ADMETLLA ALVARO",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 23,
+      "name": "OCHOA RODERO ASIER",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 35,
+      "name": "MORELL ARIAS BIEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 19,
+      "name": "Dídac Pou Bonjoch",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 20,
+      "name": "OCHOA RODERO GERARD",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 30,
+      "name": "VILLAR ENRIQUEZ MAX",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "TENA BESCÓS PAU",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 72,
+      "name": "TOME ROIG JOAN",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 58,
+      "name": "MAURI CRIADO MARTI",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 47,
+      "name": "FERNÁNDEZ RODRÍGUEZ MIQUEL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "SITJÀ SALAS NEL",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 10,
+      "name": "LLOPIS CLIMENT NIL",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 42,
+      "name": "EGGENS VILELLA OLIVER",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "MAURI CRIADO POL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
+   },
+   "reportSource": "https://jok.cat/acta/152277/INNOAESTHETICS+HC+SANT+JUST+A-VICIO+PHC+SANT+CUGAT++B"
   },
   {
    "id": "8-0-6",
@@ -2867,12 +4179,157 @@
     14,
     3
    ],
-   "officialId": null,
+   "officialId": "152283",
    "rosters": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "number": 31,
+      "name": "MASSAGUER ALCALÀ ANIOL",
+      "keeper": false,
+      "goals": 4,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 9,
+      "name": "BONFILL MARTINEZ ARNAU",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 66,
+      "name": "PEDREIRA BAREA DANIEL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 13,
+      "name": "FORNELLS RIQUE ERIC",
+      "keeper": false,
+      "goals": 4,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 4,
+      "name": "LARREA RODRÍGUEZ GAIZKA",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 8,
+      "name": "BARRUFET GARRIGA GUIM",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 29,
+      "name": "GALLARDO CRESPILLO MARTÍ",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      },
+      "conceded": 3
+     }
+    ],
+    "away": [
+     {
+      "number": 17,
+      "name": "ADAM RODRIGUEZ ADRIANA",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 41,
+      "name": "VERDAGUER SITJES GENÍS",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      },
+      "conceded": 14
+     },
+     {
+      "number": 42,
+      "name": "MASOLIVER RUSIÑOL GERARD",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 61,
+      "name": "BLANCAFORT CASELLAS MARIA",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 55,
+      "name": "ESPINAL SERRA POL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "ARES ROCABRUNA RICARD",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 57,
+      "name": "FERRER MORA ROC",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
    },
-   "scoreSource": "HoqueiHub"
+   "scoreSource": "HoqueiHub",
+   "reportSource": "https://jok.cat/acta/152283/CH+MATAR%C3%93+A-CLUB+PAT%C3%8D+VOLTREG%C3%80+C"
   },
   {
    "id": "9-6-5",
@@ -2885,12 +4342,145 @@
     12,
     1
    ],
-   "officialId": null,
+   "officialId": "152281",
    "rosters": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "number": 40,
+      "name": "MORENO LOPEZ ERIC",
+      "keeper": false,
+      "goals": 3,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 4,
+      "name": "COBACHO GALLEGO IAN",
+      "keeper": false,
+      "goals": 3,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "DASILVA MARTÍ JAN",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 60,
+      "name": "JIMENEZ BAGES MARC",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 1,
+      "name": "ESPLUGAS TEIXIDÓ NIL",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 17,
+      "name": "PEINADO BECHIRO POL",
+      "keeper": false,
+      "goals": 4,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 79,
+      "name": "ROMERO LUQUE ROC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 7,
+      "name": "TRILLO ADMETLLA ALVARO",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 23,
+      "name": "OCHOA RODERO ASIER",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 18,
+      "name": "RAMIREZ SPANOS EKAITZ",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 20,
+      "name": "OCHOA RODERO GERARD",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 30,
+      "name": "VILLAR ENRIQUEZ MAX",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "TENA BESCÓS PAU",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
    },
-   "scoreSource": "HoqueiHub"
+   "scoreSource": "HoqueiHub",
+   "reportSource": "https://jok.cat/acta/152281/CLUB+PATI+CUBELLES++A-INNOAESTHETICS+HC+SANT+JUST+A"
   },
   {
    "id": "9-4-1",
@@ -2903,12 +4493,175 @@
     3,
     2
    ],
-   "officialId": null,
+   "officialId": "152282",
    "rosters": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "number": 36,
+      "name": "MERCADAL IBARZABAL ANE",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 72,
+      "name": "TOME ROIG JOAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 58,
+      "name": "MAURI CRIADO MARTI",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 47,
+      "name": "FERNÁNDEZ RODRÍGUEZ MIQUEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "SITJÀ SALAS NEL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 10,
+      "name": "LLOPIS CLIMENT NIL",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 42,
+      "name": "EGGENS VILELLA OLIVER",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "MAURI CRIADO POL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 77,
+      "name": "VIVANCOS CHAVES ADRIÀ",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 50,
+      "name": "CASQUERO SOTOMAYOR ALEX",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 99,
+      "name": "Carla Rosello Castellvell",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 19,
+      "name": "MIRANDA MOISES GAEL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 80,
+      "name": "PEIG VAYREDA JAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 16,
+      "name": "LONGUEIRA GARCIA JOEL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 63,
+      "name": "ONIEVA CASTAN NIL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "RUIZ SANCHEZ VICTOR",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
    },
-   "scoreSource": "HoqueiHub"
+   "scoreSource": "HoqueiHub",
+   "reportSource": "https://jok.cat/acta/152282/VICIO+PHC+SANT+CUGAT++B-FENIE+ENERGIA+CERDANYOLA+CCH+B"
   },
   {
    "id": "10-3-4",
@@ -2921,12 +4674,165 @@
     2,
     4
    ],
-   "officialId": null,
+   "officialId": "152286",
    "rosters": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "number": 17,
+      "name": "ADAM RODRIGUEZ ADRIANA",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 41,
+      "name": "VERDAGUER SITJES GENÍS",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 42,
+      "name": "MASOLIVER RUSIÑOL GERARD",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "TORRENTS MOTOS IVET",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 61,
+      "name": "BLANCAFORT CASELLAS MARIA",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "ARES ROCABRUNA RICARD",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 57,
+      "name": "FERRER MORA ROC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 36,
+      "name": "MERCADAL IBARZABAL ANE",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 72,
+      "name": "TOME ROIG JOAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 58,
+      "name": "MAURI CRIADO MARTI",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 47,
+      "name": "FERNÁNDEZ RODRÍGUEZ MIQUEL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "SITJÀ SALAS NEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      }
+     },
+     {
+      "number": 10,
+      "name": "LLOPIS CLIMENT NIL",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 42,
+      "name": "EGGENS VILELLA OLIVER",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "MAURI CRIADO POL",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
    },
-   "scoreSource": "HoqueiHub"
+   "scoreSource": "HoqueiHub",
+   "reportSource": "https://jok.cat/acta/152286/CLUB+PAT%C3%8D+VOLTREG%C3%80+C-VICIO+PHC+SANT+CUGAT++B"
   },
   {
    "id": "10-5-0",
@@ -3122,12 +5028,155 @@
     2,
     6
    ],
-   "officialId": null,
+   "officialId": "152285",
    "rosters": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "number": 77,
+      "name": "VIVANCOS CHAVES ADRIÀ",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 50,
+      "name": "CASQUERO SOTOMAYOR ALEX",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "BERTA PUGET CLAPÉS",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 19,
+      "name": "MIRANDA MOISES GAEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 16,
+      "name": "LONGUEIRA GARCIA JOEL",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 23,
+      "name": "RIBAS GARCÍA ROGER",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "RUIZ SANCHEZ VICTOR",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 40,
+      "name": "MORENO LOPEZ ERIC",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 4,
+      "name": "COBACHO GALLEGO IAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "DASILVA MARTÍ JAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 60,
+      "name": "JIMENEZ BAGES MARC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 1,
+      "name": "ESPLUGAS TEIXIDÓ NIL",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 17,
+      "name": "PEINADO BECHIRO POL",
+      "keeper": false,
+      "goals": 4,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 79,
+      "name": "ROMERO LUQUE ROC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
    },
-   "scoreSource": "HoqueiHub"
+   "scoreSource": "HoqueiHub",
+   "reportSource": "https://jok.cat/acta/152285/FENIE+ENERGIA+CERDANYOLA+CCH+B-CLUB+PATI+CUBELLES++A"
   },
   {
    "id": "11-4-2",
@@ -3140,12 +5189,167 @@
     2,
     3
    ],
-   "officialId": null,
+   "officialId": "152291",
    "rosters": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "number": 36,
+      "name": "MERCADAL IBARZABAL ANE",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 72,
+      "name": "TOME ROIG JOAN",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 58,
+      "name": "MAURI CRIADO MARTI",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 47,
+      "name": "FERNÁNDEZ RODRÍGUEZ MIQUEL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      }
+     },
+     {
+      "number": 39,
+      "name": "SITJÀ SALAS NEL",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 10,
+      "name": "LLOPIS CLIMENT NIL",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      },
+      "conceded": 3
+     },
+     {
+      "number": 42,
+      "name": "EGGENS VILELLA OLIVER",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "MAURI CRIADO POL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 31,
+      "name": "MASSAGUER ALCALÀ ANIOL",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 9,
+      "name": "BONFILL MARTINEZ ARNAU",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 66,
+      "name": "PEDREIRA BAREA DANIEL",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 13,
+      "name": "FORNELLS RIQUE ERIC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 4,
+      "name": "LARREA RODRÍGUEZ GAIZKA",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 8,
+      "name": "BARRUFET GARRIGA GUIM",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 29,
+      "name": "GALLARDO CRESPILLO MARTÍ",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 1,
+       "red": 0
+      },
+      "conceded": 2
+     }
+    ]
    },
-   "scoreSource": "HoqueiHub"
+   "scoreSource": "HoqueiHub",
+   "reportSource": "https://jok.cat/acta/152291/VICIO+PHC+SANT+CUGAT++B-CH+MATAR%C3%93+A"
   },
   {
    "id": "11-0-1",
@@ -3331,12 +5535,145 @@
     5,
     0
    ],
-   "officialId": null,
+   "officialId": "152290",
    "rosters": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "number": 40,
+      "name": "MORENO LOPEZ ERIC",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 4,
+      "name": "COBACHO GALLEGO IAN",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "DASILVA MARTÍ JAN",
+      "keeper": false,
+      "goals": 1,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 60,
+      "name": "JIMENEZ BAGES MARC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 1,
+      "name": "ESPLUGAS TEIXIDÓ NIL",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 17,
+      "name": "PEINADO BECHIRO POL",
+      "keeper": false,
+      "goals": 2,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 79,
+      "name": "ROMERO LUQUE ROC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ],
+    "away": [
+     {
+      "number": 17,
+      "name": "ADAM RODRIGUEZ ADRIANA",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 41,
+      "name": "VERDAGUER SITJES GENÍS",
+      "keeper": true,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 42,
+      "name": "MASOLIVER RUSIÑOL GERARD",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 44,
+      "name": "TORRENTS MOTOS IVET",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 59,
+      "name": "ARES ROCABRUNA RICARD",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     },
+     {
+      "number": 57,
+      "name": "FERRER MORA ROC",
+      "keeper": false,
+      "goals": 0,
+      "cards": {
+       "blue": 0,
+       "red": 0
+      }
+     }
+    ]
    },
-   "scoreSource": "HoqueiHub"
+   "scoreSource": "HoqueiHub",
+   "reportSource": "https://jok.cat/acta/152290/CLUB+PATI+CUBELLES++A-CLUB+PAT%C3%8D+VOLTREG%C3%80+C"
   },
   {
    "id": "12-3-0",
