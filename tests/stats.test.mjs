@@ -71,3 +71,20 @@ test('a manually confirmed full-match keeper counts when the roster has no keepe
   assert.equal(keeper.appearances, 2);
   assert.equal(keeper.conceded, 6);
 });
+
+test('a keeper identified in another report is listed with goals unknown for this match', () => {
+  const source = 'https://jok.cat/acta/123456/example';
+  const game = {
+    ...match('one', '2026-11-01', [player('A')], []),
+    round: 6,
+    keeperRoleSources: {home: {A: source}},
+  };
+  const stats = playerStats([game]);
+  assert.equal(stats.players[0].keeper, true);
+  assert.equal(stats.players[0].concededKnown, 0);
+  assert.equal(stats.keepers.length, 0);
+  assert.equal(stats.scorers.length, 0);
+  const markup = rankingsMarkup([game], 'porters', {own: 'SHUM'});
+  assert.match(markup, /href="https:\/\/jok\.cat\/acta\/123456\/example"/);
+  assert.match(markup, /Gols encaixats atribuïts<\/dt><dd>—<\/dd>/);
+});
