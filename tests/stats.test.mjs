@@ -2,7 +2,7 @@ import {test} from 'node:test';import assert from 'node:assert/strict';
 import {playerStats,teamScoring,validateRoster} from '../public/ui/player-stats.js';
 import {validateBackup} from '../public/ui/core.js';
 import {analysisFile,parseAnalysis} from '../public/ui/analysis-file.js';
-import {retainBetterGoalBreakdown} from '../public/ui/official-rosters.js';
+import {reconcileGoals,retainBetterGoalBreakdown} from '../public/ui/official-rosters.js';
 import {rankingsMarkup} from '../public/ui/rankings.js';
 const player=(name,fields={})=>({number:1,name,goals:0,...fields});
 const match=(id,date,home,away)=>({id,date,home:'SHUM',away:'Rival',score:[2,1],rosters:{home,away}});
@@ -38,6 +38,22 @@ test('refreshes preserve the better goal breakdown for each side of an unchanged
   const verified = {home: [player('A', {goals: 1})], away: [player('B', {goals: null})]};
   const fresh = {home: [player('A', {goals: null})], away: [player('B', {goals: 2})]};
   assert.deepEqual(retainBetterGoalBreakdown(fresh, verified, [3, 2]), {home: verified.home, away: fresh.away});
+});
+
+test('refreshes keep verified keeper marks when fresh goal totals match but position is missing', () => {
+  const game = {home: [player('A', {goals: 1}), player('B', {number: 2, keeper: false})], away: []};
+  const verified = {home: [game.home[0], {...game.home[1], keeper: true}], away: []};
+  assert.deepEqual(retainBetterGoalBreakdown(game, verified, [1, 0]), verified);
+});
+
+test('a fresh report keeps reported scorers when some goals remain unattributed', () => {
+  const rosters = {
+    home: [player('A', {goals: 2}), player('B', {number: 2})],
+    away: [player('C', {goals: 3})],
+  };
+  const result = reconcileGoals(rosters, [4, 1], {fromReport: true});
+  assert.deepEqual(result.home.map(p => p.goals), [2, null]);
+  assert.equal(result.away[0].goals, null);
 });
 
 test('keeper cards show proven goals and explain each missing match', () => {
