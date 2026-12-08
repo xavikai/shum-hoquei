@@ -1,6 +1,6 @@
 // Lectura del calendari i les actes oficials de FECAPA per a qualsevol competició i grup.
 // Funciona al navegador (DOMParser) i a la tasca de GitHub (linkedom), sense dependències pròpies.
-import {reconcileGoals} from './official-rosters.js';
+import {reconcileGoals, retainBetterGoalBreakdown} from './official-rosters.js';
 
 export const FECAPA='https://www.server2.sidgad.es/fecapa/';
 export const clean=s=>String(s??'').replace(/\s+/g,' ').trim();
@@ -111,12 +111,25 @@ export async function updateTeam(team,data,fetchDoc,{calendar,now=Date.now(),log
     const score=r.score||(before?.scoreSource==='HoqueiHub'?before.score:null);
     const m={...(before||{}),id,round:r.round,date:r.date,time:r.time,home,away,score,officialId:r.officialId||before?.officialId||null};
     if(r.score)delete m.scoreSource;
+    if (m.reportSource && String(before.score) !== String(score)) {
+      delete m.reportSource;
+      m.rosters = {home: [], away: []};
+    }
     if(!m.rosters)m.rosters={home:[],away:[]};
     if(needsAct(before,r,now))pending.push(m);
     matches.push(m);
   }
   let done=0;
-  await Promise.all(Array.from({length:3},async()=>{while(pending.length){const m=pending.shift();try{m.rosters=reconcileGoals(parseAct(await fetchDoc(...actRequest(team.idc,m.officialId))),m.score);read++;}catch(e){failed++;log(`Acta ${m.officialId}: ${e.message}`);}done++;onProgress?.({done,total:done+pending.length});}}));
+  await Promise.all(Array.from({length:3},async()=>{while(pending.length){
+    const m=pending.shift();
+    try {
+      const rosters=reconcileGoals(parseAct(await fetchDoc(...actRequest(team.idc,m.officialId))),m.score);
+      m.rosters=m.reportSource?retainBetterGoalBreakdown(rosters,m.rosters,m.score):rosters;
+      read++;
+    }catch(e){failed++;log(`Acta ${m.officialId}: ${e.message}`);}
+    done++;
+    onProgress?.({done,total:done+pending.length});
+  }}));
   const next={
     league:`${team.label} · ${team.group}`,
     season:data?.season||team.season||'',

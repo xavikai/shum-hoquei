@@ -1,6 +1,134 @@
 import {scopesFor} from './ranking-scope.js';
 import {playerStats} from './player-stats.js';
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-export const minutesText=p=>p.minutesKnown?`${p.minutes.toLocaleString('ca-ES')} min${p.minutesKnown<p.appearances?' · parcial':''}`:'—';
-const known=(value,count,total)=>count?`${value}${count<total?' · parcial':''}`:'—';
-export function rankingsMarkup(matches,kind,{onlySHUM=false,own='',team={},groups=[],ownGroup=8,source='',color='all',keeperOrder='total',scope='group',group='all',status=''}={}){const missingGoals=matches.filter(m=>m.score&&['home','away'].some((side,i)=>!m.rosters?.[side]?.length||m.rosters[side].some(p=>p.goals==null)||m.rosters[side].reduce((n,p)=>n+(p.goals??0),0)!==m.score[i]));const goalSides=matches.filter(m=>m.score).reduce((n,m)=>n+['home','away'].filter((side,i)=>m.rosters?.[side]?.length&&m.rosters[side].every(p=>p.goals!=null)&&m.rosters[side].reduce((t,p)=>t+p.goals,0)===m.score[i]).length,0);const stats=playerStats(matches),isOwn=t=>own?t===own:t.includes('SHUM'),choose=list=>list.filter(p=>!onlySHUM||isOwn(p.team));let rows=choose(kind==='porters'?stats.keepers:kind==='targetes'?stats.disciplined:stats.scorers);if(kind==='targetes'&&color!=='all')rows=rows.filter(p=>p.cardsKnown[color]&&p.cards[color]>0).sort((a,b)=>b.cards[color]-a.cards[color]||a.name.localeCompare(b.name));if(kind==='porters'&&keeperOrder==='average')rows.sort((a,b)=>a.average-b.average||b.appearances-a.appearances||a.name.localeCompare(b.name));if(kind==='porters'&&keeperOrder==='rate')rows=rows.filter(p=>p.rate!=null).sort((a,b)=>a.rate-b.rate||b.minutes-a.minutes);const headings=['#','Dorsal',kind==='porters'?'Porter':'Jugador','Equip','Grup','Partits',...(kind==='porters'?['Gols encaixats','Mitjana / partit']:kind==='targetes'?['Blaves','Vermelles','Grogues','Total']:['Gols marcats'])];const explanation=kind==='porters'?'Ordenat per menys gols encaixats. Quan l’acta indica un sol porter, els gols encaixats són els gols del rival; si n’hi ha dos, queden pendents perquè l’acta no indica quants n’ha encaixat cadascun. També pots ordenar per mitjana de gols encaixats per partit.':kind==='targetes'?'Targetes de les actes de FECAPA, ordenades de més a menys. Pots seleccionar un color. Només hi surten els jugadors amb alguna targeta.':'Gols acumulats de tota la lliga, sumant totes les jornades disputades. Ordenat de més a menys.';const pendingKeepers=choose(stats.players.filter(p=>p.keeper&&!stats.keepers.some(k=>k.team===p.team&&k.name===p.name&&k.group===p.group)));return `<div class="controls"><label>Àmbit del rànquing <select id="ranking-scope" aria-label="Àmbit del rànquing">${scopesFor(team).map(([v,l])=>`<option value="${v}" ${scope===v?'selected':''}>${l}</option>`).join('')}</select></label>${scope==='or'?`<select id="ranking-group" aria-label="Grup de la categoria"><option value="all">Tots els grups</option>${groups.map(g=>`<option value="${g.group}" ${group===String(g.group)?'selected':''}>${esc(g.name)}</option>`).join('')}</select><button id="refresh-or" type="button" class="secondary">↻ Actualitza la categoria</button>`:''}${kind==='targetes'?`<select id="ranking-color" aria-label="Color de targeta">${[['all','Totes les targetes'],['blue','Blaves'],['red','Vermelles'],['yellow','Grogues']].map(([v,l])=>`<option value="${v}" ${v===color?'selected':''}>${l}</option>`).join('')}</select>`:''}${kind==='porters'?`<select id="keeper-order" aria-label="Ordre dels porters"><option value="total" ${keeperOrder==='total'?'selected':''}>Menys gols totals</option><option value="average" ${keeperOrder==='average'?'selected':''}>Menys gols per partit</option></select>`:''}</div><p class="help" id="or-status" role="status">${esc(status)}</p><p class="muted">${scope==='last'?'Estadístiques del darrer partit disputat pel nostre equip. ':scope==='shum'?'Jugadors del nostre equip, amb totes les jornades disputades. ':scope==='or'?'Comparativa dels grups seleccionats de la categoria. ':'Totals de la lliga del nostre grup. '}${scope==='last'&&kind==='golejadors'?'Gols marcats en aquest partit, ordenats de més a menys.':explanation}</p><p class="help">Cobertura: ${stats.sidesCovered} de ${stats.sidesTotal} alineacions de partits finalitzats. ${kind==='golejadors'?`Gols detallats en ${goalSides} de ${stats.sidesTotal} alineacions.`:'Classificació parcial de les dades incorporades.'}</p>${kind==='golejadors'&&missingGoals.length?`<div class="panel scoring-pending"><strong>Actes amb golejadors pendents</strong><p class="help">Aquests partits tenen resultat, però l’acta encara no detalla tots els gols. No els comptem com a zero gols.</p>${missingGoals.map(m=>`<p>${esc(m.home)} – ${esc(m.away)} · Jornada ${m.round} ${m.group&&m.group!==ownGroup?`<a class="secondary" href="${esc(source)}" target="_blank" rel="noopener">Acta a FECAPA ↗</a>`:`<button class="secondary" data-match="${esc(m.id)}">Fitxa del partit →</button>`}</p>`).join('')}</div>`:''}${rows.length?`<div class="panel table-wrap"><table><thead><tr>${headings.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map((p,i)=>`<tr class="${isOwn(p.team)?'shum-row':''}"><td>${i+1}</td><td>${p.number}</td><td>${esc(p.name)}</td><td>${esc(p.team)}</td><td>${esc(groups.find(g=>g.group===(p.group??ownGroup))?.name||('Grup '+(p.group??ownGroup)))}</td><td>${p.appearances}</td>${kind==='porters'?`<td><strong>${p.conceded}</strong></td><td>${p.average.toLocaleString('ca-ES',{maximumFractionDigits:2})}</td>`:kind==='targetes'?['blue','red','yellow'].map(c=>`<td>${known(p.cards[c],p.cardsKnown[c],p.appearances)}</td>`).join('')+`<td>${Object.values(p.cards).reduce((a,b)=>a+b,0)}</td>`:`<td><strong>${known(p.goals,p.goalsKnown,p.appearances)}</strong></td>`}</tr>`).join('')}</tbody></table></div>`:'<div class="empty"><h3>Dades pendents</h3><p>Encara no hi ha prou dades a les actes de FECAPA per fer aquest rànquing.</p><button class="primary" data-view="calendari">Obre els partits</button></div>'}${kind==='porters'&&pendingKeepers.length?`<div class="panel pending-keepers"><h3>Porters amb dades pendents</h3><p class="help">Falten els gols encaixats en alguna acta (per exemple, quan hi consten dos porters).</p><ul>${pendingKeepers.map(p=>`<li><strong>Dorsal ${p.number}</strong> · ${esc(p.name)} · ${esc(p.team)} · ${esc(groups.find(g=>g.group===(p.group??ownGroup))?.name||('Grup '+(p.group??ownGroup)))} · encaixats: ${known(p.conceded,p.concededKnown,p.appearances)}</li>`).join('')}</ul></div>`:''}`;}
+import {teamCrest} from './crests.js';
+
+const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({
+  '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;',
+})[char]);
+const colors = [['blue', 'Blaves'], ['red', 'Vermelles'], ['yellow', 'Grogues']];
+const number = value => value.toLocaleString('ca-ES', {maximumFractionDigits: 2});
+const known = (value, count, played) => count ? `${value}${count < played ? ' · parcial' : ''}` : '—';
+const playerKey = p => JSON.stringify([p.team, p.group, p.name]);
+const cardTotal = p => Object.values(p.cards).reduce((sum, value) => sum + value, 0);
+const hasCardsData = p => Object.values(p.cardsKnown).some(Boolean);
+const byName = (a, b) => a.name.localeCompare(b.name, 'ca') || a.team.localeCompare(b.team, 'ca');
+const options = (values, active) => values.map(([value, name]) =>
+  `<option value="${esc(value)}"${String(value) === active ? ' selected' : ''}>${esc(name)}</option>`).join('');
+export const minutesText = p => p.minutesKnown ? `${number(p.minutes)} min${p.minutesKnown < p.appearances ? ' · parcial' : ''}` : '—';
+
+function playerCard(player, groupName, metrics, {position, highlight, status = ''} = {}) {
+  return `<li class="rank-player${highlight ? ' rank-player--own' : ''}">
+    <div class="rank-player-header">
+      ${teamCrest(player.team)}
+      <div class="rank-player-identity">
+        <h3>${esc(player.name)}</h3>
+        <p>${esc(player.team)} · ${esc(groupName)} · Dorsal ${player.number}</p>
+        <p>${player.appearances} ${player.appearances === 1 ? 'acta' : 'actes'}</p>
+      </div>
+      ${position ? `<span class="rank-place" aria-label="Posició ${position}">${position}</span>` : ''}
+    </div>
+    ${status ? `<p class="rank-status">${status}</p>` : ''}
+    <dl class="rank-metrics">
+      ${metrics.map(([label, value, color]) => `<div class="rank-metric${color ? ` rank-metric--${color}` : ''}">
+        <dt>${label}</dt><dd>${value}</dd>
+      </div>`).join('')}
+    </dl>
+  </li>`;
+}
+
+function playerCards(rows, card, emptyText) {
+  return rows.length ? `<ul class="rank-grid">${rows.map(card).join('')}</ul>` :
+    `<div class="empty"><p>${emptyText}</p></div>`;
+}
+
+function keepersMarkup(stats, choose, renderCard, order) {
+  let sorted = choose(stats.keepers);
+  if (order === 'average') {
+    sorted.sort((a, b) => a.average - b.average || b.appearances - a.appearances || byName(a, b));
+  }
+  if (order === 'rate') {
+    sorted = sorted.filter(player => player.rate != null).sort((a, b) => a.rate - b.rate || b.minutes - a.minutes);
+  }
+
+  const ranked = new Set(sorted.map(playerKey));
+  const measuredAverage = p => p.concededKnown ? p.conceded / p.concededKnown : Infinity;
+  const pending = choose(stats.players.filter(p => p.keeper && !ranked.has(playerKey(p)))).sort((a, b) => {
+    const withData = Number(b.concededKnown > 0) - Number(a.concededKnown > 0);
+    const difference = order === 'average' ? measuredAverage(a) - measuredAverage(b) : a.conceded - b.conceded;
+    return withData || difference || byName(a, b);
+  });
+  const rows = [...sorted, ...pending];
+  return playerCards(rows, (p, index) => {
+    const position = index < sorted.length ? index + 1 : undefined;
+    const metrics = [
+      ['Gols encaixats', known(p.conceded, p.concededKnown, p.appearances)],
+      ['Mitjana registrada', p.concededKnown ? number(measuredAverage(p)) : '—'],
+      ['Actes amb dades', `${p.concededKnown} de ${p.appearances}`],
+    ];
+    if (order === 'rate') metrics.push(['Gols per 60 min', position ? number(p.rate) : '—']);
+    return renderCard(p, metrics, {position, status: position ? '' : 'Dades pendents de completar'});
+  }, 'Encara no consta cap porter a les alineacions d’aquest àmbit.');
+}
+
+function cardsMarkup(stats, choose, renderCard, color) {
+  const players = choose(stats.players);
+  const rows = color === 'all'
+    ? players.sort((a, b) => Number(hasCardsData(b)) - Number(hasCardsData(a)) || cardTotal(b) - cardTotal(a) || byName(a, b))
+    : players.filter(p => p.cardsKnown[color] && p.cards[color] > 0)
+      .sort((a, b) => b.cards[color] - a.cards[color] || byName(a, b));
+  return playerCards(rows, p => {
+    const partial = hasCardsData(p) && Object.values(p.cardsKnown).some(count => count < p.appearances);
+    const metrics = colors.map(([key, label]) => [label, p.cardsKnown[key] ? p.cards[key] : '—', key]);
+    metrics.push(['Total registrat', hasCardsData(p) ? cardTotal(p) : '—']);
+    return renderCard(p, metrics, {status: partial ? 'Dades parcials' : ''});
+  }, color === 'all' ? 'Encara no hi ha alineacions en aquest àmbit.' : 'Cap targeta d’aquest color registrada.');
+}
+
+export function rankingsMarkup(matches, kind, {
+  onlySHUM = false, own = '', team = {}, groups = [], ownGroup = 8, source = '',
+  color = 'all', keeperOrder = 'total', scope = 'group', group = 'all', status = '',
+} = {}) {
+  const stats = playerStats(matches);
+  const isOwn = name => own ? name === own : name.includes('SHUM');
+  const choose = list => list.filter(p => !onlySHUM || isOwn(p.team));
+  const groupName = p => groups.find(g => g.group === (p.group ?? ownGroup))?.name || `Grup ${p.group ?? ownGroup}`;
+  const renderCard = (p, metrics, extra) => playerCard(p, groupName(p), metrics, {highlight: isOwn(p.team), ...extra});
+
+  const controls = `<div class="controls">
+    <label>Àmbit del rànquing <select id="ranking-scope" aria-label="Àmbit del rànquing">${options(scopesFor(team), scope)}</select></label>
+    ${scope === 'or' ? `<select id="ranking-group" aria-label="Grup de la categoria">${options([['all', 'Tots els grups'], ...groups.map(g => [g.group, g.name])], group)}</select>
+      <button id="refresh-or" type="button" class="secondary">↻ Actualitza la categoria</button>` : ''}
+    ${kind === 'targetes' ? `<select id="ranking-color" aria-label="Color de targeta">${options([['all', 'Totes les targetes'], ...colors], color)}</select>` : ''}
+    ${kind === 'porters' ? `<select id="keeper-order" aria-label="Ordre dels porters">${options([['total', 'Menys gols totals'], ['average', 'Menys gols per partit']], keeperOrder)}</select>` : ''}
+  </div>
+  <p class="help rank-refresh-status" id="or-status" role="status">${esc(status)}</p>`;
+  const coverage = `<p class="help">Alineacions disponibles en ${stats.sidesCovered} de les ${stats.sidesTotal} que corresponen als partits finalitzats.</p>`;
+
+  if (kind === 'porters') {
+    return `${controls}
+      <p class="muted">Tots els porters identificats a les actes. Els que tenen dades pendents apareixen al final, sense posició al rànquing.</p>
+      ${coverage}${keepersMarkup(stats, choose, renderCard, keeperOrder)}`;
+  }
+  if (kind === 'targetes') {
+    return `${controls}
+      <p class="muted">El 0 indica que a l’acta consten zero targetes d’aquell color. El guió indica que falten les dades.</p>
+      ${coverage}${cardsMarkup(stats, choose, renderCard, color)}`;
+  }
+
+  const finished = matches.filter(m => m.score);
+  const complete = (m, side, index) => {
+    const players = m.rosters?.[side] ?? [];
+    return players.length && players.every(p => p.goals != null) && players.reduce((sum, p) => sum + p.goals, 0) === m.score[index];
+  };
+  const pending = finished.filter(m => ['home', 'away'].some((side, index) => !complete(m, side, index)));
+  const goalSides = finished.reduce((sum, m) => sum + ['home', 'away'].filter((side, index) => complete(m, side, index)).length, 0);
+  return `${controls}${coverage}<p class="help">Detall complet dels gols en ${goalSides} de ${stats.sidesTotal} alineacions.</p>
+    ${playerCards(choose(stats.scorers), (p, index) =>
+      renderCard(p, [['Gols registrats', known(p.goals, p.goalsKnown, p.appearances)]], {position: index + 1}),
+      'Encara no hi ha prou dades per mostrar els golejadors.')}
+    ${pending.length ? `<div class="panel scoring-pending"><strong>Actes amb golejadors pendents</strong>
+      ${pending.map(m => `<p>${esc(m.home)} – ${esc(m.away)} · Jornada ${m.round}
+        ${m.group && m.group !== ownGroup ? `<a class="secondary" href="${esc(source)}" target="_blank" rel="noopener">Actes de la lliga ↗</a>` :
+      `<button class="secondary" data-match="${esc(m.id)}">Fitxa del partit ↗</button>`}</p>`).join('')}
+    </div>` : ''}`;
+}

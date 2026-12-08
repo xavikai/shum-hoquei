@@ -6,19 +6,25 @@ export function validateRosters(rosters){if(rosters===undefined)return undefined
 export function teamScoring(matches, team) {
   const played = matches.filter(match => Array.isArray(match.score) && (match.home === team || match.away === team));
   let complete = 0;
+  let totalGoals = 0;
   const reports = played.map(match => {
     const side = match.home === team ? 'home' : 'away';
+    const teamGoals = match.score[side === 'home' ? 0 : 1];
     const roster = match.rosters?.[side] ?? [];
     const goals = roster.map(player => player.goals);
-    if (goals.length && goals.every(goal => goal != null)
-      && goals.reduce((sum, goal) => sum + Number(goal), 0) === match.score[side === 'home' ? 0 : 1]) complete++;
-    return {...match, date: match.date ?? '', rosters: {[side]: roster}};
+    const credited = goals.reduce((sum, goal) => sum + Number(goal ?? 0), 0);
+    totalGoals += teamGoals;
+    if (goals.length && credited === teamGoals && goals.every(goal => goal != null)) complete++;
+    return {...match, date: match.date ?? '', rosters: {[side]: credited <= teamGoals ? roster : []}};
   });
   const {players} = playerStats(reports);
-  const best = players.reduce((maximum, player) => Math.max(maximum, player.goals), 0);
+  const scorers = players.filter(player => player.goals > 0)
+    .sort((a, b) => b.goals - a.goals || a.name.localeCompare(b.name, 'ca'));
   return {
-    leaders: players.filter(player => best > 0 && player.goals === best)
-      .sort((a, b) => a.name.localeCompare(b.name, 'ca')),
+    leaders: scorers.filter(player => player.goals === scorers[0].goals),
+    scorers,
+    creditedGoals: scorers.reduce((sum, player) => sum + player.goals, 0),
+    totalGoals,
     complete,
     played: played.length,
   };

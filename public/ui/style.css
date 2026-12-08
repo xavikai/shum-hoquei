@@ -101,6 +101,103 @@ nav button[hidden]{display:none}
 .team-scorer > p { line-height: 1.5; margin: 0; }
 .team-scorer .help { margin-top: 12px; }
 
+.team-scorers-partial {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+
+.team-scorers-partial li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.team-scorers-partial li > span { overflow-wrap: anywhere; }
+.team-scorers-partial li > strong { flex: 0 0 auto; }
+
+.rank-refresh-status:empty { margin: 0; }
+.rank-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
+  gap: 12px;
+  margin: 12px 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.rank-player {
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: white;
+}
+
+.rank-player--own { border-left: 3px solid var(--red); }
+.rank-player-header { display: flex; align-items: flex-start; gap: 10px; }
+.rank-player-header .team-crest { --crest-size: 34px; }
+.rank-player-identity { flex: 1 1 0; min-width: 0; overflow-wrap: anywhere; }
+.rank-player-identity h3 { margin: 0; font-size: 15px; line-height: 1.3; }
+.rank-player-identity p {
+  margin: 3px 0 0;
+  color: #565a5c;
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.rank-place {
+  flex: 0 0 auto;
+  border-radius: 5px;
+  padding: 3px 6px;
+  background: #f3f2ee;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.rank-status {
+  width: fit-content;
+  margin: 8px 0 0;
+  padding: 3px 7px;
+  border-radius: 4px;
+  background: #fff3da;
+  color: #694300;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.rank-metrics {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 5px;
+  margin: 10px 0 0;
+}
+
+.rank-metric {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3px;
+  min-width: 0;
+  padding: 6px 3px;
+  border-radius: 5px;
+  border-top: 3px solid var(--metric-accent, #c8c9c4);
+  color: var(--metric-ink, #383b3c);
+  background: var(--metric-background, #f3f3ef);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.rank-metric dt { font-weight: 650; font-size: 11px; }
+.rank-metric dd { margin: 0; font-size: 15px; font-weight: 750; line-height: 1.2; }
+.rank-metric--blue { --metric-accent: #1f5fbf; --metric-ink: #174481; --metric-background: #eef5ff; }
+.rank-metric--red { --metric-accent: #c6202e; --metric-ink: #901923; --metric-background: #fcebed; }
+.rank-metric--yellow { --metric-accent: #d3a300; --metric-ink: #604602; --metric-background: #fff6d3; }
+
 .team-scoring-leader {
   display: flex;
   justify-content: space-between;

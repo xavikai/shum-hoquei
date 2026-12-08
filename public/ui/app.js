@@ -7,7 +7,7 @@ import {rankingMatches} from './ranking-scope.js';
 import {fetchCompetition,readCompetitionCache,refreshTeam} from './fecapa-browser.js';
 import {markTry,readLastTry,shouldRefresh} from './live-refresh.js';
 import {shortGroup} from './fecapa.js';
-import {fillConceded} from './official-rosters.js';
+import {fillConceded,retainBetterGoalBreakdown} from './official-rosters.js';
 import {rankingsMarkup} from './rankings.js';
 import {readVideos} from './review-store.js';
 import {safeURL,standings} from './core.js';
@@ -34,16 +34,7 @@ function retainPublishedReports(cached, published) {
   return cached.map(match => {
     const source = sources.get(match.id);
     if (!source || String(source.score) !== String(match.score)) return match;
-    const rosters = {...match.rosters};
-    for (const [index, side] of ['home', 'away'].entries()) {
-      const current = rosters[side] ?? [];
-      const available = source.rosters?.[side] ?? [];
-      const complete = current.length && current.every(player => player.goals != null)
-        && current.reduce((sum, player) => sum + player.goals, 0) === match.score[index];
-      if ((!current.length || !complete && available.every(player => player.goals != null)) && available.length) {
-        rosters[side] = available;
-      }
-    }
+    const rosters = retainBetterGoalBreakdown(match.rosters, source.rosters, match.score);
     return {...match, officialId: match.officialId || source.officialId, reportSource: source.reportSource, rosters};
   });
 }
@@ -72,10 +63,17 @@ function teamScorer(played, selectedTeam) {
     return card('Golejadors de l’equip', '<p>La federació agrupa els gols al capità en aquesta categoria. Les actes no permeten identificar els golejadors.</p>');
   }
 
-  const {leaders, complete, played: total} = teamScoring(played, selectedTeam);
+  const {leaders, scorers, creditedGoals, totalGoals, complete, played: total} = teamScoring(played, selectedTeam);
   if (!total) return card('Golejadors de l’equip', '<p>Encara no hi ha partits amb resultat.</p>');
 
   const coverage = `Detall complet dels gols de l’equip en ${complete} de ${total} ${total === 1 ? 'partit' : 'partits'}.`;
+  if (creditedGoals < totalGoals) {
+    const tally = `Gols amb golejador identificat: ${creditedGoals} de ${totalGoals}.`;
+    const list = scorers.length ? `<ul class="team-scorers-partial" aria-label="Gols registrats per jugador">
+      ${scorers.map(player => `<li><span>${esc(player.name)}</span><strong>${player.goals}</strong></li>`).join('')}
+    </ul>` : '';
+    return card('Golejadors · recompte parcial', `<p>${tally}</p>${list}<p class="help">${coverage}</p>`);
+  }
   if (!leaders.length) {
     const message = complete === total ? 'L’equip encara no ha marcat.' : 'Encara no hi ha gols individuals registrats a les actes disponibles.';
     return card('Golejadors de l’equip', `<p>${message}</p><p class="help">${coverage}</p>`);
@@ -87,7 +85,7 @@ function teamScorer(played, selectedTeam) {
     <ul class="team-scorer-names">${leaders.map(player => `<li>${esc(player.name)}</li>`).join('')}</ul>
     <div class="team-scorer-tally"><strong>${goals}</strong> ${goals === 1 ? 'gol' : 'gols'}</div>
   </div>
-  <p class="help">${complete < total ? 'Lideratge provisional. ' : ''}${coverage}</p>`);
+  <p class="help">${coverage}</p>`);
 }
 
 function matchCard(match, resultTeam = null) {
