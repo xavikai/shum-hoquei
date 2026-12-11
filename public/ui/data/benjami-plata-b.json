@@ -2,7 +2,7 @@
  "league": "Benjamí Plata · Selvafil B · Grup B",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4823",
- "updatedAt": "2026-12-11T05:47:27.853Z",
+ "updatedAt": "2026-12-11T23:17:56.650Z",
  "team": "SHUM Selvafil B",
  "teams": [
   "Oxford HC Salt A",
@@ -2763,8 +2763,8 @@
   {
    "id": "benjami-plata-b-12-1-5",
    "round": 12,
-   "date": "2027-01-10",
-   "time": "10:00",
+   "date": "2027-01-09",
+   "time": "14:15",
    "home": "CH Olot D",
    "away": "SHUM Selvafil B",
    "score": null,
@@ -2819,8 +2819,8 @@
   {
    "id": "benjami-plata-b-13-3-1",
    "round": 13,
-   "date": "2027-01-17",
-   "time": "11:00",
+   "date": "2027-01-10",
+   "time": "10:00",
    "home": "CP Blanes",
    "away": "CH Olot D",
    "score": null,

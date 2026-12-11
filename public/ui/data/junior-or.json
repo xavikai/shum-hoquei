@@ -2,7 +2,7 @@
  "league": "Júnior Or · Grup 3",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4782",
- "updatedAt": "2026-12-11T05:47:27.853Z",
+ "updatedAt": "2026-12-11T23:17:56.650Z",
  "team": "SHUM Alea",
  "teams": [
   "Vicio PHC Sant Cugat B",
@@ -2473,12 +2473,16 @@
    "time": "20:30",
    "home": "SHUM Alea",
    "away": "Club Patí Monjos",
-   "score": null,
+   "score": [
+    7,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "junior-or-12-2-4",

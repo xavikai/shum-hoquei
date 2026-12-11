@@ -2,7 +2,7 @@
  "league": "Segona Catalana Masculina · Grup B",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4779",
- "updatedAt": "2026-12-10T09:28:47.623Z",
+ "updatedAt": "2026-12-11T23:17:56.650Z",
  "team": "SHUM Alea",
  "teams": [
   "CHP Martorell",
@@ -4329,12 +4329,16 @@
    "time": "20:30",
    "home": "CP Vilanova",
    "away": "Club Hoquei Arenys de Mar",
-   "score": null,
+   "score": [
+    3,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-masculina-10-0-12",
@@ -4385,12 +4389,16 @@
    "time": "21:55",
    "home": "Generali HC Palau",
    "away": "Hoquei Patins Tona",
-   "score": null,
+   "score": [
+    5,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-masculina-10-8-4",

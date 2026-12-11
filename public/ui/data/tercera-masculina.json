@@ -2,7 +2,7 @@
  "league": "Tercera Catalana Masculina · Grup D",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4781",
- "updatedAt": "2026-12-11T05:47:27.853Z",
+ "updatedAt": "2026-12-11T23:17:56.650Z",
  "team": "SHUM Alea",
  "teams": [
   "CP Caldes C",
@@ -2541,8 +2541,8 @@
   {
    "id": "tercera-masculina-12-11-5",
    "round": 12,
-   "date": "2027-01-09",
-   "time": "18:45",
+   "date": "2027-01-10",
+   "time": "12:15",
    "home": "SHUM Alea",
    "away": "CP Jonquerenc",
    "score": null,
