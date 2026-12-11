@@ -2,7 +2,7 @@
  "league": "Veterans Girona · Grup únic",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/5062",
- "updatedAt": "2026-12-03T17:14:36.553Z",
+ "updatedAt": "2026-12-11T05:47:27.853Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "Metall-Lògic Fdcassanenc",
@@ -239,17 +239,21 @@
    "time": "22:00",
    "home": "CH Lloret",
    "away": "SHUM Frit Ravich",
-   "score": null,
+   "score": [
+    5,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "veterans-5-1-5",
    "round": 5,
-   "date": "2026-12-16",
+   "date": "2027-01-27",
    "time": "21:30",
    "home": "Farners",
    "away": "CH Palafrugell",

@@ -2,7 +2,7 @@
  "league": "Tercera Catalana Masculina · Grup D",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4781",
- "updatedAt": "2026-12-10T09:28:47.623Z",
+ "updatedAt": "2026-12-11T05:47:27.853Z",
  "team": "SHUM Alea",
  "teams": [
   "CP Caldes C",
@@ -2401,8 +2401,8 @@
   {
    "id": "tercera-masculina-11-1-2",
    "round": 11,
-   "date": "2026-12-18",
-   "time": "20:50",
+   "date": "2026-12-20",
+   "time": "19:30",
    "home": "Girona Club Hoquei B",
    "away": "Club Patí Breda B",
    "score": null,
