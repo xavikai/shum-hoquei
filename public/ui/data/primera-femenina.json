@@ -2,7 +2,7 @@
  "league": "Primera Catalana Femenina · Grup A",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4778",
- "updatedAt": "2026-12-11T23:17:56.650Z",
+ "updatedAt": "2026-12-12T14:42:16.730Z",
  "team": "SHUM Selvafil",
  "teams": [
   "CP Blanes",
@@ -4027,12 +4027,16 @@
    "time": "12:30",
    "home": "Reus Deportiu",
    "away": "Fenie Energia Cerdanyola CCH",
-   "score": null,
+   "score": [
+    4,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "primera-femenina-10-1-6",
