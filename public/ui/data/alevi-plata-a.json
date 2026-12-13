@@ -2,7 +2,7 @@
  "league": "Aleví Plata · Mugadas A · Grup 6",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4790",
- "updatedAt": "2026-12-11T05:47:27.853Z",
+ "updatedAt": "2026-12-13T21:21:29.300Z",
  "team": "SHUM Mugadas A",
  "teams": [
   "Oxford HC Salt B",
@@ -3574,12 +3574,16 @@
    "time": "17:30",
    "home": "Oxford HC Salt B",
    "away": "CH Palafrugell B",
-   "score": null,
+   "score": [
+    9,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "alevi-plata-a-11-6-1",
@@ -3588,12 +3592,16 @@
    "time": "17:45",
    "home": "Martinelia Manlleu B",
    "away": "SHUM Mugadas A",
-   "score": null,
+   "score": [
+    1,
+    5
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "alevi-plata-a-11-9-10",
@@ -3602,12 +3610,16 @@
    "time": "10:00",
    "home": "Girona Club Hoquei C",
    "away": "CP Blanes",
-   "score": null,
+   "score": [
+    5,
+    8
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "alevi-plata-a-12-10-3",

@@ -2,7 +2,7 @@
  "league": "Benjamí Plata · Selvafil B · Grup B",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4823",
- "updatedAt": "2026-12-11T23:17:56.650Z",
+ "updatedAt": "2026-12-13T21:21:29.300Z",
  "team": "SHUM Selvafil B",
  "teams": [
   "Oxford HC Salt A",
@@ -2637,12 +2637,16 @@
    "time": "16:30",
    "home": "CH Olot D",
    "away": "CP Jonquerenc",
-   "score": null,
+   "score": [
+    0,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-plata-b-10-7-4",
@@ -2651,12 +2655,16 @@
    "time": "09:30",
    "home": "CH Lloret Cafès Cornellà A",
    "away": "CP Caldes E",
-   "score": null,
+   "score": [
+    1,
+    8
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-plata-b-10-5-3",
@@ -2665,12 +2673,16 @@
    "time": "15:00",
    "home": "SHUM Selvafil B",
    "away": "CP Blanes",
-   "score": null,
+   "score": [
+    2,
+    9
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-plata-b-10-6-0",
@@ -2679,12 +2691,16 @@
    "time": "16:30",
    "home": "CH Palafrugell D",
    "away": "Oxford HC Salt A",
-   "score": null,
+   "score": [
+    6,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-plata-b-11-4-1",
