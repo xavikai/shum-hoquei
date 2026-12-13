@@ -2,7 +2,7 @@
  "league": "Segona Catalana Masculina · Grup B",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4779",
- "updatedAt": "2026-12-11T23:17:56.650Z",
+ "updatedAt": "2026-12-13T05:55:29.259Z",
  "team": "SHUM Alea",
  "teams": [
   "CHP Martorell",
@@ -4361,12 +4361,16 @@
    "time": "17:30",
    "home": "Hoquei Claret",
    "away": "Llista-Bell-Lloc",
-   "score": null,
+   "score": [
+    6,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-masculina-10-10-5",

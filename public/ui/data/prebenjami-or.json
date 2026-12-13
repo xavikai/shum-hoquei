@@ -2,7 +2,7 @@
  "league": "Prebenjamí Or · Metall·lògic A · Grup únic",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4824",
- "updatedAt": "2026-12-11T23:17:56.650Z",
+ "updatedAt": "2026-12-13T05:55:29.259Z",
  "team": "SHUM Metall·lògic A",
  "teams": [
   "Oxford HC Salt A",
@@ -1862,12 +1862,16 @@
    "time": "10:00",
    "home": "GEIEG",
    "away": "CH Olot A",
-   "score": null,
+   "score": [
+    1,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "prebenjami-or-10-1-3",
