@@ -2,7 +2,7 @@
  "league": "Segona Catalana Femenina · Grup A",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4780",
- "updatedAt": "2026-12-13T05:55:29.259Z",
+ "updatedAt": "2026-12-20T22:46:32.596Z",
  "team": "SHUM Selvafil",
  "teams": [
   "Innoaesthetics HC Sant Just",
@@ -3855,12 +3855,16 @@
    "time": "18:15",
    "home": "CH les Franqueses",
    "away": "Club Patí Malgrat Grup Escobar",
-   "score": null,
+   "score": [
+    0,
+    8
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-femenina-10-11-4",
@@ -3869,12 +3873,16 @@
    "time": "16:30",
    "home": "CH Figueres",
    "away": "Fenie Energia Cerdanyola CCH",
-   "score": null,
+   "score": [
+    3,
+    5
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-femenina-10-8-3",
@@ -3901,12 +3909,16 @@
    "time": "16:30",
    "home": "Innoaesthetics HC Sant Just",
    "away": "Club Hoquei Santa Perpètua",
-   "score": null,
+   "score": [
+    0,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-femenina-10-12-1",
@@ -3933,12 +3945,16 @@
    "time": "15:00",
    "home": "Club Patí Malgrat Grup Escobar",
    "away": "CHP Sant Feliu",
-   "score": null,
+   "score": [
+    6,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-femenina-11-2-0",
@@ -3947,12 +3963,16 @@
    "time": "11:15",
    "home": "Rototank Bigues i Riells",
    "away": "Innoaesthetics HC Sant Just",
-   "score": null,
+   "score": [
+    4,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-femenina-11-3-5",
@@ -3961,26 +3981,34 @@
    "time": "15:45",
    "home": "Club Patí Roda",
    "away": "SHUM Selvafil",
-   "score": null,
+   "score": [
+    2,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-femenina-11-4-12",
    "round": 11,
    "date": "2026-12-20",
-   "time": "12:00",
+   "time": "13:30",
    "home": "Fenie Energia Cerdanyola CCH",
    "away": "Oxford HC Salt",
-   "score": null,
+   "score": [
+    2,
+    8
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-femenina-11-1-10",
@@ -3989,12 +4017,16 @@
    "time": "21:00",
    "home": "Mollet HC",
    "away": "CH les Franqueses",
-   "score": null,
+   "score": [
+    8,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-femenina-11-9-11",
@@ -4003,12 +4035,16 @@
    "time": "13:15",
    "home": "Club Pati Torrelles",
    "away": "CH Figueres",
-   "score": null,
+   "score": [
+    11,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-femenina-12-5-7",
@@ -4111,7 +4147,7 @@
   {
    "id": "segona-femenina-13-11-12",
    "round": 13,
-   "date": "2027-01-16",
+   "date": "2027-01-17",
    "time": "18:00",
    "home": "CH Figueres",
    "away": "Oxford HC Salt",
@@ -4126,7 +4162,7 @@
    "id": "segona-femenina-13-3-6",
    "round": 13,
    "date": "2027-01-17",
-   "time": "16:15",
+   "time": "18:15",
    "home": "Club Patí Roda",
    "away": "Club Hoquei Santa Perpètua",
    "score": null,
@@ -4140,7 +4176,7 @@
    "id": "segona-femenina-13-4-8",
    "round": 13,
    "date": "2027-01-17",
-   "time": "18:00",
+   "time": "17:00",
    "home": "Fenie Energia Cerdanyola CCH",
    "away": "CHP Sant Feliu",
    "score": null,
@@ -4154,7 +4190,7 @@
    "id": "segona-femenina-13-1-5",
    "round": 13,
    "date": "2027-01-17",
-   "time": "18:00",
+   "time": "18:45",
    "home": "Mollet HC",
    "away": "SHUM Selvafil",
    "score": null,
@@ -4167,8 +4203,8 @@
   {
    "id": "segona-femenina-13-9-10",
    "round": 13,
-   "date": "2027-01-17",
-   "time": "20:00",
+   "date": "2027-01-16",
+   "time": "18:00",
    "home": "Club Pati Torrelles",
    "away": "CH les Franqueses",
    "score": null,
