@@ -2,7 +2,7 @@
  "league": "Juvenil Or · Grup 1",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4784",
- "updatedAt": "2026-12-13T00:29:42.835Z",
+ "updatedAt": "2026-12-21T05:23:07.668Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "Igualada HC B",
@@ -2973,12 +2973,16 @@
    "time": "12:45",
    "home": "Hoquei Club Castellar",
    "away": "CE Noia Freixenet C",
-   "score": null,
+   "score": [
+    2,
+    5
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "juvenil-or-12-0-2",
@@ -2987,12 +2991,16 @@
    "time": "13:30",
    "home": "Igualada HC B",
    "away": "Barça",
-   "score": null,
+   "score": [
+    0,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "juvenil-or-13-2-4",
@@ -3001,12 +3009,16 @@
    "time": "11:30",
    "home": "Barça",
    "away": "HC Valls FM Logistic",
-   "score": null,
+   "score": [
+    10,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "juvenil-or-13-3-0",
@@ -3015,12 +3027,16 @@
    "time": "17:15",
    "home": "CE Noia Freixenet C",
    "away": "Igualada HC B",
-   "score": null,
+   "score": [
+    4,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "juvenil-or-13-1-6",
@@ -3029,32 +3045,40 @@
    "time": "17:30",
    "home": "Club Hoquei Prat A",
    "away": "Hoquei Casal Espluga",
-   "score": null,
+   "score": [
+    2,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "juvenil-or-13-5-7",
    "round": 13,
    "date": "2026-12-20",
-   "time": "17:30",
+   "time": "12:30",
    "home": "SHUM Frit Ravich",
    "away": "Hoquei Club Castellar",
-   "score": null,
+   "score": [
+    0,
+    6
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "juvenil-or-14-6-2",
    "round": 14,
-   "date": "2027-01-10",
-   "time": "18:30",
+   "date": "2027-01-09",
+   "time": "14:45",
    "home": "Hoquei Casal Espluga",
    "away": "Barça",
    "score": null,
@@ -3096,7 +3120,7 @@
    "id": "juvenil-or-14-0-5",
    "round": 14,
    "date": "2027-01-10",
-   "time": "12:45",
+   "time": "17:00",
    "home": "Igualada HC B",
    "away": "SHUM Frit Ravich",
    "score": null,

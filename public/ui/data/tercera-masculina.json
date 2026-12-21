@@ -2,7 +2,7 @@
  "league": "Tercera Catalana Masculina · Grup D",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4781",
- "updatedAt": "2026-12-11T23:17:56.650Z",
+ "updatedAt": "2026-12-21T05:23:07.668Z",
  "team": "SHUM Alea",
  "teams": [
   "CP Caldes C",
@@ -2335,12 +2335,16 @@
    "time": "21:15",
    "home": "Oxford HC Salt",
    "away": "Girona Club Hoquei B",
-   "score": null,
+   "score": [
+    1,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "tercera-masculina-10-8-6",
@@ -2349,12 +2353,16 @@
    "time": "12:30",
    "home": "CP Blanes",
    "away": "GEIEG",
-   "score": null,
+   "score": [
+    1,
+    5
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "tercera-masculina-10-10-7",
@@ -2363,12 +2371,16 @@
    "time": "18:00",
    "home": "CH Figueres",
    "away": "CE Arenys de Munt",
-   "score": null,
+   "score": [
+    6,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "tercera-masculina-10-2-0",
@@ -2377,12 +2389,16 @@
    "time": "18:30",
    "home": "Club Patí Breda B",
    "away": "CP Caldes C",
-   "score": null,
+   "score": [
+    4,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "tercera-masculina-10-11-9",
@@ -2391,12 +2407,16 @@
    "time": "13:30",
    "home": "SHUM Alea",
    "away": "Cham Maristes-Sagrerenc",
-   "score": null,
+   "score": [
+    9,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "tercera-masculina-11-1-2",
@@ -2405,18 +2425,22 @@
    "time": "19:30",
    "home": "Girona Club Hoquei B",
    "away": "Club Patí Breda B",
-   "score": null,
+   "score": [
+    7,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "tercera-masculina-11-0-8",
    "round": 11,
    "date": "2026-12-19",
-   "time": "19:30",
+   "time": "19:45",
    "home": "CP Caldes C",
    "away": "CP Blanes",
    "score": null,
@@ -2433,12 +2457,16 @@
    "time": "19:15",
    "home": "Club Patí Malgrat Grup Escobar",
    "away": "SHUM Alea",
-   "score": null,
+   "score": [
+    2,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "tercera-masculina-11-9-10",
@@ -2447,12 +2475,16 @@
    "time": "12:15",
    "home": "Cham Maristes-Sagrerenc",
    "away": "CH Figueres",
-   "score": null,
+   "score": [
+    4,
+    6
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "tercera-masculina-11-7-4",
@@ -2461,12 +2493,16 @@
    "time": "19:20",
    "home": "CE Arenys de Munt",
    "away": "Oxford HC Salt",
-   "score": null,
+   "score": [
+    6,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "tercera-masculina-12-4-9",
@@ -2486,7 +2522,7 @@
    "id": "tercera-masculina-12-2-7",
    "round": 12,
    "date": "2027-01-09",
-   "time": "17:30",
+   "time": "16:30",
    "home": "Club Patí Breda B",
    "away": "CE Arenys de Munt",
    "score": null,
@@ -2513,7 +2549,7 @@
   {
    "id": "tercera-masculina-12-8-1",
    "round": 12,
-   "date": "2027-01-09",
+   "date": "2027-05-14",
    "time": "12:00",
    "home": "CP Blanes",
    "away": "Girona Club Hoquei B",
@@ -2570,7 +2606,7 @@
    "id": "tercera-masculina-13-5-10",
    "round": 13,
    "date": "2027-01-16",
-   "time": "18:30",
+   "time": "18:15",
    "home": "CP Jonquerenc",
    "away": "CH Figueres",
    "score": null,
@@ -2584,7 +2620,7 @@
    "id": "tercera-masculina-13-3-4",
    "round": 13,
    "date": "2027-01-17",
-   "time": "12:00",
+   "time": "17:30",
    "home": "Club Patí Malgrat Grup Escobar",
    "away": "Oxford HC Salt",
    "score": null,
@@ -2612,7 +2648,7 @@
    "id": "tercera-masculina-13-7-8",
    "round": 13,
    "date": "2027-01-17",
-   "time": "15:00",
+   "time": "16:15",
    "home": "CE Arenys de Munt",
    "away": "CP Blanes",
    "score": null,
@@ -3395,8 +3431,8 @@
   {
    "id": "tercera-masculina-25-1-8",
    "round": 25,
-   "date": "2027-05-14",
-   "time": "20:50",
+   "date": "2027-01-10",
+   "time": "17:30",
    "home": "Girona Club Hoquei B",
    "away": "CP Blanes",
    "score": null,

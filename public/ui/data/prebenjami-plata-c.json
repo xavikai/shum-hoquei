@@ -2,7 +2,7 @@
  "league": "Prebenjamí Plata · Grues Viñolas C · Grup únic",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4825",
- "updatedAt": "2026-12-13T00:29:42.835Z",
+ "updatedAt": "2026-12-21T05:23:07.668Z",
  "team": "SHUM Grues Viñolas C",
  "teams": [
   "CH Lloret Cafès Cornellà A",
@@ -3164,12 +3164,16 @@
    "time": "18:00",
    "home": "Pètals D’Art Fdcassanenc B",
    "away": "Club Hoquei Sant Jordi",
-   "score": null,
+   "score": [
+    2,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "prebenjami-plata-c-7-11-5",
@@ -3538,12 +3542,16 @@
    "time": "11:30",
    "home": "Girona Club Hoquei B",
    "away": "Pètals D’Art Fdcassanenc C",
-   "score": null,
+   "score": [
+    4,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "prebenjami-plata-c-10-3-9",
@@ -3584,26 +3592,34 @@
    "time": "11:00",
    "home": "Club Patí Breda",
    "away": "SHUM Grues Viñolas C",
-   "score": null,
+   "score": [
+    4,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "prebenjami-plata-c-11-5-3",
    "round": 11,
    "date": "2026-12-20",
-   "time": "15:30",
+   "time": "16:35",
    "home": "Hoquei Club Ripoll",
    "away": "CH Figueres",
-   "score": null,
+   "score": [
+    4,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "prebenjami-plata-c-11-10-8",
@@ -3612,12 +3628,16 @@
    "time": "10:00",
    "home": "SHUM Grues Viñolas C",
    "away": "CP Caldes A",
-   "score": null,
+   "score": [
+    0,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "prebenjami-plata-c-11-9-13",
@@ -3626,12 +3646,16 @@
    "time": "12:45",
    "home": "CP Caldes C",
    "away": "Girona Club Hoquei B",
-   "score": null,
+   "score": [
+    0,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "prebenjami-plata-c-11-1-2",
@@ -3640,12 +3664,16 @@
    "time": "10:00",
    "home": "CH Lloret Cafès Cornellà B",
    "away": "CH Palafrugell A",
-   "score": null,
+   "score": [
+    0,
+    0
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "prebenjami-plata-c-11-0-4",
@@ -3654,12 +3682,16 @@
    "time": "16:30",
    "home": "CH Lloret Cafès Cornellà A",
    "away": "Club Patí Breda",
-   "score": null,
+   "score": [
+    2,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "prebenjami-plata-c-11-11-12",
@@ -3668,12 +3700,16 @@
    "time": "11:15",
    "home": "SHUM Pinturas Roman B",
    "away": "Club Hoquei Sant Jordi",
-   "score": null,
+   "score": [
+    4,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "prebenjami-plata-c-11-7-14",
@@ -3777,7 +3813,7 @@
    "id": "prebenjami-plata-c-12-4-1",
    "round": 12,
    "date": "2027-01-09",
-   "time": "16:15",
+   "time": "15:30",
    "home": "Club Patí Breda",
    "away": "CH Lloret Cafès Cornellà B",
    "score": null,
@@ -3805,7 +3841,7 @@
    "id": "prebenjami-plata-c-13-3-13",
    "round": 13,
    "date": "2027-01-17",
-   "time": "10:00",
+   "time": "17:00",
    "home": "CH Figueres",
    "away": "Girona Club Hoquei B",
    "score": null,
@@ -3846,8 +3882,8 @@
   {
    "id": "prebenjami-plata-c-13-1-8",
    "round": 13,
-   "date": "2027-01-17",
-   "time": "10:00",
+   "date": "2027-01-16",
+   "time": "16:45",
    "home": "CH Lloret Cafès Cornellà B",
    "away": "CP Caldes A",
    "score": null,
@@ -3860,8 +3896,8 @@
   {
    "id": "prebenjami-plata-c-13-0-6",
    "round": 13,
-   "date": "2027-01-17",
-   "time": "10:00",
+   "date": "2027-01-16",
+   "time": "15:15",
    "home": "CH Lloret Cafès Cornellà A",
    "away": "Pètals D’Art Fdcassanenc B",
    "score": null,
@@ -3875,7 +3911,7 @@
    "id": "prebenjami-plata-c-13-11-4",
    "round": 13,
    "date": "2027-01-17",
-   "time": "10:30",
+   "time": "10:00",
    "home": "SHUM Pinturas Roman B",
    "away": "Club Patí Breda",
    "score": null,
@@ -5211,12 +5247,16 @@
    "time": "12:15",
    "home": "CH Olot C",
    "away": "Pètals D’Art Fdcassanenc C",
-   "score": null,
+   "score": [
+    3,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "prebenjami-plata-c-26-13-9",

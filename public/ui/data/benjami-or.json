@@ -2,7 +2,7 @@
  "league": "Benjamí Or · Megoca A · Grup únic",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4822",
- "updatedAt": "2026-12-13T00:29:42.835Z",
+ "updatedAt": "2026-12-21T05:23:07.668Z",
  "team": "SHUM Megoca A",
  "teams": [
   "CH Olot A",
@@ -2741,17 +2741,21 @@
    "time": "16:15",
    "home": "CH Palafrugell A",
    "away": "CH Olot B",
-   "score": null,
+   "score": [
+    1,
+    10
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-or-12-3-5",
    "round": 12,
-   "date": "2026-12-20",
+   "date": "2026-07-30",
    "time": "16:45",
    "home": "Hoquei Club Ripoll",
    "away": "FD Cassanenc A",
@@ -2769,12 +2773,16 @@
    "time": "16:00",
    "home": "CH Figueres",
    "away": "SHUM Megoca A",
-   "score": null,
+   "score": [
+    5,
+    6
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-or-12-8-0",
@@ -2783,12 +2791,16 @@
    "time": "17:30",
    "home": "Girona Club Hoquei A",
    "away": "CH Olot A",
-   "score": null,
+   "score": [
+    4,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-or-13-1-6",
@@ -2850,7 +2862,7 @@
    "id": "benjami-or-14-7-3",
    "round": 14,
    "date": "2027-01-16",
-   "time": "17:30",
+   "time": "16:15",
    "home": "SHUM Megoca A",
    "away": "Hoquei Club Ripoll",
    "score": null,
@@ -2864,7 +2876,7 @@
    "id": "benjami-or-14-4-1",
    "round": 14,
    "date": "2027-01-17",
-   "time": "11:00",
+   "time": "16:00",
    "home": "CH Figueres",
    "away": "CH Palafrugell A",
    "score": null,
