@@ -2,7 +2,7 @@
  "league": "Segona Catalana Masculina · Grup B",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4779",
- "updatedAt": "2026-12-13T21:21:29.300Z",
+ "updatedAt": "2026-12-21T14:58:03.138Z",
  "team": "SHUM Alea",
  "teams": [
   "CHP Martorell",
@@ -4347,12 +4347,16 @@
    "time": "16:45",
    "home": "CHP Martorell",
    "away": "SHUM Alea",
-   "score": null,
+   "score": [
+    5,
+    5
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-masculina-10-11-2",
@@ -4379,12 +4383,16 @@
    "time": "17:00",
    "home": "CH Mataró",
    "away": "Oxford HC Salt",
-   "score": null,
+   "score": [
+    0,
+    6
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-masculina-10-7-9",
@@ -4411,12 +4419,16 @@
    "time": "18:00",
    "home": "CHP Mcdonald'S Amposta",
    "away": "CH Caldes Recam Làser",
-   "score": null,
+   "score": [
+    3,
+    6
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-masculina-11-1-11",
@@ -4425,12 +4437,16 @@
    "time": "22:00",
    "home": "CP Vilanova",
    "away": "Hoquei Claret",
-   "score": null,
+   "score": [
+    2,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-masculina-11-12-3",
@@ -4439,12 +4455,16 @@
    "time": "21:30",
    "home": "SHUM Alea",
    "away": "Electro AD CP Masquefa",
-   "score": null,
+   "score": [
+    6,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-masculina-11-2-7",
@@ -4453,12 +4473,16 @@
    "time": "21:55",
    "home": "Llista-Bell-Lloc",
    "away": "Generali HC Palau",
-   "score": null,
+   "score": [
+    3,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-masculina-11-6-4",
@@ -4467,12 +4491,16 @@
    "time": "18:30",
    "home": "Club Hoquei Arenys de Mar",
    "away": "CH Caldes Recam Làser",
-   "score": null,
+   "score": [
+    3,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-masculina-11-9-10",
@@ -4481,12 +4509,16 @@
    "time": "16:30",
    "home": "Hoquei Patins Tona",
    "away": "CH Mataró",
-   "score": null,
+   "score": [
+    1,
+    8
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-masculina-11-5-0",
@@ -4495,12 +4527,16 @@
    "time": "17:30",
    "home": "Oxford HC Salt",
    "away": "CHP Martorell",
-   "score": null,
+   "score": [
+    3,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "segona-masculina-12-0-9",
@@ -4576,7 +4612,7 @@
    "id": "segona-masculina-12-8-12",
    "round": 12,
    "date": "2027-01-10",
-   "time": "19:55",
+   "time": "12:45",
    "home": "CHP Mcdonald'S Amposta",
    "away": "SHUM Alea",
    "score": null,
@@ -4660,7 +4696,7 @@
    "id": "segona-masculina-13-5-8",
    "round": 13,
    "date": "2027-01-17",
-   "time": "17:00",
+   "time": "17:45",
    "home": "Oxford HC Salt",
    "away": "CHP Mcdonald'S Amposta",
    "score": null,
@@ -4743,8 +4779,8 @@
   {
    "id": "segona-masculina-14-7-6",
    "round": 14,
-   "date": "2027-01-24",
-   "time": "18:30",
+   "date": "2027-01-23",
+   "time": "19:45",
    "home": "Generali HC Palau",
    "away": "Club Hoquei Arenys de Mar",
    "score": null,
@@ -4831,8 +4867,8 @@
   {
    "id": "segona-masculina-15-8-2",
    "round": 15,
-   "date": "2027-01-31",
-   "time": "19:55",
+   "date": "2027-01-30",
+   "time": "20:00",
    "home": "CHP Mcdonald'S Amposta",
    "away": "Llista-Bell-Lloc",
    "score": null,
@@ -5746,7 +5782,7 @@
    "id": "segona-masculina-26-7-11",
    "round": 26,
    "date": "2027-01-17",
-   "time": "18:30",
+   "time": "15:00",
    "home": "Generali HC Palau",
    "away": "Hoquei Claret",
    "score": null,

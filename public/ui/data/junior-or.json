@@ -2,7 +2,7 @@
  "league": "Júnior Or · Grup 3",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4782",
- "updatedAt": "2026-12-11T23:17:56.650Z",
+ "updatedAt": "2026-12-21T14:58:03.138Z",
  "team": "SHUM Alea",
  "teams": [
   "Vicio PHC Sant Cugat B",
@@ -2491,12 +2491,16 @@
    "time": "10:30",
    "home": "Club Patí Monjos",
    "away": "Reus Deportiu A A",
-   "score": null,
+   "score": [
+    2,
+    15
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "junior-or-12-3-0",
@@ -2505,12 +2509,16 @@
    "time": "12:00",
    "home": "CPI Espanyol",
    "away": "Vicio PHC Sant Cugat B",
-   "score": null,
+   "score": [
+    5,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "junior-or-12-6-5",
@@ -2519,12 +2527,16 @@
    "time": "15:15",
    "home": "Igualada HC B",
    "away": "Generali HC Palau",
-   "score": null,
+   "score": [
+    2,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "junior-or-13-4-1",
@@ -2533,12 +2545,16 @@
    "time": "19:45",
    "home": "Reus Deportiu A A",
    "away": "SHUM Alea",
-   "score": null,
+   "score": [
+    7,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "junior-or-13-0-6",
@@ -2547,12 +2563,16 @@
    "time": "19:00",
    "home": "Vicio PHC Sant Cugat B",
    "away": "Igualada HC B",
-   "score": null,
+   "score": [
+    2,
+    7
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "junior-or-13-5-2",
@@ -2561,12 +2581,16 @@
    "time": "13:45",
    "home": "Generali HC Palau",
    "away": "Club Patí Monjos",
-   "score": null,
+   "score": [
+    6,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "junior-or-14-2-0",

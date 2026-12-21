@@ -2,7 +2,7 @@
  "league": "Aleví Plata · Mugadas A · Grup 6",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4790",
- "updatedAt": "2026-12-13T21:21:29.300Z",
+ "updatedAt": "2026-12-21T14:58:03.138Z",
  "team": "SHUM Mugadas A",
  "teams": [
   "Oxford HC Salt B",
@@ -3546,12 +3546,16 @@
    "time": "19:00",
    "home": "Farners B",
    "away": "CH Figueres B",
-   "score": null,
+   "score": [
+    10,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "alevi-plata-a-11-7-8",
@@ -3560,12 +3564,16 @@
    "time": "12:00",
    "home": "Hoquei Banyoles",
    "away": "Hoquei Club Ripoll A",
-   "score": null,
+   "score": [
+    6,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "alevi-plata-a-11-0-4",
@@ -3628,12 +3636,16 @@
    "time": "10:00",
    "home": "CP Blanes",
    "away": "Farners B",
-   "score": null,
+   "score": [
+    11,
+    10
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "alevi-plata-a-12-4-9",
@@ -3642,12 +3654,16 @@
    "time": "17:30",
    "home": "CH Palafrugell B",
    "away": "Girona Club Hoquei C",
-   "score": null,
+   "score": [
+    7,
+    8
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "alevi-plata-a-12-11-6",
@@ -3656,26 +3672,34 @@
    "time": "11:00",
    "home": "CH Olot C",
    "away": "Martinelia Manlleu B",
-   "score": null,
+   "score": [
+    2,
+    8
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "alevi-plata-a-12-1-7",
    "round": 12,
    "date": "2026-12-19",
-   "time": "15:00",
+   "time": "19:00",
    "home": "SHUM Mugadas A",
    "away": "Hoquei Banyoles",
-   "score": null,
+   "score": [
+    10,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "alevi-plata-a-12-2-0",
@@ -3684,12 +3708,16 @@
    "time": "17:30",
    "home": "Costa Brava Cassanenc",
    "away": "Oxford HC Salt B",
-   "score": null,
+   "score": [
+    6,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "alevi-plata-a-13-3-4",

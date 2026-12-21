@@ -2,7 +2,7 @@
  "league": "Infantil Or · Grup 8",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4786",
- "updatedAt": "2026-12-13T21:21:29.300Z",
+ "updatedAt": "2026-12-21T14:58:03.138Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "SHUM Frit Ravich",
@@ -5795,26 +5795,34 @@
    "time": "11:00",
    "home": "CH Mataró A",
    "away": "CP Cubelles A",
-   "score": null,
+   "score": [
+    2,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "13-0-2",
    "round": 13,
-   "date": "2026-12-19",
-   "time": "16:30",
+   "date": "2026-12-20",
+   "time": "17:30",
    "home": "SHUM Frit Ravich",
    "away": "CH Mataró A",
-   "score": null,
+   "score": [
+    2,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "13-5-3",
@@ -5823,12 +5831,16 @@
    "time": "13:45",
    "home": "HC Sant Just A",
    "away": "CP Voltregà C",
-   "score": null,
+   "score": [
+    6,
+    5
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "13-6-4",
@@ -5837,12 +5849,16 @@
    "time": "10:00",
    "home": "CP Cubelles A",
    "away": "PHC Sant Cugat B",
-   "score": null,
+   "score": [
+    4,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "14-3-1",

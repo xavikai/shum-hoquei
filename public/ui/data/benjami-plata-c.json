@@ -2,7 +2,7 @@
  "league": "Benjamí Plata · Metall·lògic C · Grup A",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4823",
- "updatedAt": "2026-12-13T21:21:29.300Z",
+ "updatedAt": "2026-12-21T14:58:03.138Z",
  "team": "SHUM Metall·lògic C",
  "teams": [
   "GEIEG",
@@ -2403,12 +2403,16 @@
    "time": "12:00",
    "home": "Club Patí Breda",
    "away": "GEIEG",
-   "score": null,
+   "score": [
+    7,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-plata-c-11-0-5",
@@ -2417,26 +2421,34 @@
    "time": "10:00",
    "home": "GEIEG",
    "away": "SHUM Metall·lògic C",
-   "score": null,
+   "score": [
+    1,
+    6
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-plata-c-11-2-1",
    "round": 11,
    "date": "2026-12-19",
-   "time": "16:15",
+   "time": "18:30",
    "home": "FD Cassanenc B",
    "away": "CP Caldes C",
-   "score": null,
+   "score": [
+    5,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-plata-c-11-3-7",
@@ -2445,12 +2457,16 @@
    "time": "15:15",
    "home": "CH Lloret Cafès Cornellà B",
    "away": "Hoquei Banyoles A",
-   "score": null,
+   "score": [
+    4,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-plata-c-11-4-6",
@@ -2459,12 +2475,16 @@
    "time": "15:00",
    "home": "CH Palafrugell C",
    "away": "Club Patí Breda",
-   "score": null,
+   "score": [
+    0,
+    10
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "benjami-plata-c-12-7-5",
@@ -2525,8 +2545,8 @@
   {
    "id": "benjami-plata-c-13-5-1",
    "round": 13,
-   "date": "2027-01-16",
-   "time": "16:15",
+   "date": "2027-01-17",
+   "time": "11:15",
    "home": "SHUM Metall·lògic C",
    "away": "CP Caldes C",
    "score": null,
@@ -2568,7 +2588,7 @@
    "id": "benjami-plata-c-13-3-6",
    "round": 13,
    "date": "2027-01-17",
-   "time": "12:30",
+   "time": "09:30",
    "home": "CH Lloret Cafès Cornellà B",
    "away": "Club Patí Breda",
    "score": null,

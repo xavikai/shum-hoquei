@@ -2,7 +2,7 @@
  "league": "OK Lliga · Lliga regular",
  "season": "2026/27",
  "source": "https://www.hockeypatines.fep.es/league/3568",
- "updatedAt": "2026-12-08T18:08:30.308Z",
+ "updatedAt": "2026-12-21T14:58:03.138Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "Reus Deportiu Brasilia",
@@ -370,12 +370,16 @@
    "time": "12:00",
    "home": "Barça",
    "away": "Ametller Origen CP Vilafranca",
-   "score": null,
+   "score": [
+    10,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-4-7-3",
@@ -888,12 +892,16 @@
    "time": "12:30",
    "home": "CH Lloret Vila Esportiva",
    "away": "Igualada Rigat HC",
-   "score": null,
+   "score": [
+    1,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-8-1-3",
@@ -902,12 +910,16 @@
    "time": "16:00",
    "home": "Calafell la Menorquina",
    "away": "Adiss Hockey Rivas",
-   "score": null,
+   "score": [
+    9,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-8-10-6",
@@ -916,12 +928,16 @@
    "time": "20:30",
    "home": "Pons Lleida",
    "away": "CH Caldes Recam Làser",
-   "score": null,
+   "score": [
+    6,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-8-11-0",
@@ -930,12 +946,16 @@
    "time": "21:00",
    "home": "Ametller Origen CP Vilafranca",
    "away": "Reus Deportiu Brasilia",
-   "score": null,
+   "score": [
+    1,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-8-9-7",
@@ -944,12 +964,16 @@
    "time": "21:00",
    "home": "Aitex Pas Alcoi",
    "away": "Hockey Club Liceo",
-   "score": null,
+   "score": [
+    2,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-8-4-2",
@@ -958,12 +982,16 @@
    "time": "21:00",
    "home": "CE Noia Freixenet",
    "away": "SHUM Frit Ravich",
-   "score": null,
+   "score": [
+    5,
+    8
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-8-8-12",
@@ -972,12 +1000,16 @@
    "time": "21:00",
    "home": "CP Voltrega Movento Stern",
    "away": "Barça",
-   "score": null,
+   "score": [
+    1,
+    5
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-9-12-10",
@@ -986,12 +1018,16 @@
    "time": "19:00",
    "home": "Barça",
    "away": "Pons Lleida",
-   "score": null,
+   "score": [
+    4,
+    5
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-9-7-5",
@@ -1000,12 +1036,16 @@
    "time": "19:00",
    "home": "Hockey Club Liceo",
    "away": "CH Lloret Vila Esportiva",
-   "score": null,
+   "score": [
+    3,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-9-3-4",
@@ -1014,12 +1054,16 @@
    "time": "16:30",
    "home": "Adiss Hockey Rivas",
    "away": "CE Noia Freixenet",
-   "score": null,
+   "score": [
+    2,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-9-11-9",
@@ -1028,12 +1072,16 @@
    "time": "20:00",
    "home": "Ametller Origen CP Vilafranca",
    "away": "Aitex Pas Alcoi",
-   "score": null,
+   "score": [
+    2,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-9-2-8",
@@ -1042,12 +1090,16 @@
    "time": "16:10",
    "home": "SHUM Frit Ravich",
    "away": "CP Voltrega Movento Stern",
-   "score": null,
+   "score": [
+    0,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-9-0-6",
@@ -1056,12 +1108,16 @@
    "time": "21:00",
    "home": "Reus Deportiu Brasilia",
    "away": "CH Caldes Recam Làser",
-   "score": null,
+   "score": [
+    6,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-9-13-1",
@@ -1070,12 +1126,16 @@
    "time": "16:30",
    "home": "Igualada Rigat HC",
    "away": "Calafell la Menorquina",
-   "score": null,
+   "score": [
+    5,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-10-1-7",
@@ -1276,8 +1336,8 @@
   {
    "id": "ok-lliga-12-4-11",
    "round": 12,
-   "date": "2027-01-09",
-   "time": "19:30",
+   "date": "2027-01-10",
+   "time": "12:15",
    "home": "CE Noia Freixenet",
    "away": "Ametller Origen CP Vilafranca",
    "score": null,
@@ -1374,8 +1434,8 @@
   {
    "id": "ok-lliga-13-5-1",
    "round": 13,
-   "date": "",
-   "time": "",
+   "date": "2027-01-17",
+   "time": "12:30",
    "home": "CH Lloret Vila Esportiva",
    "away": "Calafell la Menorquina",
    "score": null,
@@ -1388,8 +1448,8 @@
   {
    "id": "ok-lliga-13-9-4",
    "round": 13,
-   "date": "",
-   "time": "",
+   "date": "2027-01-17",
+   "time": "12:30",
    "home": "Aitex Pas Alcoi",
    "away": "CE Noia Freixenet",
    "score": null,
@@ -1402,8 +1462,8 @@
   {
    "id": "ok-lliga-13-11-8",
    "round": 13,
-   "date": "",
-   "time": "",
+   "date": "2027-01-17",
+   "time": "12:30",
    "home": "Ametller Origen CP Vilafranca",
    "away": "CP Voltrega Movento Stern",
    "score": null,
@@ -1416,8 +1476,8 @@
   {
    "id": "ok-lliga-13-7-10",
    "round": 13,
-   "date": "",
-   "time": "",
+   "date": "2027-01-17",
+   "time": "12:30",
    "home": "Hockey Club Liceo",
    "away": "Pons Lleida",
    "score": null,
@@ -1430,8 +1490,8 @@
   {
    "id": "ok-lliga-13-13-6",
    "round": 13,
-   "date": "",
-   "time": "",
+   "date": "2027-01-17",
+   "time": "12:30",
    "home": "Igualada Rigat HC",
    "away": "CH Caldes Recam Làser",
    "score": null,
@@ -1444,8 +1504,8 @@
   {
    "id": "ok-lliga-13-3-12",
    "round": 13,
-   "date": "",
-   "time": "",
+   "date": "2027-01-17",
+   "time": "12:30",
    "home": "Adiss Hockey Rivas",
    "away": "Barça",
    "score": null,
@@ -1458,8 +1518,8 @@
   {
    "id": "ok-lliga-13-2-0",
    "round": 13,
-   "date": "",
-   "time": "",
+   "date": "2027-01-17",
+   "time": "12:30",
    "home": "SHUM Frit Ravich",
    "away": "Reus Deportiu Brasilia",
    "score": null,
