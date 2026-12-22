@@ -2,7 +2,7 @@
  "league": "Tercera Catalana Masculina · Grup D",
  "season": "2026/27",
  "source": "https://www.hoqueipatins.fecapa.cat/league/4781",
- "updatedAt": "2026-12-22T06:36:06.672Z",
+ "updatedAt": "2026-12-22T16:39:51.935Z",
  "team": "SHUM Alea",
  "teams": [
   "CP Caldes C",
@@ -2689,8 +2689,8 @@
   {
    "id": "tercera-masculina-14-3-2",
    "round": 14,
-   "date": "2027-01-24",
-   "time": "12:00",
+   "date": "2027-01-23",
+   "time": "18:00",
    "home": "Club Patí Malgrat Grup Escobar",
    "away": "Club Patí Breda B",
    "score": null,
