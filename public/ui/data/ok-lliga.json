@@ -2,7 +2,7 @@
  "league": "OK Lliga · Lliga regular",
  "season": "2026/27",
  "source": "https://www.hockeypatines.fep.es/league/3568",
- "updatedAt": "2026-12-22T16:39:51.935Z",
+ "updatedAt": "2026-12-23T05:51:47.281Z",
  "team": "SHUM Frit Ravich",
  "teams": [
   "Reus Deportiu Brasilia",
@@ -1144,12 +1144,16 @@
    "time": "20:00",
    "home": "Calafell la Menorquina",
    "away": "Hockey Club Liceo",
-   "score": null,
+   "score": [
+    4,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-10-10-2",
@@ -1158,12 +1162,16 @@
    "time": "20:30",
    "home": "Pons Lleida",
    "away": "SHUM Frit Ravich",
-   "score": null,
+   "score": [
+    6,
+    3
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-10-9-0",
@@ -1172,12 +1180,16 @@
    "time": "20:00",
    "home": "Aitex Pas Alcoi",
    "away": "Reus Deportiu Brasilia",
-   "score": null,
+   "score": [
+    4,
+    5
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-10-5-11",
@@ -1186,12 +1198,16 @@
    "time": "21:00",
    "home": "CH Lloret Vila Esportiva",
    "away": "Ametller Origen CP Vilafranca",
-   "score": null,
+   "score": [
+    5,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-10-4-13",
@@ -1200,12 +1216,16 @@
    "time": "21:00",
    "home": "CE Noia Freixenet",
    "away": "Igualada Rigat HC",
-   "score": null,
+   "score": [
+    1,
+    2
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-10-8-3",
@@ -1214,12 +1234,16 @@
    "time": "21:30",
    "home": "CP Voltrega Movento Stern",
    "away": "Adiss Hockey Rivas",
-   "score": null,
+   "score": [
+    2,
+    1
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-10-6-12",
@@ -1228,12 +1252,16 @@
    "time": "21:00",
    "home": "CH Caldes Recam Làser",
    "away": "Barça",
-   "score": null,
+   "score": [
+    1,
+    4
+   ],
    "officialId": null,
    "rosters": {
     "home": [],
     "away": []
-   }
+   },
+   "scoreSource": "HoqueiHub"
   },
   {
    "id": "ok-lliga-11-7-4",
